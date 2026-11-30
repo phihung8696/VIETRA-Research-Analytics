@@ -58,3 +58,6 @@ Integrated Analysis now renders descriptive Spearman correlations (Pearson of av
 
 ## V0.11.1 UI refresh
 Sidebar navigation, live dataset/project summary, responsive layout, searchable checkbox controls for native multi-selects, keyboard navigation and active module indicator. Existing computational engines unchanged. All 17 existing Node test scripts passed. Browser smoke test timed out; interactive browser validation remains pending. Full bilingual UI, progress/cancellation and result tabs are deferred.
+
+## V0.11.2
+Adds three integrated figures: evidence heatmap, Spearman heatmap, rank profile. After Integrated Analysis, scroll below agreement tables. Export SVG or 3x PNG (pixel scaling, not guaranteed DPI metadata). Missing values remain NA; signed values use distinct hues. Node tests: 18 suites passed. Browser rendering and PNG export not end-to-end tested. Individual method figures and customizable fonts remain future work.
