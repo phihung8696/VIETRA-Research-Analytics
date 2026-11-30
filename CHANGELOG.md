@@ -23,3 +23,9 @@ Added multi-outcome nested ANN CV, OLS/mean comparisons, held-out permutation im
 
 ## V0.11.12.3
 - Statistical validation panel, RESET, Kendall W, fold metrics, N600 SVG/PNG figures.
+
+## V0.11.13
+Added publication.js, publication_ui.js and test_publication.js.
+
+## V0.11.13.1
+Added publication_plus.js and Advanced Publication UI. Six fixture packages tested; browser PNG not tested.

@@ -103,3 +103,9 @@ Open ANN Advanced Validation; import the original unquoted numeric scores CSV an
 
 ### V0.11.12.3
 ANN Statistical Validation: import original numeric scores CSV and advanced validation JSON. Classical RESET (fitted powers 2 and 3), tie-adjusted Kendall W, pooled and fold metrics, JSON export. N600 publication figures are offline Python-generated examples, not browser exports. RESET independently checked with statsmodels. No browser or full regression test. Fixed scores; no fold-specific PLS estimation.
+
+## V0.11.13
+Publication Export: import integrated or ANN statistics JSON; native DOCX, XLSX, HTML, CSV and ZIP. Separate samples; no automatic statistical inference. Browser acceptance pending.
+
+## V0.11.13.1
+Advanced Publication supports six result schemas, source-specific exports, precision 2–8, SVG and browser 3x PNG. PNG DPI metadata not guaranteed. No new statistical inference.
