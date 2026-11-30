@@ -32,3 +32,6 @@ Added publication_plus.js and Advanced Publication UI. Six fixture packages test
 
 ## V0.11.14
 Added evidence-linked VSWF Results Writer and six benchmark drafts.
+
+## V0.11.14.1
+Added descriptive evidence synthesis panel and N300 benchmark.

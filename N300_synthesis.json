@@ -1,0 +1,464 @@
+{
+  "version": "0.11.14.1",
+  "source": "N300_integrated_results.json",
+  "provenance": "Synthetic benchmark",
+  "target": "CA",
+  "n": 300,
+  "matrix": {
+    "target": "CA",
+    "n": 300,
+    "headers": [
+      "Construct",
+      "Direct beta",
+      "Total effect",
+      "Direct CI lower",
+      "Direct CI upper",
+      "NCA d",
+      "NCA p",
+      "High necessity consistency",
+      "Low necessity consistency",
+      "ANN delta RMSE",
+      "ANN SD",
+      "ANN normalized importance (%)"
+    ],
+    "rows": [
+      [
+        "DIR",
+        null,
+        0.4251623024142749,
+        null,
+        null,
+        0.161231884057971,
+        0.09090909090909091,
+        0.746382382253947,
+        0.5657581414364332,
+        0.03620692588651692,
+        0.03355645558556736,
+        6.279711067113426
+      ],
+      [
+        "OA",
+        0.23857017449854895,
+        0.5051317495483405,
+        0.1993844063237726,
+        0.2858719706538413,
+        0.14583333333333334,
+        0.09090909090909091,
+        0.7903386858586747,
+        0.5665757370482275,
+        0.08292269010837089,
+        0.012739430064786294,
+        14.382069784672558
+      ],
+      [
+        "MCP",
+        null,
+        0.09215559872725657,
+        null,
+        null,
+        0.09601449275362318,
+        0.18181818181818182,
+        0.7179341579785089,
+        0.6526212836810787,
+        -0.010959365385871805,
+        0.011492106334616564,
+        0
+      ],
+      [
+        "TMS",
+        0.2137588868512811,
+        0.3565503306197022,
+        0.15448143111667598,
+        0.28307840179891064,
+        0.16145833333333334,
+        0.09090909090909091,
+        0.7070168555811283,
+        0.5959776215484566,
+        0.04336613425050338,
+        0.022784299805602252,
+        7.521400575248071
+      ],
+      [
+        "HDC",
+        0.6348193903521474,
+        0.6348193903521474,
+        0.60094689898401,
+        0.6708651595333665,
+        0.2517361111111111,
+        0.09090909090909091,
+        0.839801102008529,
+        0.48773806926032703,
+        0.5765699329087133,
+        0.2149535532307862,
+        100
+      ]
+    ],
+    "configHeaders": [
+      "Outcome",
+      "Intermediate ID",
+      "Parsimonious ID",
+      "Term",
+      "DIR",
+      "OA",
+      "MCP",
+      "TMS",
+      "HDC"
+    ],
+    "configs": [
+      [
+        "high",
+        1,
+        1,
+        "OA*HDC",
+        "",
+        "●",
+        "",
+        "",
+        "●"
+      ],
+      [
+        "high",
+        1,
+        1,
+        "DIR*TMS*HDC",
+        "●",
+        "",
+        "",
+        "●",
+        "•"
+      ],
+      [
+        "high",
+        1,
+        2,
+        "OA*HDC",
+        "",
+        "●",
+        "",
+        "",
+        "●"
+      ],
+      [
+        "high",
+        1,
+        2,
+        "DIR*TMS*HDC",
+        "•",
+        "",
+        "",
+        "●",
+        "●"
+      ],
+      [
+        "low",
+        1,
+        1,
+        "~OA*~TMS*~HDC",
+        "",
+        "?",
+        "",
+        "?",
+        "?"
+      ],
+      [
+        "low",
+        1,
+        1,
+        "~OA*MCP*~TMS",
+        "",
+        "⊗",
+        "•",
+        "⊗",
+        ""
+      ],
+      [
+        "low",
+        1,
+        1,
+        "~DIR*~HDC",
+        "⊙",
+        "",
+        "",
+        "",
+        "⊗"
+      ]
+    ],
+    "notes": [
+      "Missing values are not zero. No direct path is not evidence of no effect.",
+      "PLS uses latent scores; other methods use indicator means.",
+      "Bootstrap intervals and NCA p-values depend on resampling counts.",
+      "Core/peripheral classification is experimental; alternative solution pairs retained.",
+      "ANN importance is predictive, not causal. IPMA not available in integrated result."
+    ]
+  },
+  "agreement": {
+    "cols": [
+      "Total effect",
+      "NCA d",
+      "High necessity consistency",
+      "ANN delta RMSE"
+    ],
+    "n": 5,
+    "excluded": 0,
+    "W": 0.7625,
+    "pairs": [
+      [
+        "Total effect",
+        "NCA d",
+        0.6
+      ],
+      [
+        "Total effect",
+        "High necessity consistency",
+        0.9
+      ],
+      [
+        "Total effect",
+        "ANN delta RMSE",
+        0.9
+      ],
+      [
+        "NCA d",
+        "High necessity consistency",
+        0.3
+      ],
+      [
+        "NCA d",
+        "ANN delta RMSE",
+        0.7
+      ],
+      [
+        "High necessity consistency",
+        "ANN delta RMSE",
+        0.7
+      ]
+    ],
+    "profiles": [
+      [
+        "DIR",
+        3,
+        3,
+        3,
+        4,
+        1,
+        "Rank variation"
+      ],
+      [
+        "OA",
+        2,
+        4,
+        2,
+        2,
+        2,
+        "Rank divergence"
+      ],
+      [
+        "MCP",
+        5,
+        5,
+        4,
+        5,
+        1,
+        "Rank variation"
+      ],
+      [
+        "TMS",
+        4,
+        2,
+        5,
+        3,
+        3,
+        "Rank divergence"
+      ],
+      [
+        "HDC",
+        1,
+        1,
+        1,
+        1,
+        0,
+        "Identical ranks"
+      ]
+    ]
+  },
+  "findings": [
+    {
+      "type": "F2",
+      "text": "DIR: ranks 3, 3, 3, 4 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Rank variation across distinct analytical perspectives.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          1
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      }
+    },
+    {
+      "type": "F4",
+      "text": "DIR: NCA d = 0.1612, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          1
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      }
+    },
+    {
+      "type": "F3",
+      "text": "OA: ranks 2, 4, 2, 2 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Descriptive rank divergence; not a contradiction or proof of nonlinearity.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          2
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      }
+    },
+    {
+      "type": "F4",
+      "text": "OA: NCA d = 0.1458, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          2
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      }
+    },
+    {
+      "type": "F2",
+      "text": "MCP: ranks 5, 5, 4, 5 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Rank variation across distinct analytical perspectives.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          3
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      }
+    },
+    {
+      "type": "F4",
+      "text": "MCP: NCA d = 0.0960, permutation p = 0.1818. Necessity requires substantive and statistical assessment.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          3
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      }
+    },
+    {
+      "type": "F3",
+      "text": "TMS: ranks 4, 2, 5, 3 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Descriptive rank divergence; not a contradiction or proof of nonlinearity.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          4
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      }
+    },
+    {
+      "type": "F4",
+      "text": "TMS: NCA d = 0.1615, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          4
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      }
+    },
+    {
+      "type": "F1",
+      "text": "HDC: ranks 1, 1, 1, 1 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Identical descriptive ranks.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          5
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      }
+    },
+    {
+      "type": "F4",
+      "text": "HDC: NCA d = 0.2517, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          5
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      }
+    },
+    {
+      "type": "F2",
+      "text": "Descriptive Kendall W = 0.7625 across 5 complete constructs; different estimands and score methods limit interpretation.",
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      }
+    }
+  ],
+  "limitations": [
+    "Missing values are not zero. No direct path is not evidence of no effect.",
+    "PLS uses latent scores; other methods use indicator means.",
+    "Bootstrap intervals and NCA p-values depend on resampling counts.",
+    "Core/peripheral classification is experimental; alternative solution pairs retained.",
+    "ANN importance is predictive, not causal. IPMA not available in integrated result.",
+    "Rank comparisons use complete constructs only; signed total effects, not absolute effects. F2 denotes differing perspectives, not demonstrated complementarity. IPMA unavailable; no imputation. No cross-file merging."
+  ]
+}

@@ -112,3 +112,6 @@ Advanced Publication supports six result schemas, source-specific exports, preci
 
 ## V0.11.14
 Rule-based VSWF Results Writer: six supported input schemas, evidence row links, Markdown and JSON. Partial E5/C5; no literature retrieval or D6 synthesis. Run node test_vswf_engine.js.
+
+## V0.11.14.1
+Evidence Synthesis: import integrated JSON, descriptive ranks, evidence matrix, JSON/CSV/Markdown. IPMA unavailable. No cross-source merging. Run node test_synthesis.js.
