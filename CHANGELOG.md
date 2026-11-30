@@ -69,3 +69,6 @@ Added exploratory MICOM–MGA engine, UI, N300/N600 benchmarks.
 ## V0.12.3.4
 - Predictive assessment UI, reproducible OOF exports, indicator metrics and descriptive paired loss comparisons.
 - Inferential CVPAT remains pending.
+
+## V0.12.3.5
+Advanced NCA: observed scope, dual ceilings, Holm adjustment, bottleneck JSON. Failed permutations suppress inference.
