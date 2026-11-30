@@ -166,3 +166,5 @@ Preflight blocks selected modules on incompatible input; explicit model presets;
 
 ### V0.12.3.10
 NCA reports attempted, valid, failed, hits and possible exceedance-count bounds. Undefined CR-FDH statistics remain undefined; bounds are diagnostics, not validated inferential p-values. Observed scope only. Unified pipeline resolves module-level defaults and hashes requested and resolved settings separately; internal algorithm constants are not fully enumerated. Model preset buttons also replace NCA/QCA/ANN CA predictor lists explicitly. Run `node test_nca_integrity.js` for analytical fixtures and N300/N600 NCA-only regression (500 permutations per test). External R equivalence and browser acceptance pending.
+
+V0.12.3.11: cache-busted NCA scripts, reject legacy permutation payloads, display bounds and counts. Benchmark N300 B=5000, N600 B=500 (execution budget).

@@ -88,3 +88,4 @@ Preflight blocks selected modules on incompatible input; explicit model presets;
 
 ## V0.12.3.10
 - NCA diagnostic exceedance bounds and Holm bounds; resolved module settings fingerprints; model-specific CA predictor presets.
+V0.12.3.11: cache-busted NCA scripts, reject legacy permutation payloads, display bounds and counts. Benchmark N300 B=5000, N600 B=500 (execution budget).
