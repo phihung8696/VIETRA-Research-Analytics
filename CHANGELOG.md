@@ -29,3 +29,6 @@ Added publication.js, publication_ui.js and test_publication.js.
 
 ## V0.11.13.1
 Added publication_plus.js and Advanced Publication UI. Six fixture packages tested; browser PNG not tested.
+
+## V0.11.14
+Added evidence-linked VSWF Results Writer and six benchmark drafts.

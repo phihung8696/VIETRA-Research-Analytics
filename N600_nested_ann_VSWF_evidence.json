@@ -1,0 +1,752 @@
+{
+  "version": "0.11.14",
+  "source": "N600_nested_ann.json",
+  "provenance": "Synthetic software benchmark",
+  "claims": [
+    {
+      "section": "E5 — Predictive importance",
+      "text": "HDC permutation importance: DIR (0.1449), OA (0.1194), TMS (0.0320), DT (0.0083), MCP (-0.0014) in descending raw delta RMSE. Importance is not a signed structural effect.",
+      "evidence": {
+        "source": "N600_nested_ann.json",
+        "table": 1,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "section": "E5 — Predictive performance",
+      "text": "HDC predictive performance, repeat 1: ols recorded the lowest RMSE (0.8051). ols = 0.8051; ann = 0.8244; mean = 0.9989. These are descriptive comparisons, not tests of predictive superiority.",
+      "evidence": {
+        "source": "N600_nested_ann.json",
+        "table": 3,
+        "rows": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "section": "E5 — Predictive importance",
+      "text": "SC permutation importance: OA (0.1092), DIR (0.1055), HDC (0.0586), TMS (0.0308) in descending raw delta RMSE. Importance is not a signed structural effect.",
+      "evidence": {
+        "source": "N600_nested_ann.json",
+        "table": 4,
+        "rows": [
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    },
+    {
+      "section": "E5 — Predictive performance",
+      "text": "SC predictive performance, repeat 1: ols recorded the lowest RMSE (0.7240). ols = 0.7240; ann = 0.7559; mean = 1.0053. These are descriptive comparisons, not tests of predictive superiority.",
+      "evidence": {
+        "source": "N600_nested_ann.json",
+        "table": 6,
+        "rows": [
+          2,
+          1,
+          3
+        ]
+      }
+    },
+    {
+      "section": "E5 — Predictive importance",
+      "text": "CA permutation importance: HDC (0.1871), SC (0.0763), DT (0.0476), DIR (0.0455), OA (-0.0010) in descending raw delta RMSE. Importance is not a signed structural effect.",
+      "evidence": {
+        "source": "N600_nested_ann.json",
+        "table": 7,
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ]
+      }
+    },
+    {
+      "section": "E5 — Predictive performance",
+      "text": "CA predictive performance, repeat 1: ols recorded the lowest RMSE (0.7028). ols = 0.7028; ann = 0.7072; mean = 0.9894. These are descriptive comparisons, not tests of predictive superiority.",
+      "evidence": {
+        "source": "N600_nested_ann.json",
+        "table": 9,
+        "rows": [
+          2,
+          1,
+          3
+        ]
+      }
+    }
+  ],
+  "registry": {
+    "schema": 2,
+    "source": "N600_nested_ann.json",
+    "provenance": "Synthetic software benchmark",
+    "precision": 4,
+    "tables": [
+      {
+        "title": "HDC permutation importance",
+        "headers": [
+          "Predictor",
+          "Delta RMSE",
+          "SD",
+          "Normalized"
+        ],
+        "rows": [
+          [
+            "DIR",
+            0.14490927740752688,
+            0.04525637391611551,
+            100
+          ],
+          [
+            "OA",
+            0.11944680001927743,
+            0.020665335197641688,
+            82.42867686335805
+          ],
+          [
+            "TMS",
+            0.031983382957879496,
+            0.025384550076444645,
+            22.071314915147187
+          ],
+          [
+            "DT",
+            0.008271162442240233,
+            0.010392449502012626,
+            5.707821190067305
+          ],
+          [
+            "MCP",
+            -0.0014241786736829236,
+            0.006971630745606811,
+            0
+          ]
+        ]
+      },
+      {
+        "title": "HDC architecture candidates",
+        "headers": [
+          "Repeat",
+          "Fold",
+          "Architecture",
+          "Inner RMSE",
+          "Selected"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "4",
+            0.8264001161407472,
+            true
+          ],
+          [
+            1,
+            1,
+            "8–4",
+            0.8314067181679929,
+            false
+          ],
+          [
+            1,
+            1,
+            "8",
+            0.8341910019109516,
+            false
+          ],
+          [
+            1,
+            2,
+            "4",
+            0.8239972766262945,
+            true
+          ],
+          [
+            1,
+            2,
+            "8",
+            0.8246945795384344,
+            false
+          ],
+          [
+            1,
+            2,
+            "8–4",
+            0.8608459247260419,
+            false
+          ],
+          [
+            1,
+            3,
+            "8",
+            0.8283025386530816,
+            true
+          ],
+          [
+            1,
+            3,
+            "4",
+            0.8415753111587746,
+            false
+          ],
+          [
+            1,
+            3,
+            "8–4",
+            0.8706148313774679,
+            false
+          ],
+          [
+            1,
+            4,
+            "8",
+            0.8301100738340123,
+            true
+          ],
+          [
+            1,
+            4,
+            "4",
+            0.8484951003383832,
+            false
+          ],
+          [
+            1,
+            4,
+            "8–4",
+            0.8562770355706583,
+            false
+          ],
+          [
+            1,
+            5,
+            "4",
+            0.823259157726621,
+            true
+          ],
+          [
+            1,
+            5,
+            "8",
+            0.8474024960766151,
+            false
+          ],
+          [
+            1,
+            5,
+            "8–4",
+            0.8487379801392086,
+            false
+          ]
+        ]
+      },
+      {
+        "title": "HDC predictive performance",
+        "headers": [
+          "Repeat",
+          "Method",
+          "RMSE",
+          "MAE",
+          "R²"
+        ],
+        "rows": [
+          [
+            1,
+            "ann",
+            0.8244406582199212,
+            0.6563672978787055,
+            0.31791551574660226
+          ],
+          [
+            1,
+            "ols",
+            0.8051226824457433,
+            0.6399856303786404,
+            0.34950570523332625
+          ],
+          [
+            1,
+            "mean",
+            0.9989228682442841,
+            0.7800677083333338,
+            -0.0013439513760222788
+          ]
+        ]
+      },
+      {
+        "title": "SC permutation importance",
+        "headers": [
+          "Predictor",
+          "Delta RMSE",
+          "SD",
+          "Normalized"
+        ],
+        "rows": [
+          [
+            "OA",
+            0.10924956790904936,
+            0.03544315400002378,
+            100
+          ],
+          [
+            "DIR",
+            0.10549288647048374,
+            0.029068034015564955,
+            96.56137638759994
+          ],
+          [
+            "HDC",
+            0.05859064203792998,
+            0.02678471085811589,
+            53.630090406130385
+          ],
+          [
+            "TMS",
+            0.030803970186067,
+            0.013000654356607438,
+            28.19596523412469
+          ]
+        ]
+      },
+      {
+        "title": "SC architecture candidates",
+        "headers": [
+          "Repeat",
+          "Fold",
+          "Architecture",
+          "Inner RMSE",
+          "Selected"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "8",
+            0.7513445465775882,
+            true
+          ],
+          [
+            1,
+            1,
+            "8–4",
+            0.7564646566866768,
+            false
+          ],
+          [
+            1,
+            1,
+            "4",
+            0.7600990509918077,
+            false
+          ],
+          [
+            1,
+            2,
+            "4",
+            0.7305098877353021,
+            true
+          ],
+          [
+            1,
+            2,
+            "8",
+            0.7331876590049063,
+            false
+          ],
+          [
+            1,
+            2,
+            "8–4",
+            0.7538571921293137,
+            false
+          ],
+          [
+            1,
+            3,
+            "4",
+            0.7615169153657552,
+            true
+          ],
+          [
+            1,
+            3,
+            "8",
+            0.7620155242314698,
+            false
+          ],
+          [
+            1,
+            3,
+            "8–4",
+            0.7822996368356778,
+            false
+          ],
+          [
+            1,
+            4,
+            "8",
+            0.7625921174062648,
+            true
+          ],
+          [
+            1,
+            4,
+            "4",
+            0.7800207761824017,
+            false
+          ],
+          [
+            1,
+            4,
+            "8–4",
+            0.7862685215419366,
+            false
+          ],
+          [
+            1,
+            5,
+            "8–4",
+            0.7528591454523108,
+            true
+          ],
+          [
+            1,
+            5,
+            "8",
+            0.7671026975596862,
+            false
+          ],
+          [
+            1,
+            5,
+            "4",
+            0.7738870575366066,
+            false
+          ]
+        ]
+      },
+      {
+        "title": "SC predictive performance",
+        "headers": [
+          "Repeat",
+          "Method",
+          "RMSE",
+          "MAE",
+          "R²"
+        ],
+        "rows": [
+          [
+            1,
+            "ann",
+            0.7559269081784875,
+            0.6027823617519019,
+            0.43303893416222217
+          ],
+          [
+            1,
+            "ols",
+            0.7240199064900777,
+            0.575373306421744,
+            0.47989067475536873
+          ],
+          [
+            1,
+            "mean",
+            1.0053217228793254,
+            0.7953142361111121,
+            -0.0027756049758194123
+          ]
+        ]
+      },
+      {
+        "title": "CA permutation importance",
+        "headers": [
+          "Predictor",
+          "Delta RMSE",
+          "SD",
+          "Normalized"
+        ],
+        "rows": [
+          [
+            "HDC",
+            0.1870507404059454,
+            0.047492171471162276,
+            100.00000000000001
+          ],
+          [
+            "SC",
+            0.07633492150897495,
+            0.02852013081109805,
+            40.80974036419727
+          ],
+          [
+            "DT",
+            0.04757400997986937,
+            0.021692246788469566,
+            25.43374587912469
+          ],
+          [
+            "DIR",
+            0.04547630283691011,
+            0.022055116555858022,
+            24.312281650537987
+          ],
+          [
+            "OA",
+            -0.0009993403772410494,
+            0.015541969779630715,
+            0
+          ]
+        ]
+      },
+      {
+        "title": "CA architecture candidates",
+        "headers": [
+          "Repeat",
+          "Fold",
+          "Architecture",
+          "Inner RMSE",
+          "Selected"
+        ],
+        "rows": [
+          [
+            1,
+            1,
+            "4",
+            0.7015803073767335,
+            true
+          ],
+          [
+            1,
+            1,
+            "8",
+            0.704752959696282,
+            false
+          ],
+          [
+            1,
+            1,
+            "8–4",
+            0.7199988016740994,
+            false
+          ],
+          [
+            1,
+            2,
+            "4",
+            0.6992738689450894,
+            true
+          ],
+          [
+            1,
+            2,
+            "8",
+            0.7146943188118109,
+            false
+          ],
+          [
+            1,
+            2,
+            "8–4",
+            0.7156825019414949,
+            false
+          ],
+          [
+            1,
+            3,
+            "4",
+            0.7103674550139246,
+            true
+          ],
+          [
+            1,
+            3,
+            "8",
+            0.7189977930017393,
+            false
+          ],
+          [
+            1,
+            3,
+            "8–4",
+            0.7438404236506152,
+            false
+          ],
+          [
+            1,
+            4,
+            "8",
+            0.6998235761375187,
+            true
+          ],
+          [
+            1,
+            4,
+            "4",
+            0.7049047035622414,
+            false
+          ],
+          [
+            1,
+            4,
+            "8–4",
+            0.7424172582632126,
+            false
+          ],
+          [
+            1,
+            5,
+            "8",
+            0.70037090762218,
+            true
+          ],
+          [
+            1,
+            5,
+            "4",
+            0.7081643568117778,
+            false
+          ],
+          [
+            1,
+            5,
+            "8–4",
+            0.7374805985525221,
+            false
+          ]
+        ]
+      },
+      {
+        "title": "CA predictive performance",
+        "headers": [
+          "Repeat",
+          "Method",
+          "RMSE",
+          "MAE",
+          "R²"
+        ],
+        "rows": [
+          [
+            1,
+            "ann",
+            0.7072094268091806,
+            0.5638041119097837,
+            0.48785462020183423
+          ],
+          [
+            1,
+            "ols",
+            0.7028417421531377,
+            0.559632832796698,
+            0.49416104650813586
+          ],
+          [
+            1,
+            "mean",
+            0.9893845743377545,
+            0.7763958333333337,
+            -0.0023685848410570642
+          ]
+        ]
+      }
+    ],
+    "figures": [
+      {
+        "name": "figure_1",
+        "title": "HDC permutation importance (delta RMSE)",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"260\" viewBox=\"0 0 760 260\"><rect width=\"760\" height=\"260\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" fill=\"#222\" font-size=\"14\"><text x=\"20\" y=\"28\" font-size=\"18\">HDC permutation importance (delta RMSE)</text><line x1=\"234.08761645467374\" x2=\"234.08761645467374\" y1=\"44\" y2=\"235\" stroke=\"#555\"/><text x=\"220\" y=\"64\" text-anchor=\"end\">DIR</text><rect x=\"234.08761645467374\" y=\"49\" width=\"415.9123835453263\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"64\">0.1449</text><text x=\"220\" y=\"98\" text-anchor=\"end\">OA</text><rect x=\"234.08761645467374\" y=\"83\" width=\"342.83107466726733\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"98\">0.1194</text><text x=\"220\" y=\"132\" text-anchor=\"end\">TMS</text><rect x=\"234.08761645467374\" y=\"117\" width=\"91.7973319433838\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"132\">0.0320</text><text x=\"220\" y=\"166\" text-anchor=\"end\">DT</text><rect x=\"234.08761645467374\" y=\"151\" width=\"23.739535160114116\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"166\">0.0083</text><text x=\"220\" y=\"200\" text-anchor=\"end\">MCP</text><rect x=\"230\" y=\"185\" width=\"4.087616454673736\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"200\">-0.0014</text></g></svg>"
+      },
+      {
+        "name": "figure_2",
+        "title": "SC permutation importance (delta RMSE)",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"226\" viewBox=\"0 0 760 226\"><rect width=\"760\" height=\"226\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" fill=\"#222\" font-size=\"14\"><text x=\"20\" y=\"28\" font-size=\"18\">SC permutation importance (delta RMSE)</text><line x1=\"230\" x2=\"230\" y1=\"44\" y2=\"201\" stroke=\"#555\"/><text x=\"220\" y=\"64\" text-anchor=\"end\">OA</text><rect x=\"230\" y=\"49\" width=\"420\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"64\">0.1092</text><text x=\"220\" y=\"98\" text-anchor=\"end\">DIR</text><rect x=\"230\" y=\"83\" width=\"405.5577808279197\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"98\">0.1055</text><text x=\"220\" y=\"132\" text-anchor=\"end\">HDC</text><rect x=\"230\" y=\"117\" width=\"225.2463797057476\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"132\">0.0586</text><text x=\"220\" y=\"166\" text-anchor=\"end\">TMS</text><rect x=\"230\" y=\"151\" width=\"118.42305398332371\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"166\">0.0308</text></g></svg>"
+      },
+      {
+        "name": "figure_3",
+        "title": "CA permutation importance (delta RMSE)",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"760\" height=\"260\" viewBox=\"0 0 760 260\"><rect width=\"760\" height=\"260\" fill=\"white\"/><g font-family=\"Arial,sans-serif\" fill=\"#222\" font-size=\"14\"><text x=\"20\" y=\"28\" font-size=\"18\">CA permutation importance (delta RMSE)</text><line x1=\"232.2319743586027\" x2=\"232.2319743586027\" y1=\"44\" y2=\"235\" stroke=\"#555\"/><text x=\"220\" y=\"64\" text-anchor=\"end\">HDC</text><rect x=\"232.2319743586027\" y=\"49\" width=\"417.7680256413973\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"64\">0.1871</text><text x=\"220\" y=\"98\" text-anchor=\"end\">SC</text><rect x=\"232.2319743586027\" y=\"83\" width=\"170.4900465888873\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"98\">0.0763</text><text x=\"220\" y=\"132\" text-anchor=\"end\">DT</text><rect x=\"232.2319743586027\" y=\"117\" width=\"106.25405800586947\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"132\">0.0476</text><text x=\"220\" y=\"166\" text-anchor=\"end\">DIR</text><rect x=\"232.2319743586027\" y=\"151\" width=\"101.56893903982825\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"166\">0.0455</text><text x=\"220\" y=\"200\" text-anchor=\"end\">OA</text><rect x=\"230\" y=\"185\" width=\"2.231974358602713\" height=\"20\" fill=\"#216779\"/><text x=\"660\" y=\"200\">-0.0010</text></g></svg>"
+      }
+    ],
+    "limitations": [
+      "Export only; no new statistical estimation.",
+      "Separate sources are not automatically merged.",
+      "No inference from rank or prediction alone.",
+      "F",
+      "i",
+      "x",
+      "e",
+      "d",
+      " ",
+      "s",
+      "u",
+      "p",
+      "l",
+      "c",
+      "o",
+      "r",
+      ";",
+      "n",
+      "t",
+      "a",
+      "A",
+      "N",
+      "y",
+      "g",
+      "b",
+      "f",
+      ".",
+      "-",
+      "P",
+      "L",
+      "S",
+      "m"
+    ]
+  },
+  "limitations": [
+    "Export only; no new statistical estimation.",
+    "Separate sources are not automatically merged.",
+    "No inference from rank or prediction alone.",
+    "F",
+    "i",
+    "x",
+    "e",
+    "d",
+    " ",
+    "s",
+    "u",
+    "p",
+    "l",
+    "c",
+    "o",
+    "r",
+    ";",
+    "n",
+    "t",
+    "a",
+    "A",
+    "N",
+    "y",
+    "g",
+    "b",
+    "f",
+    ".",
+    "-",
+    "P",
+    "L",
+    "S",
+    "m",
+    "Rule-based draft; no external literature verification.",
+    "E5 and C5 partial implementation; D6 discussion requires verified literature and theory."
+  ]
+}

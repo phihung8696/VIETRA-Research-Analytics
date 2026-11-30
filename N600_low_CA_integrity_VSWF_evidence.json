@@ -1,0 +1,1207 @@
+{
+  "version": "0.11.14",
+  "source": "N600_low_CA_integrity.json",
+  "provenance": "Synthetic software benchmark",
+  "claims": [
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 1 CA low complex: ~DIR*~OA*DT*~HDC*~SC + ~DIR*~OA*~TMS*~HDC*~SC + ~DIR*~OA*~MCP*~HDC*~SC (consistency = 0.9314, coverage = 0.5334, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 1,
+        "rows": [
+          1
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 1 CA low parsimonious: ~HDC (consistency = 0.8142, coverage = 0.8192, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 2,
+        "rows": [
+          1
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 1 CA low intermediate: ~HDC (consistency = 0.8142, coverage = 0.8192, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 3,
+        "rows": [
+          1
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 2 CA low complex: ~DIR*~MCP*~TMS*~DT*~HDC*~SC + ~DIR*MCP*~TMS*DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.9224, coverage = 0.5897, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 5,
+        "rows": [
+          1
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 2 CA low parsimonious: ~DIR*~TMS*~HDC + ~DIR*~OA*~HDC*~SC (consistency = 0.9005, coverage = 0.6364, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 6,
+        "rows": [
+          1
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 2 CA low parsimonious: OA*~TMS*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.9105, coverage = 0.6302, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 6,
+        "rows": [
+          2
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 2 CA low intermediate: ~DIR*~TMS*~HDC + ~DIR*~OA*~HDC*~SC (consistency = 0.9005, coverage = 0.6364, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 7,
+        "rows": [
+          1
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 2 CA low intermediate: OA*~TMS*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.9105, coverage = 0.6302, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 7,
+        "rows": [
+          2
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low complex: ~DIR*~MCP*~TMS*~DT*~HDC*~SC + ~DIR*MCP*~TMS*DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.9224, coverage = 0.5898, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 10,
+        "rows": [
+          1
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC + ~DIR*OA*MCP*DT (consistency = 0.8791, coverage = 0.6448, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          1
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: ~DIR*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC (consistency = 0.9046, coverage = 0.6316, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          2
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: ~DIR*MCP*~HDC*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC (consistency = 0.9161, coverage = 0.6244, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          3
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: OA*MCP*~HDC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC (consistency = 0.8810, coverage = 0.6836, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          4
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: OA*MCP*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC (consistency = 0.8787, coverage = 0.6711, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          5
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*MCP*DT (consistency = 0.8808, coverage = 0.6405, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          6
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.9066, coverage = 0.6273, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          7
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*MCP*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.9223, coverage = 0.6066, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          8
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: OA*MCP*~HDC + ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.8854, coverage = 0.6658, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          9
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low parsimonious: OA*MCP*~SC + ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.8803, coverage = 0.6711, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 11,
+        "rows": [
+          10
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC + ~DIR*OA*MCP*DT (consistency = 0.8791, coverage = 0.6448, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          1
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: ~DIR*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC (consistency = 0.9046, coverage = 0.6316, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          2
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: ~DIR*MCP*~HDC*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC (consistency = 0.9161, coverage = 0.6244, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          3
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: OA*MCP*DT*~HDC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC (consistency = 0.8933, coverage = 0.6605, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          4
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: OA*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC (consistency = 0.8872, coverage = 0.6538, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          5
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*MCP*DT (consistency = 0.8808, coverage = 0.6405, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          6
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.9066, coverage = 0.6273, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          7
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*MCP*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.9223, coverage = 0.6066, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          8
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: OA*MCP*DT*~HDC + ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.8982, coverage = 0.6427, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          9
+        ]
+      }
+    },
+    {
+      "section": "C5 — Reported configurations",
+      "text": "Analysis 3 CA low intermediate: OA*MCP*DT*~SC + ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC (consistency = 0.8890, coverage = 0.6495, reported validity = true). No causal or core-condition claim is inferred from these statistics alone.",
+      "evidence": {
+        "source": "N600_low_CA_integrity.json",
+        "table": 12,
+        "rows": [
+          10
+        ]
+      }
+    }
+  ],
+  "registry": {
+    "schema": 2,
+    "source": "N600_low_CA_integrity.json",
+    "provenance": "Synthetic software benchmark",
+    "precision": 4,
+    "tables": [
+      {
+        "title": "Analysis 1 CA low complex",
+        "headers": [
+          "Model",
+          "Expression",
+          "Consistency",
+          "Coverage",
+          "Valid"
+        ],
+        "rows": [
+          [
+            1,
+            "~DIR*~OA*DT*~HDC*~SC + ~DIR*~OA*~TMS*~HDC*~SC + ~DIR*~OA*~MCP*~HDC*~SC",
+            0.9314046869429442,
+            0.5333686672283648,
+            true
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 1 CA low parsimonious",
+        "headers": [
+          "Model",
+          "Expression",
+          "Consistency",
+          "Coverage",
+          "Valid"
+        ],
+        "rows": [
+          [
+            1,
+            "~HDC",
+            0.814153314747249,
+            0.8191685723516778,
+            true
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 1 CA low intermediate",
+        "headers": [
+          "Model",
+          "Expression",
+          "Consistency",
+          "Coverage",
+          "Valid"
+        ],
+        "rows": [
+          [
+            1,
+            "~HDC",
+            0.814153314747249,
+            0.8191685723516778,
+            true
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 1 CA low reported symbols I1 P1",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "-----0-",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "⊗",
+            ""
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 2 CA low complex",
+        "headers": [
+          "Model",
+          "Expression",
+          "Consistency",
+          "Coverage",
+          "Valid"
+        ],
+        "rows": [
+          [
+            1,
+            "~DIR*~MCP*~TMS*~DT*~HDC*~SC + ~DIR*MCP*~TMS*DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.9223737974577644,
+            0.5897445476476252,
+            true
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 2 CA low parsimonious",
+        "headers": [
+          "Model",
+          "Expression",
+          "Consistency",
+          "Coverage",
+          "Valid"
+        ],
+        "rows": [
+          [
+            1,
+            "~DIR*~TMS*~HDC + ~DIR*~OA*~HDC*~SC",
+            0.900546990118195,
+            0.6364494267530374,
+            true
+          ],
+          [
+            2,
+            "OA*~TMS*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.9104672408582188,
+            0.6301803896223557,
+            true
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 2 CA low intermediate",
+        "headers": [
+          "Model",
+          "Expression",
+          "Consistency",
+          "Coverage",
+          "Valid"
+        ],
+        "rows": [
+          [
+            1,
+            "~DIR*~TMS*~HDC + ~DIR*~OA*~HDC*~SC",
+            0.900546990118195,
+            0.6364494267530374,
+            true
+          ],
+          [
+            2,
+            "OA*~TMS*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.9104672408582188,
+            0.6301803896223557,
+            true
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 2 CA low reported symbols I1 P1",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "0--0-0-",
+            "⊗",
+            "",
+            "",
+            "⊗",
+            "",
+            "⊗",
+            ""
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 2 CA low reported symbols I2 P2",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "-1-0-00",
+            "",
+            "●",
+            "",
+            "⊗",
+            "",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low complex",
+        "headers": [
+          "Model",
+          "Expression",
+          "Consistency",
+          "Coverage",
+          "Valid"
+        ],
+        "rows": [
+          [
+            1,
+            "~DIR*~MCP*~TMS*~DT*~HDC*~SC + ~DIR*MCP*~TMS*DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.9223684415277079,
+            0.5897824916288466,
+            true
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low parsimonious",
+        "headers": [
+          "Model",
+          "Expression",
+          "Consistency",
+          "Coverage",
+          "Valid"
+        ],
+        "rows": [
+          [
+            1,
+            "~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC + ~DIR*OA*MCP*DT",
+            0.8791460681139901,
+            0.6447865388308264,
+            true
+          ],
+          [
+            2,
+            "~DIR*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC",
+            0.9046250356569308,
+            0.631581752660084,
+            true
+          ],
+          [
+            3,
+            "~DIR*MCP*~HDC*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC",
+            0.9160791258986244,
+            0.6243651102611135,
+            true
+          ],
+          [
+            4,
+            "OA*MCP*~HDC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC",
+            0.8810418364791746,
+            0.6835512460242336,
+            true
+          ],
+          [
+            5,
+            "OA*MCP*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC",
+            0.878692764395698,
+            0.6711077488605679,
+            true
+          ],
+          [
+            6,
+            "~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*MCP*DT",
+            0.8808499542967025,
+            0.640493462380749,
+            true
+          ],
+          [
+            7,
+            "~DIR*~TMS*~DT*~HDC*~SC + ~DIR*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC",
+            0.9066474685454047,
+            0.6272886762100064,
+            true
+          ],
+          [
+            8,
+            "~DIR*~TMS*~DT*~HDC*~SC + ~DIR*MCP*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.9223271170703791,
+            0.6065806314065454,
+            true
+          ],
+          [
+            9,
+            "OA*MCP*~HDC + ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.8853928339807724,
+            0.6657667671696654,
+            true
+          ],
+          [
+            10,
+            "OA*MCP*~SC + ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.8802930562751975,
+            0.6710656668059004,
+            true
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low intermediate",
+        "headers": [
+          "Model",
+          "Expression",
+          "Consistency",
+          "Coverage",
+          "Valid"
+        ],
+        "rows": [
+          [
+            1,
+            "~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC + ~DIR*OA*MCP*DT",
+            0.8791460681139901,
+            0.6447865388308264,
+            true
+          ],
+          [
+            2,
+            "~DIR*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC",
+            0.9046250356569308,
+            0.631581752660084,
+            true
+          ],
+          [
+            3,
+            "~DIR*MCP*~HDC*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC",
+            0.9160791258986244,
+            0.6243651102611135,
+            true
+          ],
+          [
+            4,
+            "OA*MCP*DT*~HDC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC",
+            0.8932681215141455,
+            0.6604785552476861,
+            true
+          ],
+          [
+            5,
+            "OA*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*~TMS*~DT*~SC",
+            0.8872287566509629,
+            0.6538053001564436,
+            true
+          ],
+          [
+            6,
+            "~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC + ~DIR*OA*MCP*DT",
+            0.8808499542967025,
+            0.640493462380749,
+            true
+          ],
+          [
+            7,
+            "~DIR*~TMS*~DT*~HDC*~SC + ~DIR*MCP*DT*~SC + ~DIR*~OA*~HDC*~SC",
+            0.9066474685454047,
+            0.6272886762100064,
+            true
+          ],
+          [
+            8,
+            "~DIR*~TMS*~DT*~HDC*~SC + ~DIR*MCP*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.9223271170703791,
+            0.6065806314065454,
+            true
+          ],
+          [
+            9,
+            "OA*MCP*DT*~HDC + ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.8982491517500698,
+            0.6426940763931179,
+            true
+          ],
+          [
+            10,
+            "OA*MCP*DT*~SC + ~DIR*~TMS*~DT*~HDC*~SC + ~DIR*~OA*~HDC*~SC",
+            0.8889941317272901,
+            0.6495122237063661,
+            true
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I1 P1",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "01-00-0",
+            "⊗",
+            "●",
+            "",
+            "⊗",
+            "⊗",
+            "",
+            "⊗"
+          ],
+          [
+            "011-1--",
+            "⊗",
+            "●",
+            "●",
+            "",
+            "●",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I2 P2",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "0-1-1-0",
+            "⊗",
+            "",
+            "●",
+            "",
+            "●",
+            "",
+            "⊗"
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "01-00-0",
+            "⊗",
+            "●",
+            "",
+            "⊗",
+            "⊗",
+            "",
+            "⊗"
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I3 P3",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "0-1--00",
+            "⊗",
+            "",
+            "●",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "01-00-0",
+            "⊗",
+            "●",
+            "",
+            "⊗",
+            "⊗",
+            "",
+            "⊗"
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I4 P4",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "-11-10-",
+            "",
+            "●",
+            "●",
+            "",
+            "•",
+            "⊗",
+            ""
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "01-00-0",
+            "⊗",
+            "●",
+            "",
+            "⊗",
+            "⊗",
+            "",
+            "⊗"
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I5 P5",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "-11-1-0",
+            "",
+            "●",
+            "●",
+            "",
+            "•",
+            "",
+            "⊗"
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "01-00-0",
+            "⊗",
+            "●",
+            "",
+            "⊗",
+            "⊗",
+            "",
+            "⊗"
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I6 P6",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "0--0000",
+            "⊗",
+            "",
+            "",
+            "⊗",
+            "⊗",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "011-1--",
+            "⊗",
+            "●",
+            "●",
+            "",
+            "●",
+            "",
+            ""
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I7 P7",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "0--0000",
+            "⊗",
+            "",
+            "",
+            "⊗",
+            "⊗",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "0-1-1-0",
+            "⊗",
+            "",
+            "●",
+            "",
+            "●",
+            "",
+            "⊗"
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I8 P8",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "0--0000",
+            "⊗",
+            "",
+            "",
+            "⊗",
+            "⊗",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "0-1--00",
+            "⊗",
+            "",
+            "●",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I9 P9",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "-11-10-",
+            "",
+            "●",
+            "●",
+            "",
+            "•",
+            "⊗",
+            ""
+          ],
+          [
+            "0--0000",
+            "⊗",
+            "",
+            "",
+            "⊗",
+            "⊗",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ]
+        ]
+      },
+      {
+        "title": "Analysis 3 CA low reported symbols I10 P10",
+        "headers": [
+          "Term",
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "DT",
+          "HDC",
+          "SC"
+        ],
+        "rows": [
+          [
+            "-11-1-0",
+            "",
+            "●",
+            "●",
+            "",
+            "•",
+            "",
+            "⊗"
+          ],
+          [
+            "0--0000",
+            "⊗",
+            "",
+            "",
+            "⊗",
+            "⊗",
+            "⊗",
+            "⊗"
+          ],
+          [
+            "00---00",
+            "⊗",
+            "⊗",
+            "",
+            "",
+            "",
+            "⊗",
+            "⊗"
+          ]
+        ]
+      }
+    ],
+    "figures": [],
+    "limitations": [
+      "Export only; no new statistical estimation.",
+      "Separate sources are not automatically merged.",
+      "No inference from rank or prediction alone.",
+      "Directions refer to selected outcome; no automatic inversion. Intermediate rule is experimental, not ESA.",
+      "Symbols are reproduced as supplied; intermediate rule is experimental, not ESA."
+    ]
+  },
+  "limitations": [
+    "Export only; no new statistical estimation.",
+    "Separate sources are not automatically merged.",
+    "No inference from rank or prediction alone.",
+    "Directions refer to selected outcome; no automatic inversion. Intermediate rule is experimental, not ESA.",
+    "Symbols are reproduced as supplied; intermediate rule is experimental, not ESA.",
+    "Rule-based draft; no external literature verification.",
+    "E5 and C5 partial implementation; D6 discussion requires verified literature and theory."
+  ]
+}

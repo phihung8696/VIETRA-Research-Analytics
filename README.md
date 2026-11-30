@@ -109,3 +109,6 @@ Publication Export: import integrated or ANN statistics JSON; native DOCX, XLSX,
 
 ## V0.11.13.1
 Advanced Publication supports six result schemas, source-specific exports, precision 2–8, SVG and browser 3x PNG. PNG DPI metadata not guaranteed. No new statistical inference.
+
+## V0.11.14
+Rule-based VSWF Results Writer: six supported input schemas, evidence row links, Markdown and JSON. Partial E5/C5; no literature retrieval or D6 synthesis. Run node test_vswf_engine.js.
