@@ -1,0 +1,9 @@
+Configurational analysis (N=300; Unverified). Calibration: percentile; frequency 3, consistency 0.8, PRI 0.5. Exact crossover cases are excluded from truth-row frequencies, not fuzzy metrics.
+High CA: No condition reached the descriptive necessity threshold of 0.90. 1 intermediate solution(s) under the experimental directional rule.
+OA*HDC + DIR*TMS*HDC + DIR*MCP*HDC: solution consistency 0.856, coverage 0.765. OA*HDC (consistency 0.889, raw coverage 0.640, unique coverage 0.178); DIR*TMS*HDC (consistency 0.913, raw coverage 0.467, unique coverage 0.030); DIR*MCP*HDC (consistency 0.868, raw coverage 0.464, unique coverage 0.027)
+Holdout evaluation (training-derived calibration where applicable): OA*~TMS*HDC + OA*MCP*HDC + DIR*TMS*HDC + DIR*MCP*HDC: test consistency 0.852, coverage 0.725
+
+Low CA: No condition reached the descriptive necessity threshold of 0.90. 1 intermediate solution(s) under the experimental directional rule.
+~OA*~TMS*~HDC + ~DIR*~HDC + ~DIR*~OA*MCP*~TMS: solution consistency 0.827, coverage 0.789. ~OA*~TMS*~HDC (consistency 0.940, raw coverage 0.470, unique coverage 0.117); ~DIR*~HDC (consistency 0.828, raw coverage 0.658, unique coverage 0.305); ~DIR*~OA*MCP*~TMS (consistency 0.903, raw coverage 0.270, unique coverage 0.014)
+Holdout evaluation (training-derived calibration where applicable): ~OA*~TMS*~HDC + ~DIR*TMS*~HDC + ~DIR*~MCP*~HDC: test consistency 0.882, coverage 0.712
+Interpretation is descriptive; core/peripheral classification and directional minimization remain experimental. No external equivalence established.

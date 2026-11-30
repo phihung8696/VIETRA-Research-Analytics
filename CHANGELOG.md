@@ -4,3 +4,6 @@
 - Reopen integrated results in Scientific Writing Studio.
 - N300/N600 score tests and regression tests; see VALIDATION.txt.
 - External source audit, adapters, browser tests and independent statistical benchmarks remain pending.
+
+## V0.11.9
+- QCA Lab: registry-based composite scores, training-only percentile calibration, high/low solutions, RoN, robustness, holdout, CSV/JSON/narrative exports.
