@@ -1,1 +1,2 @@
-﻿# VIETRA PLS-SEM Core
+# VIETRA PLS-SEM Core V0.3
+Static browser dashboard. Open index.html or deploy repository root via GitHub Pages. Load PLS synthetic demo or import numeric CSV in Data Manager. Specify constructs and directed paths as JSON, then Run PLS-SEM. Export individual tables as CSV. Reflective Mode A only; path weighting, standardized scores, complete data, acyclic paths, first indicator orientation. No bootstrapping or external benchmark validation. Synthetic demo is not empirical evidence. Run `node test.js` for basic analytical checks. NCA, fsQCA and ANN remain planned. No external dependencies.
