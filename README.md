@@ -133,3 +133,9 @@ Open Research Pipeline, import N300_integrated_results.json or run an active res
 
 ## V0.12.1 Reproducibility Manager
 JSON archive with canonical SHA-256 fingerprints, explicit seed, hypothesis metadata, run history and verification. Use HTTPS or localhost. Archive includes raw data; do not publish private archives. Hashes are not signatures. Comparison available in JS API. No automatic persistence or cross-platform validation.
+
+## V0.12.2
+Unified dashboard: import pipeline or integrated JSON; reassemble evidence and audits; view 21 benchmark tables and export JSON. Hosted demo requires HTTP(S). No independent estimation or browser acceptance yet.
+
+## V0.12.3.1
+Advanced Analytical Pipeline: explicit seed, reference-level total effects, conditional indirect contrasts, directional hypothesis registry. N300/N600 synthetic tests use 100 resamples, no controls. Browser and external equivalence not tested.

@@ -53,3 +53,9 @@ Added Research Pipeline orchestration, integrity gate and research ZIP; imported
 
 ## 0.12.1
 Added Reproducibility Manager, archive verification, rerun fingerprints and mutation tests.
+
+## 0.12.2
+Added unified dashboard and two N300 fixture tests.
+
+## 0.12.3.1
+Added advanced pipeline UI and bootstrap reference totals and contrasts.
