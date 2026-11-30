@@ -11,3 +11,6 @@
 ## V0.11.11
 - Numerical inspector and crossover sensitivity; global import synchronization and version label fix.
 - 26 Node regression scripts passed.
+
+## V0.11.11.1
+- Solution integrity inspector and explicit outcome directions.

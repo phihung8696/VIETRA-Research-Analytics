@@ -88,3 +88,6 @@ Open External Benchmark in the sidebar, upload VIETRA_N600_SaNaSoft_Scores.csv, 
 
 ## V0.11.11 Numerical Validation
 Load the eight-column synthetic N600 score CSV in Numerical Validation. Import replaces the global dataset and clears the active project/results, as with Data Manager. Select outcome, conditions, anchors (triple or construct-keyed JSON), directional expectations and thresholds. Run three crossover policies. Exact retains 0.5 in fuzzy metrics but excludes ambiguous condition rows from frequency assignment; up/down perturb all exact memberships, including outcome, to 0.501/0.499. These are sensitivity scenarios, not recommended universal corrections. Export JSON includes case memberships, necessity, truth tables and all three solution types. Existing conservative directional minimizer is unchanged; ESA and external numerical equivalence remain unverified. No browser end-to-end test in this release.
+
+## V0.11.11.1
+Numerical Validation adds prime implicant charts, Boolean coverage checks, remainder disclosure and compatible model-pair inspection. Directions refer to selected outcome; toggling low outcome resets them to unknown. Experimental intermediate rule unchanged; no ESA or external equivalence certification.

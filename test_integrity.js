@@ -1,0 +1,1 @@
+const assert=require('assert'),{audit}=require('./integrity');const fs=require('fs');const r=JSON.parse(fs.readFileSync('N600_numerical_audit.json'));for(const x of r){let a=audit(x);for(const m of Object.values(a.modes))assert(m.models.every(s=>s.valid));}console.log('Integrity checks passed');
