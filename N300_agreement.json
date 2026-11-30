@@ -1,0 +1,90 @@
+{
+  "cols": [
+    "Total effect",
+    "NCA d",
+    "High necessity consistency",
+    "ANN delta RMSE"
+  ],
+  "n": 5,
+  "excluded": 0,
+  "W": 0.7625,
+  "pairs": [
+    [
+      "Total effect",
+      "NCA d",
+      0.6
+    ],
+    [
+      "Total effect",
+      "High necessity consistency",
+      0.9
+    ],
+    [
+      "Total effect",
+      "ANN delta RMSE",
+      0.9
+    ],
+    [
+      "NCA d",
+      "High necessity consistency",
+      0.3
+    ],
+    [
+      "NCA d",
+      "ANN delta RMSE",
+      0.7
+    ],
+    [
+      "High necessity consistency",
+      "ANN delta RMSE",
+      0.7
+    ]
+  ],
+  "profiles": [
+    [
+      "DIR",
+      3,
+      3,
+      3,
+      4,
+      1,
+      "Rank variation"
+    ],
+    [
+      "OA",
+      2,
+      4,
+      2,
+      2,
+      2,
+      "Rank divergence"
+    ],
+    [
+      "MCP",
+      5,
+      5,
+      4,
+      5,
+      1,
+      "Rank variation"
+    ],
+    [
+      "TMS",
+      4,
+      2,
+      5,
+      3,
+      3,
+      "Rank divergence"
+    ],
+    [
+      "HDC",
+      1,
+      1,
+      1,
+      1,
+      0,
+      "Identical ranks"
+    ]
+  ]
+}

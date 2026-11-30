@@ -1,0 +1,7 @@
+"Method A","Method B","rho"
+"Total effect","NCA d","0.6"
+"Total effect","High necessity consistency","0.9"
+"Total effect","ANN delta RMSE","0.9"
+"NCA d","High necessity consistency","0.3"
+"NCA d","ANN delta RMSE","0.7"
+"High necessity consistency","ANN delta RMSE","0.7"

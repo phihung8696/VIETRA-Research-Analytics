@@ -52,3 +52,6 @@ Load Research Project > Load N300 project, then Integrated Analysis. Select targ
 
 ## V0.10.3 Joint Display
 Run Integrated Analysis to render the joint display and high/low configuration tables; export each as CSV. NA means unavailable, not zero. IPMA is not included in the integrated result. N300_joint.csv and N300_configurations.csv are derived from the retained V0.10.2 benchmark (10 bootstrap/permutations, 5 ANN folds). All 16 Node test scripts passed; browser end-to-end not tested.
+
+## V0.10.4
+Integrated Analysis now renders descriptive Spearman correlations (Pearson of average ranks), tie-corrected Kendall W, and construct rank ranges. Uses complete construct rows, signed total effects, high necessity consistency and raw ANN delta RMSE. Constant ranks yield NA correlation. Rank range >=2 is a descriptive heuristic, not a significance test. No inferential concordance claim; IPMA remains unavailable. Run `node test_agreement.js`.

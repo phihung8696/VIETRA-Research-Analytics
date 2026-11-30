@@ -1,0 +1,6 @@
+"Construct","Total effect","NCA d","High necessity consistency","ANN delta RMSE","Rank range","Profile"
+"DIR","3","3","3","4","1","Rank variation"
+"OA","2","4","2","2","2","Rank divergence"
+"MCP","5","5","4","5","1","Rank variation"
+"TMS","4","2","5","3","3","Rank divergence"
+"HDC","1","1","1","1","0","Identical ranks"

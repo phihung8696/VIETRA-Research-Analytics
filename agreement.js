@@ -1,0 +1,7 @@
+(function(root){
+const mean=a=>a.reduce((s,x)=>s+x,0)/a.length;
+function rank(a){const ix=a.map((v,i)=>i).sort((i,j)=>a[j]-a[i]),r=[];for(let i=0;i<ix.length;){let j=i+1;while(j<ix.length&&a[ix[j]]===a[ix[i]])j++;for(let k=i;k<j;k++)r[ix[k]]=(i+1+j)/2;i=j}return r}
+function corr(a,b){let x=mean(a),y=mean(b),u=a.map(v=>v-x),v=b.map(v=>v-y),d=Math.sqrt(u.reduce((s,t)=>s+t*t,0)*v.reduce((s,t)=>s+t*t,0));return d?u.reduce((s,t,i)=>s+t*v[i],0)/d:null}
+function build(j){const cols=['Total effect','NCA d','High necessity consistency','ANN delta RMSE'],idx=cols.map(c=>j.headers.indexOf(c));if(idx.some(i=>i<0))throw Error('Missing evidence columns');const rows=j.rows.filter(r=>idx.every(i=>Number.isFinite(r[i]))),n=rows.length,m=cols.length;if(n<2)return {cols,n,excluded:j.rows.length-n,W:null,pairs:[],profiles:[]};const ranks=idx.map(i=>rank(rows.map(r=>r[i]))),sums=rows.map((_,i)=>ranks.reduce((s,r)=>s+r[i],0)),S=sums.reduce((s,v)=>s+(v-m*(n+1)/2)**2,0),T=ranks.reduce((s,r)=>s+[...new Set(r)].reduce((t,v)=>{let k=r.filter(x=>x===v).length;return t+k**3-k},0),0),den=m*m*(n**3-n)-m*T;return {cols,n,excluded:j.rows.length-n,W:den?12*S/den:null,pairs:cols.flatMap((a,i)=>cols.slice(i+1).map((b,k)=>[a,b,corr(ranks[i],ranks[i+k+1])])),profiles:rows.map((r,i)=>{let a=ranks.map(x=>x[i]),range=Math.max(...a)-Math.min(...a);return [r[0],...a,range,range===0?'Identical ranks':range>=2?'Rank divergence':'Rank variation']})}}
+root.VietraAgreement={rank,build};if(typeof module!=='undefined')module.exports=root.VietraAgreement;
+})(globalThis);
