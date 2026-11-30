@@ -91,3 +91,6 @@ Load the eight-column synthetic N600 score CSV in Numerical Validation. Import r
 
 ## V0.11.11.1
 Numerical Validation adds prime implicant charts, Boolean coverage checks, remainder disclosure and compatible model-pair inspection. Directions refer to selected outcome; toggling low outcome resets them to unknown. Experimental intermediate rule unchanged; no ESA or external equivalence certification.
+
+## V0.11.12 Advanced ANN Lab
+Open Advanced ANN Lab, import VIETRA_N600_SaNaSoft_Scores.csv, edit model JSON and run. Nested CV selects architecture using inner held-out folds; ANN retains internal early stopping and unused internal test subset. Fixed scores only; no fold-specific PLS estimation. UI runs synchronously; browser acceptance pending. Benchmark: 5 outer, 3 inner, 30 epochs, 1 repeat, 5 permutations. Run node test_ann_lab.js.

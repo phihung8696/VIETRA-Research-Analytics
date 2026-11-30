@@ -14,3 +14,6 @@
 
 ## V0.11.11.1
 - Solution integrity inspector and explicit outcome directions.
+
+## V0.11.12
+Added multi-outcome nested ANN CV, OLS/mean comparisons, held-out permutation importance, JSON export and sidebar panel.
