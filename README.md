@@ -34,3 +34,6 @@ Use fsQCA validation controls with at least 10 complete cases. Fixed per-variabl
 
 ## N300 demo
 Synthetic benchmark only. All demo buttons load the same 300 rows; QCA/NCA use observed item means, not PLS scores. ANN remains planned. Calibration anchors 2/4/6 are illustrative.
+
+## V0.9.1 ANN
+Open ANN, load unified N300, select DIR/OA/MCP/TMS/HDC and CA. Seeded 70/15/15 split, train-only scaling, online Adam, validation early stopping, linear output. Exports metrics, predictions, loss and model JSON. Raw construct averages only in this UI; no direct PLS score integration yet. No external benchmark or browser E2E validation. Synthetic data only. Run `node test_ann.js` for reproducibility and holdout checks.
