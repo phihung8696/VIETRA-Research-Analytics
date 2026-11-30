@@ -55,3 +55,6 @@ Run Integrated Analysis to render the joint display and high/low configuration t
 
 ## V0.10.4
 Integrated Analysis now renders descriptive Spearman correlations (Pearson of average ranks), tie-corrected Kendall W, and construct rank ranges. Uses complete construct rows, signed total effects, high necessity consistency and raw ANN delta RMSE. Constant ranks yield NA correlation. Rank range >=2 is a descriptive heuristic, not a significance test. No inferential concordance claim; IPMA remains unavailable. Run `node test_agreement.js`.
+
+## V0.11.1 UI refresh
+Sidebar navigation, live dataset/project summary, responsive layout, searchable checkbox controls for native multi-selects, keyboard navigation and active module indicator. Existing computational engines unchanged. All 17 existing Node test scripts passed. Browser smoke test timed out; interactive browser validation remains pending. Full bilingual UI, progress/cancellation and result tabs are deferred.
