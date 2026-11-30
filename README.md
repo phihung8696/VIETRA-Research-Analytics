@@ -145,3 +145,6 @@ Additive reflective IPMA and exploratory cIPMA-style NCA integration. Open IPMA 
 
 ## V0.12.3.3
 MICOM-style common-reference scoring and two-group permutation MGA; run node test_micom.js. Configural confirmation required. External equivalence not validated.
+
+### V0.12.3.4 Predictive Assessment
+Load CSV, open Predictive Assessment, edit model JSON and settings, run and export JSON. Uses exogenous-only recursive PLS prediction and matched exogenous-indicator OLS benchmark; all fitting occurs on training folds. Q²predict uses training-mean baseline. Loss comparison is descriptive, not inferential CVPAT. Run `node test_predictive_plus.js` and `node test_prediction.js`. Synthetic N300/N600 tested with 5 folds, 2 repeats, seed 123. No external numerical equivalence or browser acceptance claimed.

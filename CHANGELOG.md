@@ -65,3 +65,7 @@ Added advanced pipeline UI and bootstrap reference totals and contrasts.
 
 ## V0.12.3.3
 Added exploratory MICOM–MGA engine, UI, N300/N600 benchmarks.
+
+## V0.12.3.4
+- Predictive assessment UI, reproducible OOF exports, indicator metrics and descriptive paired loss comparisons.
+- Inferential CVPAT remains pending.
