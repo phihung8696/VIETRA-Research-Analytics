@@ -154,3 +154,12 @@ Advanced NCA: observed scope, dual ceilings, Holm adjustment, bottleneck JSON. F
 
 ### V0.12.3.6 Advanced fsQCA
 Open Advanced fsQCA after loading CSV score columns. Set theoretical anchors, conditions, target, thresholds, seed and holdout. Complex solutions only; fixed training solutions evaluated on holdout. Full-sample sensitivity is descriptive and must not be used to tune the holdout analysis. Exact crossover cases excluded from truth frequencies by existing engine. Export JSON includes split row indices, solution and term metrics, contrarian cases and scenario Jaccard. Run `node test_qca_plus.js`. Synthetic benchmarks only; no external equivalence or browser acceptance established. Prior CR-FDH issues remain unresolved.
+
+## V0.12.3.7
+Advanced Nested ANN combines existing nested architecture selection, ridge tuning, five-model benchmarks, permutation importance and rank diagnostics. Select Advanced Nested ANN, enter score-column models and settings, run and export JSON. Fixed supplied scores only; descriptive comparisons, no inferential superiority. Run node test_ann_plus.js.
+
+## V0.12.3.8
+Unified Advanced Pipeline: explicit module settings, per-module execution registry and JSON export. IPMA/MICOM require additive models; set additiveOnly:true explicitly to exclude interactions. REVIEW is not scientific validation. Run node test_unified_advanced.js.
+
+## V0.12.3.9
+Preflight blocks selected modules on incompatible input; explicit model presets; SHA-256 input fingerprints; publication gate always false pending independent audit. CR-FDH degeneracy unresolved; no p-value imputation. Fingerprints cover supplied settings, not effective defaults.

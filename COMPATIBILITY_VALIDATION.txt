@@ -1,0 +1,2 @@
+300 REVIEW [["structural","PASS",[]],["ipma","REVIEW",["Explicit additive-only model; interactions excluded"]],["micom","REVIEW",["Explicit additive-only model; interactions excluded","Measurement invariance gate not established"]],["predictive","REVIEW",["Descriptive loss comparison only"]],["nca","REVIEW",["Incomplete ceiling/permutation assessment"]],["qca","PASS",[]],["ann","REVIEW",["Supplied scores; no fold-specific PLS estimation"]]]
+PASS mismatch blocked; corrected N300 two engines; SHA256 data/model checks

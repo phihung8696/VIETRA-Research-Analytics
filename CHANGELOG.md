@@ -75,3 +75,13 @@ Advanced NCA: observed scope, dual ceilings, Holm adjustment, bottleneck JSON. F
 
 ## 0.12.3.6
 Added complex fsQCA robustness and frozen holdout evaluation, UI and synthetic benchmark tests.
+
+## 0.12.3.7
+Added unified ANN module and N300/N600 execution tests.
+
+## V0.12.3.8
+Added unified advanced orchestration, UI, benchmark exports and failure/skip tests.
+Unified Advanced Pipeline: explicit module settings, per-module execution registry and JSON export. IPMA/MICOM require additive models; set additiveOnly:true explicitly to exclude interactions. REVIEW is not scientific validation. Run node test_unified_advanced.js.
+
+## V0.12.3.9
+Preflight blocks selected modules on incompatible input; explicit model presets; SHA-256 input fingerprints; publication gate always false pending independent audit. CR-FDH degeneracy unresolved; no p-value imputation. Fingerprints cover supplied settings, not effective defaults.

@@ -1,0 +1,272 @@
+{
+  "version": "0.12.3.9",
+  "n": 300,
+  "model": {
+    "constructs": {
+      "DIR": [
+        "DIR1",
+        "DIR2",
+        "DIR3",
+        "DIR4"
+      ],
+      "OA": [
+        "OA1",
+        "OA2",
+        "OA3",
+        "OA4"
+      ],
+      "MCP": [
+        "MCP1",
+        "MCP2",
+        "MCP3",
+        "MCP4"
+      ],
+      "TMS": [
+        "TMS1",
+        "TMS2",
+        "TMS3",
+        "TMS4"
+      ],
+      "DT": [
+        "DT1",
+        "DT2",
+        "DT3",
+        "DT4"
+      ],
+      "HDC": [
+        "HDC1",
+        "HDC2",
+        "HDC3",
+        "HDC4"
+      ],
+      "SC": [
+        "SC1",
+        "SC2",
+        "SC3",
+        "SC4"
+      ],
+      "CA": [
+        "CA1",
+        "CA2",
+        "CA3",
+        "CA4"
+      ]
+    },
+    "paths": [
+      [
+        "DIR",
+        "HDC"
+      ],
+      [
+        "OA",
+        "HDC"
+      ],
+      [
+        "MCP",
+        "HDC"
+      ],
+      [
+        "TMS",
+        "HDC"
+      ],
+      [
+        "DT",
+        "HDC"
+      ],
+      [
+        "DIR",
+        "SC"
+      ],
+      [
+        "OA",
+        "SC"
+      ],
+      [
+        "TMS",
+        "SC"
+      ],
+      [
+        "HDC",
+        "SC"
+      ],
+      [
+        "DIR",
+        "CA"
+      ],
+      [
+        "OA",
+        "CA"
+      ],
+      [
+        "DT",
+        "CA"
+      ],
+      [
+        "HDC",
+        "CA"
+      ],
+      [
+        "SC",
+        "CA"
+      ]
+    ],
+    "roles": {
+      "independent": [
+        "DIR",
+        "OA",
+        "MCP",
+        "TMS"
+      ],
+      "mediator": [
+        "HDC",
+        "SC"
+      ],
+      "moderator": [
+        "DT"
+      ],
+      "dependent": [
+        "CA"
+      ],
+      "controls": [
+        "FirmAge",
+        "FirmSize",
+        "GroupCode"
+      ]
+    },
+    "interactions": [
+      [
+        "DIR",
+        "DT",
+        "HDC"
+      ],
+      [
+        "HDC",
+        "DT",
+        "CA"
+      ]
+    ],
+    "provenance": "Simulated benchmark",
+    "seed": 20261130
+  },
+  "settings": {
+    "modules": {
+      "structural": {
+        "bootstrap": 30,
+        "seed": 123
+      },
+      "predictive": {
+        "folds": 5,
+        "repeats": 2,
+        "seed": 123
+      }
+    }
+  },
+  "preflight": {
+    "valid": false,
+    "errors": [
+      {
+        "module": "structural",
+        "message": "DT1: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "structural",
+        "message": "DT2: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "structural",
+        "message": "DT3: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "structural",
+        "message": "DT4: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "structural",
+        "message": "SC1: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "structural",
+        "message": "SC2: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "structural",
+        "message": "SC3: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "structural",
+        "message": "SC4: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "predictive",
+        "message": "DT1: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "predictive",
+        "message": "DT2: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "predictive",
+        "message": "DT3: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "predictive",
+        "message": "DT4: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "predictive",
+        "message": "SC1: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "predictive",
+        "message": "SC2: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "predictive",
+        "message": "SC3: 300/300 missing or nonnumeric"
+      },
+      {
+        "module": "predictive",
+        "message": "SC4: 300/300 missing or nonnumeric"
+      }
+    ],
+    "warnings": []
+  },
+  "fingerprints": {
+    "data": "963033ea418504bd4dc6f392a59c3cdcc403f7a58a7fa32cd995ccf881e77711",
+    "model": "d237e3cdbaf75f8db3ee4a0a4c7fbc6eebaeaa8c883212ce5bf444070dca67f1",
+    "settings": "af3698057af38cc109ed911545429c30f14eaecca711ec735428e1cf6c44e044"
+  },
+  "status": "FAIL",
+  "registry": [
+    {
+      "name": "structural",
+      "status": "BLOCKED"
+    },
+    {
+      "name": "ipma",
+      "status": "SKIPPED"
+    },
+    {
+      "name": "micom",
+      "status": "SKIPPED"
+    },
+    {
+      "name": "predictive",
+      "status": "BLOCKED"
+    },
+    {
+      "name": "nca",
+      "status": "SKIPPED"
+    },
+    {
+      "name": "qca",
+      "status": "SKIPPED"
+    },
+    {
+      "name": "ann",
+      "status": "SKIPPED"
+    }
+  ],
+  "results": {},
+  "publicationReady": false
+}
