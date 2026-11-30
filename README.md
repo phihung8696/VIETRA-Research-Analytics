@@ -100,3 +100,6 @@ ANN Diagnostics imports nested ANN JSON; provides metric reconciliation, bias, r
 
 ### V0.11.12.2 — ANN Advanced Validation (partial scope)
 Open ANN Advanced Validation; import the original unquoted numeric scores CSV and nested ANN JSON. Reconstructs outer folds and checks observed outcomes and OLS predictions before adding nested-tuned standardized ridge (lambda .01,.1,1,10,100) and fixed full quadratic OLS. Reports descriptive fold rank stability using saved permutation deltas. Run `node test_ann_validation.js` for N600. No browser acceptance, independent ANN retraining, RESET, Kendall W, additional figures or PLS rank comparison yet. CSV parser supports simple comma-separated numeric data only. Source matching via OLS is not a cryptographic provenance check.
+
+### V0.11.12.3
+ANN Statistical Validation: import original numeric scores CSV and advanced validation JSON. Classical RESET (fitted powers 2 and 3), tie-adjusted Kendall W, pooled and fold metrics, JSON export. N600 publication figures are offline Python-generated examples, not browser exports. RESET independently checked with statsmodels. No browser or full regression test. Fixed scores; no fold-specific PLS estimation.

@@ -20,3 +20,6 @@ Added multi-outcome nested ANN CV, OLS/mean comparisons, held-out permutation im
 
 ## V0.11.12.2
 - Added matched-fold ridge and quadratic benchmarks, fold importance rank summaries and JSON export.
+
+## V0.11.12.3
+- Statistical validation panel, RESET, Kendall W, fold metrics, N600 SVG/PNG figures.
