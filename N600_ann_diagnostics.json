@@ -1,0 +1,240 @@
+[
+  {
+    "outcome": "HDC",
+    "architecture": {
+      "4": 3,
+      "8": 2
+    },
+    "repeats": [
+      {
+        "repeat": 1,
+        "n": 600,
+        "models": {
+          "ann": {
+            "rmse": 0.8244406582199212,
+            "mae": 0.6563672978787057,
+            "r2": 0.31791551574660226,
+            "bias": 0.017092069463494983,
+            "residualSD": 0.8249512112376244,
+            "foldRMSESD": 0.03333387554810338,
+            "maxMetricError": 0
+          },
+          "ols": {
+            "rmse": 0.8051226824457433,
+            "mae": 0.6399856303786404,
+            "r2": 0.34950570523332625,
+            "bias": 0.0008713352173580624,
+            "residualSD": 0.8057939859603807,
+            "foldRMSESD": 0.01416064662656216,
+            "maxMetricError": 0
+          },
+          "mean": {
+            "rmse": 0.9989228682442841,
+            "mae": 0.7800677083333338,
+            "r2": -0.0013439513760222788,
+            "bias": -4.144832625267251e-16,
+            "residualSD": 0.9997563459597871,
+            "foldRMSESD": 0.06916368843264824,
+            "maxMetricError": 0
+          }
+        },
+        "annWins": 1,
+        "folds": 5
+      }
+    ],
+    "importance": [
+      {
+        "input": "DIR",
+        "delta": 0.15147893896850323,
+        "sd": 0.034827283180890914,
+        "normalized": 100
+      },
+      {
+        "input": "OA",
+        "delta": 0.10693184212069706,
+        "sd": 0.020439462346596264,
+        "normalized": 70.59188745897622
+      },
+      {
+        "input": "TMS",
+        "delta": 0.03642262480166912,
+        "sd": 0.020298267473434484,
+        "normalized": 24.04467911492463
+      },
+      {
+        "input": "DT",
+        "delta": 0.006509623834758611,
+        "sd": 0.01229393846372933,
+        "normalized": 4.297378816544356
+      },
+      {
+        "input": "MCP",
+        "delta": 0.0033113023028688926,
+        "sd": 0.0067064728462194224,
+        "normalized": 2.185981975723639
+      }
+    ],
+    "limitations": [
+      "Architecture counts inferred from minimum inner RMSE.",
+      "Importance SD is descriptive; rank stability requires repeated importance records.",
+      "RESET requires original predictors; not computed from OOF predictions."
+    ]
+  },
+  {
+    "outcome": "SC",
+    "architecture": {
+      "4": 2,
+      "8": 2,
+      "8-4": 1
+    },
+    "repeats": [
+      {
+        "repeat": 1,
+        "n": 600,
+        "models": {
+          "ann": {
+            "rmse": 0.7559269081784874,
+            "mae": 0.6027823617519019,
+            "r2": 0.4330389341622223,
+            "bias": 0.01729893484539757,
+            "residualSD": 0.7563595068048385,
+            "foldRMSESD": 0.053429052024921916,
+            "maxMetricError": 0
+          },
+          "ols": {
+            "rmse": 0.7240199064900777,
+            "mae": 0.575373306421744,
+            "r2": 0.47989067475536873,
+            "bias": -0.00021219037082202,
+            "residualSD": 0.7246239805290348,
+            "foldRMSESD": 0.04244208028835645,
+            "maxMetricError": 0
+          },
+          "mean": {
+            "rmse": 1.0053217228793254,
+            "mae": 0.7953142361111121,
+            "r2": -0.0027756049758194123,
+            "bias": -1.2138438402568377e-16,
+            "residualSD": 1.0061605396484357,
+            "foldRMSESD": 0.04598442941192191,
+            "maxMetricError": 0
+          }
+        },
+        "annWins": 0,
+        "folds": 5
+      }
+    ],
+    "importance": [
+      {
+        "input": "DIR",
+        "delta": 0.10475227717193511,
+        "sd": 0.027814618274417325,
+        "normalized": 99.99999999999999
+      },
+      {
+        "input": "OA",
+        "delta": 0.0960061764858477,
+        "sd": 0.04725357700467422,
+        "normalized": 91.65068204509578
+      },
+      {
+        "input": "HDC",
+        "delta": 0.06127475987000819,
+        "sd": 0.02206113194345135,
+        "normalized": 58.49491917911712
+      },
+      {
+        "input": "TMS",
+        "delta": 0.03520490513309236,
+        "sd": 0.012663257211080602,
+        "normalized": 33.60777071729792
+      }
+    ],
+    "limitations": [
+      "Architecture counts inferred from minimum inner RMSE.",
+      "Importance SD is descriptive; rank stability requires repeated importance records.",
+      "RESET requires original predictors; not computed from OOF predictions."
+    ]
+  },
+  {
+    "outcome": "CA",
+    "architecture": {
+      "4": 3,
+      "8": 2
+    },
+    "repeats": [
+      {
+        "repeat": 1,
+        "n": 600,
+        "models": {
+          "ann": {
+            "rmse": 0.7072094268091805,
+            "mae": 0.5638041119097837,
+            "r2": 0.48785462020183434,
+            "bias": 0.0010903389715507291,
+            "residualSD": 0.7077986644833667,
+            "foldRMSESD": 0.020837393397475326,
+            "maxMetricError": 0
+          },
+          "ols": {
+            "rmse": 0.7028417421531377,
+            "mae": 0.559632832796698,
+            "r2": 0.49416104650813586,
+            "bias": -0.0011138725069006854,
+            "residualSD": 0.7034272933734287,
+            "foldRMSESD": 0.040450265996883686,
+            "maxMetricError": 0
+          },
+          "mean": {
+            "rmse": 0.9893845743377545,
+            "mae": 0.7763958333333337,
+            "r2": -0.0023685848410570642,
+            "bias": 1.805962786723588e-16,
+            "residualSD": 0.9902100935254594,
+            "foldRMSESD": 0.06421832861239976,
+            "maxMetricError": 0
+          }
+        },
+        "annWins": 3,
+        "folds": 5
+      }
+    ],
+    "importance": [
+      {
+        "input": "HDC",
+        "delta": 0.17785622663761042,
+        "sd": 0.03957075468968285,
+        "normalized": 100
+      },
+      {
+        "input": "SC",
+        "delta": 0.07667896488778311,
+        "sd": 0.017278846641841747,
+        "normalized": 43.11289311451532
+      },
+      {
+        "input": "DIR",
+        "delta": 0.04585478912859682,
+        "sd": 0.023137198707401278,
+        "normalized": 25.78194196261
+      },
+      {
+        "input": "DT",
+        "delta": 0.04532825263564934,
+        "sd": 0.02393535189198098,
+        "normalized": 25.485895823038895
+      },
+      {
+        "input": "OA",
+        "delta": 0.0008851809798656292,
+        "sd": 0.01092656410805535,
+        "normalized": 0.49769468103538644
+      }
+    ],
+    "limitations": [
+      "Architecture counts inferred from minimum inner RMSE.",
+      "Importance SD is descriptive; rank stability requires repeated importance records.",
+      "RESET requires original predictors; not computed from OOF predictions."
+    ]
+  }
+]

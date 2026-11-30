@@ -94,3 +94,6 @@ Numerical Validation adds prime implicant charts, Boolean coverage checks, remai
 
 ## V0.11.12 Advanced ANN Lab
 Open Advanced ANN Lab, import VIETRA_N600_SaNaSoft_Scores.csv, edit model JSON and run. Nested CV selects architecture using inner held-out folds; ANN retains internal early stopping and unused internal test subset. Fixed scores only; no fold-specific PLS estimation. UI runs synchronously; browser acceptance pending. Benchmark: 5 outer, 3 inner, 30 epochs, 1 repeat, 5 permutations. Run node test_ann_lab.js.
+
+## V0.11.12.1
+ANN Diagnostics imports nested ANN JSON; provides metric reconciliation, bias, residual SD, fold RMSE SD, architecture counts, observed/residual SVG and JSON export. RESET and rank stability not implemented. Browser acceptance pending.
