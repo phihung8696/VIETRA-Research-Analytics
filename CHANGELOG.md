@@ -59,3 +59,6 @@ Added unified dashboard and two N300 fixture tests.
 
 ## 0.12.3.1
 Added advanced pipeline UI and bootstrap reference totals and contrasts.
+
+## V0.12.3.2
+- Add construct and indicator IPMA, observed-range NCA bottlenecks and JSON export.

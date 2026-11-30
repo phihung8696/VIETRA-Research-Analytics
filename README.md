@@ -139,3 +139,6 @@ Unified dashboard: import pipeline or integrated JSON; reassemble evidence and a
 
 ## V0.12.3.1
 Advanced Analytical Pipeline: explicit seed, reference-level total effects, conditional indirect contrasts, directional hypothesis registry. N300/N600 synthetic tests use 100 resamples, no controls. Browser and external equivalence not tested.
+
+## V0.12.3.2
+Additive reflective IPMA and exploratory cIPMA-style NCA integration. Open IPMA and cIPMA after loading data; edit model and theoretical ranges. Run node test_ipma.js. N300/N600 synthetic benchmarks, 100 permutations. JSON export; no external equivalence or browser acceptance tested.

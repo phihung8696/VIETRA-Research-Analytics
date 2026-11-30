@@ -1,0 +1,640 @@
+{
+  "version": "0.12.3.2",
+  "n": 300,
+  "target": "CA",
+  "settings": {
+    "ranges": {
+      "DIR1": [
+        1,
+        7
+      ],
+      "DIR2": [
+        1,
+        7
+      ],
+      "DIR3": [
+        1,
+        7
+      ],
+      "DIR4": [
+        1,
+        7
+      ],
+      "OA1": [
+        1,
+        7
+      ],
+      "OA2": [
+        1,
+        7
+      ],
+      "OA3": [
+        1,
+        7
+      ],
+      "OA4": [
+        1,
+        7
+      ],
+      "MCP1": [
+        1,
+        7
+      ],
+      "MCP2": [
+        1,
+        7
+      ],
+      "MCP3": [
+        1,
+        7
+      ],
+      "MCP4": [
+        1,
+        7
+      ],
+      "TMS1": [
+        1,
+        7
+      ],
+      "TMS2": [
+        1,
+        7
+      ],
+      "TMS3": [
+        1,
+        7
+      ],
+      "TMS4": [
+        1,
+        7
+      ],
+      "HDC1": [
+        1,
+        7
+      ],
+      "HDC2": [
+        1,
+        7
+      ],
+      "HDC3": [
+        1,
+        7
+      ],
+      "HDC4": [
+        1,
+        7
+      ],
+      "CA1": [
+        1,
+        7
+      ],
+      "CA2": [
+        1,
+        7
+      ],
+      "CA3": [
+        1,
+        7
+      ],
+      "CA4": [
+        1,
+        7
+      ]
+    },
+    "permutations": 100,
+    "seed": 123,
+    "alpha": 0.05,
+    "minD": 0.1,
+    "goal": 80
+  },
+  "cut": {
+    "importance": 0.4221213067690369,
+    "performance": 49.70665527162849
+  },
+  "constructs": [
+    {
+      "construct": "DIR",
+      "importance": 0.4521291613383737,
+      "standardizedTotal": 0.4251623024142749,
+      "performance": 48.811276556268325,
+      "improvementPotential": 23.14391460059635,
+      "nca": {
+        "d": 0.16157547729350918,
+        "p": 0.009900990099009901,
+        "valid": 100,
+        "goalObservedPercent": 80,
+        "outcomeThreshold": 80,
+        "requiredPerformance": 37.532869983020035,
+        "belowThreshold": 83,
+        "supported": true,
+        "bottleneck": [
+          [
+            0,
+            0,
+            "NN"
+          ],
+          [
+            10,
+            10,
+            "NN"
+          ],
+          [
+            20,
+            20,
+            "NN"
+          ],
+          [
+            30,
+            30,
+            "NN"
+          ],
+          [
+            40,
+            40,
+            "NN"
+          ],
+          [
+            50,
+            50,
+            "NN"
+          ],
+          [
+            60,
+            60,
+            21.78090020301048
+          ],
+          [
+            70,
+            70,
+            30.410914169708295
+          ],
+          [
+            80,
+            80,
+            39.17817166058341
+          ],
+          [
+            90,
+            90,
+            47.80818562728122
+          ],
+          [
+            100,
+            100,
+            61.13615024233578
+          ]
+        ]
+      },
+      "quadrant": "High importance / Low performance"
+    },
+    {
+      "construct": "OA",
+      "importance": 0.5391464116484099,
+      "standardizedTotal": 0.5051317495483405,
+      "performance": 50.329021069977294,
+      "improvementPotential": 26.779930053185517,
+      "nca": {
+        "d": 0.14554528504556602,
+        "p": 0.009900990099009901,
+        "valid": 100,
+        "goalObservedPercent": 80,
+        "outcomeThreshold": 80,
+        "requiredPerformance": 24.976187909479865,
+        "belowThreshold": 26,
+        "supported": true,
+        "bottleneck": [
+          [
+            0,
+            0,
+            "NN"
+          ],
+          [
+            10,
+            10,
+            "NN"
+          ],
+          [
+            20,
+            20,
+            "NN"
+          ],
+          [
+            30,
+            30,
+            "NN"
+          ],
+          [
+            40,
+            40,
+            "NN"
+          ],
+          [
+            50,
+            50,
+            12.388305445191634
+          ],
+          [
+            60,
+            60,
+            12.388305445191634
+          ],
+          [
+            70,
+            70,
+            12.388305445191634
+          ],
+          [
+            80,
+            80,
+            24.976187909479865
+          ],
+          [
+            90,
+            90,
+            50
+          ],
+          [
+            100,
+            100,
+            50
+          ]
+        ]
+      },
+      "quadrant": "High importance / High performance"
+    },
+    {
+      "construct": "MCP",
+      "importance": 0.10490462868359948,
+      "standardizedTotal": 0.09215559872725657,
+      "performance": 51.413822725989576,
+      "improvementPotential": 5.096914886085603,
+      "nca": {
+        "d": 0.09681811719936506,
+        "p": 0.18811881188118812,
+        "valid": 100,
+        "goalObservedPercent": 80,
+        "outcomeThreshold": 80,
+        "requiredPerformance": 29.500025496788634,
+        "belowThreshold": 37,
+        "supported": false,
+        "bottleneck": [
+          [
+            0,
+            0,
+            "NN"
+          ],
+          [
+            10,
+            10,
+            "NN"
+          ],
+          [
+            20,
+            20,
+            "NN"
+          ],
+          [
+            30,
+            30,
+            "NN"
+          ],
+          [
+            40,
+            40,
+            "NN"
+          ],
+          [
+            50,
+            50,
+            "NN"
+          ],
+          [
+            60,
+            60,
+            9.255077928237291
+          ],
+          [
+            70,
+            70,
+            17.252839347717163
+          ],
+          [
+            80,
+            80,
+            30.537552038979275
+          ],
+          [
+            90,
+            90,
+            30.537552038979275
+          ],
+          [
+            100,
+            100,
+            30.537552038979275
+          ]
+        ]
+      },
+      "quadrant": "Low importance / High performance"
+    },
+    {
+      "construct": "TMS",
+      "importance": 0.3763132658901665,
+      "standardizedTotal": 0.3565503306197022,
+      "performance": 49.745196684732285,
+      "improvementPotential": 18.911549162236362,
+      "nca": {
+        "d": 0.1595605645849615,
+        "p": 0.009900990099009901,
+        "valid": 100,
+        "goalObservedPercent": 80,
+        "outcomeThreshold": 80,
+        "requiredPerformance": 37.23120195389612,
+        "belowThreshold": 69,
+        "supported": true,
+        "bottleneck": [
+          [
+            0,
+            0,
+            "NN"
+          ],
+          [
+            10,
+            10,
+            "NN"
+          ],
+          [
+            20,
+            20,
+            "NN"
+          ],
+          [
+            30,
+            30,
+            7.9506197409802715
+          ],
+          [
+            40,
+            40,
+            7.9506197409802715
+          ],
+          [
+            50,
+            50,
+            7.9506197409802715
+          ],
+          [
+            60,
+            60,
+            7.9506197409802715
+          ],
+          [
+            70,
+            70,
+            33.33333333333333
+          ],
+          [
+            80,
+            80,
+            37.23120195389611
+          ],
+          [
+            90,
+            90,
+            37.23120195389611
+          ],
+          [
+            100,
+            100,
+            41.84511736404218
+          ]
+        ]
+      },
+      "quadrant": "Low importance / High performance"
+    },
+    {
+      "construct": "HDC",
+      "importance": 0.6381130662846349,
+      "standardizedTotal": 0.6348193903521474,
+      "performance": 48.233959321174986,
+      "improvementPotential": 33.032586946980175,
+      "nca": {
+        "d": 0.25171441754542373,
+        "p": 0.009900990099009901,
+        "valid": 100,
+        "goalObservedPercent": 80,
+        "outcomeThreshold": 80,
+        "requiredPerformance": 66.62787741345231,
+        "belowThreshold": 233,
+        "supported": true,
+        "bottleneck": [
+          [
+            0,
+            0,
+            "NN"
+          ],
+          [
+            10,
+            10,
+            "NN"
+          ],
+          [
+            20,
+            20,
+            "NN"
+          ],
+          [
+            30,
+            30,
+            "NN"
+          ],
+          [
+            40,
+            40,
+            "NN"
+          ],
+          [
+            50,
+            50,
+            "NN"
+          ],
+          [
+            60,
+            60,
+            33.33333333333333
+          ],
+          [
+            70,
+            70,
+            45.794763065181556
+          ],
+          [
+            80,
+            80,
+            66.6278774134523
+          ],
+          [
+            90,
+            90,
+            70.87190360148512
+          ],
+          [
+            100,
+            100,
+            75.0455195559083
+          ]
+        ]
+      },
+      "quadrant": "High importance / Low performance"
+    }
+  ],
+  "indicators": [
+    {
+      "construct": "DIR",
+      "indicator": "DIR1",
+      "weight": 0.2621507134208799,
+      "importance": 0.11852598220323879,
+      "performance": 48.94444444444447
+    },
+    {
+      "construct": "DIR",
+      "indicator": "DIR2",
+      "weight": 0.25197219898120216,
+      "importance": 0.11392397900595676,
+      "performance": 48.83333333333335
+    },
+    {
+      "construct": "DIR",
+      "indicator": "DIR3",
+      "weight": 0.23873598036700716,
+      "importance": 0.1079394985846294,
+      "performance": 48.38888888888892
+    },
+    {
+      "construct": "DIR",
+      "indicator": "DIR4",
+      "weight": 0.2471411072309107,
+      "importance": 0.11173970154454875,
+      "performance": 49.05555555555555
+    },
+    {
+      "construct": "OA",
+      "indicator": "OA1",
+      "weight": 0.24806223968361527,
+      "importance": 0.13374186639088897,
+      "performance": 50.388888888888886
+    },
+    {
+      "construct": "OA",
+      "indicator": "OA2",
+      "weight": 0.2533664857475927,
+      "importance": 0.1366016316227826,
+      "performance": 50.00000000000002
+    },
+    {
+      "construct": "OA",
+      "indicator": "OA3",
+      "weight": 0.25670167328850213,
+      "importance": 0.13839978601763842,
+      "performance": 50.27777777777781
+    },
+    {
+      "construct": "OA",
+      "indicator": "OA4",
+      "weight": 0.2418696012802899,
+      "importance": 0.13040312761709996,
+      "performance": 50.66666666666667
+    },
+    {
+      "construct": "MCP",
+      "indicator": "MCP1",
+      "weight": 0.2830744669935025,
+      "importance": 0.02969582184976122,
+      "performance": 51.50000000000004
+    },
+    {
+      "construct": "MCP",
+      "indicator": "MCP2",
+      "weight": 0.2038525958203131,
+      "importance": 0.02138508087071783,
+      "performance": 51.833333333333364
+    },
+    {
+      "construct": "MCP",
+      "indicator": "MCP3",
+      "weight": 0.259709445087354,
+      "importance": 0.02724472290251254,
+      "performance": 51.611111111111164
+    },
+    {
+      "construct": "MCP",
+      "indicator": "MCP4",
+      "weight": 0.2533634920988304,
+      "importance": 0.026579003060607894,
+      "performance": 50.77777777777778
+    },
+    {
+      "construct": "TMS",
+      "indicator": "TMS1",
+      "weight": 0.2431650672250493,
+      "importance": 0.0915062405978602,
+      "performance": 50.3888888888889
+    },
+    {
+      "construct": "TMS",
+      "indicator": "TMS2",
+      "weight": 0.2554208409237021,
+      "importance": 0.09611825082441103,
+      "performance": 49.222222222222236
+    },
+    {
+      "construct": "TMS",
+      "indicator": "TMS3",
+      "weight": 0.2675419746174816,
+      "importance": 0.10067959423100853,
+      "performance": 48.61111111111113
+    },
+    {
+      "construct": "TMS",
+      "indicator": "TMS4",
+      "weight": 0.23387211723376708,
+      "importance": 0.08800918023688678,
+      "performance": 50.944444444444436
+    },
+    {
+      "construct": "HDC",
+      "indicator": "HDC1",
+      "weight": 0.24728196574925718,
+      "importance": 0.15779385340115057,
+      "performance": 48.555555555555586
+    },
+    {
+      "construct": "HDC",
+      "indicator": "HDC2",
+      "weight": 0.24998686089624442,
+      "importance": 0.15951988233737302,
+      "performance": 48.8888888888889
+    },
+    {
+      "construct": "HDC",
+      "indicator": "HDC3",
+      "weight": 0.2523142160891065,
+      "importance": 0.1610049980958237,
+      "performance": 47.777777777777786
+    },
+    {
+      "construct": "HDC",
+      "indicator": "HDC4",
+      "weight": 0.250416957265392,
+      "importance": 0.15979433245028768,
+      "performance": 47.72222222222225
+    }
+  ],
+  "limitations": [
+    "Additive reflective PLS only; theoretical indicator ranges required; negative weights rejected.",
+    "Importance is unstandardized total effect on 0–100 composite scales; indicator importance uses chain rule, not a separately estimated item effect.",
+    "NCA goal is percentage of observed outcome range, not theoretical scale; bottleneck is descriptive unless prespecified d and p criteria met.",
+    "Quadrants use sample means; improvement potential is linear extrapolation, not causal intervention.",
+    "Exploratory cIPMA-style integration; no external software equivalence established."
+  ]
+}
