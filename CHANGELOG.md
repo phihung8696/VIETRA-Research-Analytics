@@ -92,3 +92,6 @@ V0.12.3.11: cache-busted NCA scripts, reject legacy permutation payloads, displa
 
 ## V0.13.1
 - Added evidence registry, browser import/export and exact regeneration audit.
+
+## V0.13.2
+Added journal table generator and browser panel.

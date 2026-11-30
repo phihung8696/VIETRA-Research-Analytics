@@ -170,3 +170,6 @@ NCA reports attempted, valid, failed, hits and possible exceedance-count bounds.
 V0.12.3.11: cache-busted NCA scripts, reject legacy permutation payloads, display bounds and counts. Benchmark N300 B=5000, N600 B=500 (execution budget).
 
 V0.13.1: Unified Evidence Registry imports unified advanced JSON, extracts traceable records, hashes source and audits exact regeneration. Legacy fixtures are not fresh statistical runs. Publication readiness remains false.
+
+## V0.13.2
+Journal-ready Tables: import V0.13.1 registry, export 25 table groups in Word/Excel/CSV/HTML ZIP. Full precision; missing values NA; no independent authentication. Run node test_journal_tables.js.
