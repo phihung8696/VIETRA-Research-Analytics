@@ -16,3 +16,6 @@ Adds bounded synthetic Likert demo with X/M/Y, construct selectors, observed ind
 
 ## V0.6.3 experimental group analysis
 Import CSV with a categorical group column not used as an indicator. Fit PLS, choose two groups, confirm configural checklist, run permutations. Common pooled indicator standardization and pooled composite variance normalization are used for exploratory MICOM-style statistics; not validated against SmartPLS. MGA uses two-sided absolute permutation differences. Bootstrap MGA not implemented. Seed 123. No browser end-to-end validation. Minimum 10 per group is a computational guard, not statistical power guidance.
+
+## V0.6.4 experimental predictive CV
+Repeated shuffled K-fold; fit PLS and standardization on training rows only. Predict endogenous scores recursively from exogenous indicators, then map to indicators using training loadings and scale. LM uses all exogenous indicators, with intercept; mean baseline uses training means. Pooled held-out RMSE, MAE and Q2 relative to mean baseline. Export full prediction records; preview first 100. Singular LM or failed fold stops analysis. Independent rows assumed; not suitable for panel/time-series without blocked splitting. Not validated against official PLSpredict; CVPAT not implemented. Run `node test_prediction.js`.
