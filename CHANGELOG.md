@@ -72,3 +72,6 @@ Added exploratory MICOM–MGA engine, UI, N300/N600 benchmarks.
 
 ## V0.12.3.5
 Advanced NCA: observed scope, dual ceilings, Holm adjustment, bottleneck JSON. Failed permutations suppress inference.
+
+## 0.12.3.6
+Added complex fsQCA robustness and frozen holdout evaluation, UI and synthetic benchmark tests.

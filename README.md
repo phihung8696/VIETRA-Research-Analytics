@@ -151,3 +151,6 @@ Load CSV, open Predictive Assessment, edit model JSON and settings, run and expo
 
 ## V0.12.3.5
 Advanced NCA: observed scope, dual ceilings, Holm adjustment, bottleneck JSON. Failed permutations suppress inference.
+
+### V0.12.3.6 Advanced fsQCA
+Open Advanced fsQCA after loading CSV score columns. Set theoretical anchors, conditions, target, thresholds, seed and holdout. Complex solutions only; fixed training solutions evaluated on holdout. Full-sample sensitivity is descriptive and must not be used to tune the holdout analysis. Exact crossover cases excluded from truth frequencies by existing engine. Export JSON includes split row indices, solution and term metrics, contrarian cases and scenario Jaccard. Run `node test_qca_plus.js`. Synthetic benchmarks only; no external equivalence or browser acceptance established. Prior CR-FDH issues remain unresolved.
