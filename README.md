@@ -49,3 +49,6 @@ Research Project tab: load N300 project or import CSV in Data Manager, create pr
 
 ## V0.10.2 integrated analysis
 Load Research Project > Load N300 project, then Integrated Analysis. Select target and conditions; verify calibration anchors (2/4/6 are demo defaults). Run and export JSON. All methods share complete cases across model indicators. NCA, QCA and ANN use unweighted indicator means, not full-sample PLS scores. PLS retains its original engine. NCA uses CE-FDH; QCA runs both outcomes with neutral directions; ANN uses fixed architecture and repeated CV. Individual stage errors are retained. Export includes case row indices and PLS scores; treat as confidential. Defaults are exploratory, not publication-grade. N300_integrated_results.json uses 10 bootstrap/permutations, 5 folds and 50 epochs as a smoke test. No browser end-to-end or external benchmark performed. Results are not persisted when leaving the panel; export first.
+
+## V0.10.3 Joint Display
+Run Integrated Analysis to render the joint display and high/low configuration tables; export each as CSV. NA means unavailable, not zero. IPMA is not included in the integrated result. N300_joint.csv and N300_configurations.csv are derived from the retained V0.10.2 benchmark (10 bootstrap/permutations, 5 ANN folds). All 16 Node test scripts passed; browser end-to-end not tested.

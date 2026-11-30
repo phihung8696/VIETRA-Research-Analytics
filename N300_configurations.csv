@@ -1,0 +1,8 @@
+"Outcome","Intermediate ID","Parsimonious ID","Term","DIR","OA","MCP","TMS","HDC"
+"high","1","1","OA*HDC","","●","","","●"
+"high","1","1","DIR*TMS*HDC","●","","","●","•"
+"high","1","2","OA*HDC","","●","","","●"
+"high","1","2","DIR*TMS*HDC","•","","","●","●"
+"low","1","1","~OA*~TMS*~HDC","","?","","?","?"
+"low","1","1","~OA*MCP*~TMS","","⊗","•","⊗",""
+"low","1","1","~DIR*~HDC","⊙","","","","⊗"
