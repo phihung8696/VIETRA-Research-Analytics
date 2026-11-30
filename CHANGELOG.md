@@ -17,3 +17,6 @@
 
 ## V0.11.12
 Added multi-outcome nested ANN CV, OLS/mean comparisons, held-out permutation importance, JSON export and sidebar panel.
+
+## V0.11.12.2
+- Added matched-fold ridge and quadratic benchmarks, fold importance rank summaries and JSON export.

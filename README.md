@@ -97,3 +97,6 @@ Open Advanced ANN Lab, import VIETRA_N600_SaNaSoft_Scores.csv, edit model JSON a
 
 ## V0.11.12.1
 ANN Diagnostics imports nested ANN JSON; provides metric reconciliation, bias, residual SD, fold RMSE SD, architecture counts, observed/residual SVG and JSON export. RESET and rank stability not implemented. Browser acceptance pending.
+
+### V0.11.12.2 — ANN Advanced Validation (partial scope)
+Open ANN Advanced Validation; import the original unquoted numeric scores CSV and nested ANN JSON. Reconstructs outer folds and checks observed outcomes and OLS predictions before adding nested-tuned standardized ridge (lambda .01,.1,1,10,100) and fixed full quadratic OLS. Reports descriptive fold rank stability using saved permutation deltas. Run `node test_ann_validation.js` for N600. No browser acceptance, independent ANN retraining, RESET, Kendall W, additional figures or PLS rank comparison yet. CSV parser supports simple comma-separated numeric data only. Source matching via OLS is not a cryptographic provenance check.
