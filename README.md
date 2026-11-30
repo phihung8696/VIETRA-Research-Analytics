@@ -115,3 +115,6 @@ Rule-based VSWF Results Writer: six supported input schemas, evidence row links,
 
 ## V0.11.14.1
 Evidence Synthesis: import integrated JSON, descriptive ranks, evidence matrix, JSON/CSV/Markdown. IPMA unavailable. No cross-source merging. Run node test_synthesis.js.
+
+## V0.11.14.2 — Scientific Integrity Auditor
+Import original result JSON and matching VSWF evidence or synthesis JSON. Rebuild deterministic statements and registry, check references and selected numeric domains. Run `node test_scientific_audit.js`. Exact text changes require review; no independent statistical estimation, semantic or citation validation.
