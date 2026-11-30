@@ -7,3 +7,6 @@ Tests: `node test.js` and `node test_measurement.js`. Both passed locally; inlin
 
 ## V0.5 structural extension
 Adjusted R² uses n and number of incoming predictors. f² uses reduced OLS on fixed full-model scores (not re-estimated PLS). Specific indirect effects are products along directed paths; total effects sum all directed paths. Bootstrap refits Mode A with fixed seed 123, reports failed replicates, percentile 95% intervals and absolute estimate/SE. CI decisions are unadjusted; no p-values or moderation yet. First-indicator orientation inherited. No external benchmark or browser E2E validation. Run `node test.js`, `node test_measurement.js`, `node test_structural.js`.
+
+## V0.6.1 exploratory extension
+Adds weighted indicator performance (common theoretical bounds, nonnegative Euclidean weights) paired with standardized total effects. This is an IPMA-style diagnostic, NOT conventional unstandardized IPMA. Fixed-score OLS moderation includes predictor, moderator and product; no inference, controls or latent interaction re-estimation. Simple slopes at moderator -1, 0, +1 SD. Use at least three constructs for moderation. Demo data are not Likert 1–7; use appropriate theoretical bounds or own data. Predictive assessment, MICOM, MGA and PLSpredict are deferred. No external benchmark or browser E2E validation. Run node test_advanced.js.
