@@ -76,3 +76,6 @@ Load via Data Manager or Research Project. 600 rows, 45 columns, eight reflectiv
 
 ## V0.11.7 Advanced Structural Modeling
 Load N600 CSV in Data Manager, then open Advanced Structural Modeling. Edit model JSON and control path pairs. Two-stage PLS scores re-estimated in each case bootstrap; OLS with intercept, standardized controls and unscaled products. Conditional slopes and specific indirect effects at moderator -1/0/+1 SD. No direct contrast test, multiple-moderator paths omitted, no causal identification or SmartPLS equivalence claimed. N600 synthetic; 200 bootstrap replicates for smoke testing only. Export JSON and text narrative. Browser UI not tested. Independent panel, not yet connected to Studio.
+
+## V0.11.8 Research Integration Core
+Load N300/N600 in Research Project, then open Research Registry. Generate composite means or standardized PLS scores; export CSV and metadata JSON. Integrated and advanced structural runs are captured in the session result registry. Integrated results can be reopened in Writing Studio. Loading a dataset clears the session registry. Exports contain research data; handle appropriately. Score registry does not yet replace the existing analysis pipelines. Full-sample scores must not be used as leakage-free prediction inputs. No third-party code imported in this release.
