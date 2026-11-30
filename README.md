@@ -13,3 +13,6 @@ Adds weighted indicator performance (common theoretical bounds, nonnegative Eucl
 
 ## V0.6.2
 Adds bounded synthetic Likert demo with X/M/Y, construct selectors, observed indicator ranges, inline advanced errors and disables moderation for fewer than three constructs. Exploratory estimators unchanged; no external benchmark or browser integration test.
+
+## V0.6.3 experimental group analysis
+Import CSV with a categorical group column not used as an indicator. Fit PLS, choose two groups, confirm configural checklist, run permutations. Common pooled indicator standardization and pooled composite variance normalization are used for exploratory MICOM-style statistics; not validated against SmartPLS. MGA uses two-sided absolute permutation differences. Bootstrap MGA not implemented. Seed 123. No browser end-to-end validation. Minimum 10 per group is a computational guard, not statistical power guidance.
