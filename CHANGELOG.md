@@ -44,3 +44,6 @@ Added initial D6 discussion scaffold and literature registry.
 
 ## V0.11.14.4
 Added literature.js, literature_ui.js and test_literature.js.
+
+## 0.11.14.5
+- Context-specific D3–D6 rules and shared DOI references in D6.

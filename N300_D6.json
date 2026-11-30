@@ -1,5 +1,5 @@
 {
-  "version": "0.11.14.3",
+  "version": "0.11.14.5",
   "source": "N300_integrated_results.json",
   "provenance": "Synthetic benchmark",
   "audit": {
@@ -35,10 +35,10 @@
       },
       "discovery": "DIR: ranks 3, 3, 3, 4 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Rank variation across distinct analytical perspectives.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "DIR — Contrast the reported ranks while retaining the distinct units and estimands.",
+      "deepening": "DIR — Consider measurement, predictor dependence and model specification as alternative explanations.",
+      "development": "DIR — Rank differences alone establish neither complementarity nor nonlinear mechanisms.",
+      "direction": "DIR — Compare aligned predictor sets and assess uncertainty in ranks."
     },
     {
       "finding": 2,
@@ -54,10 +54,10 @@
       },
       "discovery": "DIR: NCA d = 0.1612, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "DIR — Compare ceiling-based effect sizes and permutation settings, not regression coefficients.",
+      "deepening": "DIR — Inspect ceiling shape, scope and bottleneck levels before proposing a constraint.",
+      "development": "DIR — A necessary-condition contribution requires substantive effect and statistical evidence; neither rank nor d alone suffices.",
+      "direction": "DIR — Increase permutation resolution and validate bottlenecks on independent observations."
     },
     {
       "finding": 3,
@@ -75,10 +75,10 @@
       },
       "discovery": "OA: ranks 2, 4, 2, 2 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Descriptive rank divergence; not a contradiction or proof of nonlinearity.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "OA — Contrast the reported ranks while retaining the distinct units and estimands.",
+      "deepening": "OA — Consider measurement, predictor dependence and model specification as alternative explanations.",
+      "development": "OA — Rank differences alone establish neither complementarity nor nonlinear mechanisms.",
+      "direction": "OA — Compare aligned predictor sets and assess uncertainty in ranks."
     },
     {
       "finding": 4,
@@ -94,10 +94,10 @@
       },
       "discovery": "OA: NCA d = 0.1458, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "OA — Compare ceiling-based effect sizes and permutation settings, not regression coefficients.",
+      "deepening": "OA — Inspect ceiling shape, scope and bottleneck levels before proposing a constraint.",
+      "development": "OA — A necessary-condition contribution requires substantive effect and statistical evidence; neither rank nor d alone suffices.",
+      "direction": "OA — Increase permutation resolution and validate bottlenecks on independent observations."
     },
     {
       "finding": 5,
@@ -115,10 +115,10 @@
       },
       "discovery": "MCP: ranks 5, 5, 4, 5 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Rank variation across distinct analytical perspectives.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "MCP — Contrast the reported ranks while retaining the distinct units and estimands.",
+      "deepening": "MCP — Consider measurement, predictor dependence and model specification as alternative explanations.",
+      "development": "MCP — Rank differences alone establish neither complementarity nor nonlinear mechanisms.",
+      "direction": "MCP — Compare aligned predictor sets and assess uncertainty in ranks."
     },
     {
       "finding": 6,
@@ -134,10 +134,10 @@
       },
       "discovery": "MCP: NCA d = 0.0960, permutation p = 0.1818. Necessity requires substantive and statistical assessment.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "MCP — Compare ceiling-based effect sizes and permutation settings, not regression coefficients.",
+      "deepening": "MCP — Inspect ceiling shape, scope and bottleneck levels before proposing a constraint.",
+      "development": "MCP — A necessary-condition contribution requires substantive effect and statistical evidence; neither rank nor d alone suffices.",
+      "direction": "MCP — Increase permutation resolution and validate bottlenecks on independent observations."
     },
     {
       "finding": 7,
@@ -155,10 +155,10 @@
       },
       "discovery": "TMS: ranks 4, 2, 5, 3 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Descriptive rank divergence; not a contradiction or proof of nonlinearity.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "TMS — Contrast the reported ranks while retaining the distinct units and estimands.",
+      "deepening": "TMS — Consider measurement, predictor dependence and model specification as alternative explanations.",
+      "development": "TMS — Rank differences alone establish neither complementarity nor nonlinear mechanisms.",
+      "direction": "TMS — Compare aligned predictor sets and assess uncertainty in ranks."
     },
     {
       "finding": 8,
@@ -174,10 +174,10 @@
       },
       "discovery": "TMS: NCA d = 0.1615, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "TMS — Compare ceiling-based effect sizes and permutation settings, not regression coefficients.",
+      "deepening": "TMS — Inspect ceiling shape, scope and bottleneck levels before proposing a constraint.",
+      "development": "TMS — A necessary-condition contribution requires substantive effect and statistical evidence; neither rank nor d alone suffices.",
+      "direction": "TMS — Increase permutation resolution and validate bottlenecks on independent observations."
     },
     {
       "finding": 9,
@@ -195,10 +195,10 @@
       },
       "discovery": "HDC: ranks 1, 1, 1, 1 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Identical descriptive ranks.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "HDC — Identical ranks indicate descriptive agreement, not identical estimands.",
+      "deepening": "HDC — Investigate whether shared measurement or correlated predictors explain the agreement.",
+      "development": "HDC — Cross-method prominence is a candidate observation, not confirmation of necessity or causality.",
+      "direction": "HDC — Test rank stability and out-of-sample performance in independent samples."
     },
     {
       "finding": 10,
@@ -214,10 +214,10 @@
       },
       "discovery": "HDC: NCA d = 0.2517, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "HDC — Compare ceiling-based effect sizes and permutation settings, not regression coefficients.",
+      "deepening": "HDC — Inspect ceiling shape, scope and bottleneck levels before proposing a constraint.",
+      "development": "HDC — A necessary-condition contribution requires substantive effect and statistical evidence; neither rank nor d alone suffices.",
+      "direction": "HDC — Increase permutation resolution and validate bottlenecks on independent observations."
     },
     {
       "finding": 11,
@@ -239,10 +239,10 @@
       },
       "discovery": "Descriptive Kendall W = 0.7625 across 5 complete constructs; different estimands and score methods limit interpretation.",
       "dialogue": [],
-      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
-      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
-      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
-      "direction": "Assess external validity and robustness before proposing practical recommendations."
+      "differentiation": "DIR — Compare concordance only across the same complete predictor set.",
+      "deepening": "DIR — Different estimands and score construction can explain rank differences without implying competing mechanisms.",
+      "development": "DIR — Concordance is descriptive, not evidence of theoretical equivalence.",
+      "direction": "DIR — Assess rank stability under resampling and alternative score construction."
     }
   ],
   "references": [],

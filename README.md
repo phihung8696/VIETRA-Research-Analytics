@@ -124,3 +124,6 @@ D6 Discussion: audited source and evidence JSON, optional user-supplied literatu
 
 ## V0.11.14.4
 Literature Intelligence: Crossref DOI lookup, Crossref/OpenAlex search, deduplication, basic APA-like formatting and D6 evidence export. Provider responses mocked in tests; live API and browser not verified. No automatic content verification. One evidence link per DOI due to existing D6 constraint.
+
+## V0.11.14.5
+Context-specific D6 rules by audited finding category; shared DOI across findings, conflicting metadata rejected. User comparisons remain unverified. No live API or browser validation. Literature Intelligence UI may still reject duplicate DOI links; import edited JSON directly into D6.

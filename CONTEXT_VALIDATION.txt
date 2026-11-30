@@ -1,0 +1,8 @@
+N300_integrated_results_VSWF_evidence.json 9
+N300_synthesis.json 11
+N600_advanced_results_VSWF_evidence.json 62
+N600_ann_advanced_validation_VSWF_evidence.json 3
+N600_ann_statistics_VSWF_evidence.json 6
+N600_low_CA_integrity_VSWF_evidence.json 29
+N600_nested_ann_VSWF_evidence.json 6
+PASS 126 findings; shared DOI, conflict rejection, contextual variation
