@@ -1,0 +1,2 @@
+300 138 {"structural":25,"ipma":25,"micom":14,"predictive":12,"nca":15,"qca":38,"ann":9} PASS
+600 247 {"structural":92,"ipma":35,"micom":23,"predictive":18,"nca":21,"qca":47,"ann":11} PASS

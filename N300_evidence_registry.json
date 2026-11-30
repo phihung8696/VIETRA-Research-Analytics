@@ -1,0 +1,5519 @@
+{
+  "version": "0.13.1",
+  "n": 300,
+  "sourceVersion": "0.12.3.9",
+  "sourceStatus": "REVIEW",
+  "fingerprints": {
+    "data": "963033ea418504bd4dc6f392a59c3cdcc403f7a58a7fa32cd995ccf881e77711",
+    "model": "5c7165d27b6f73759a90b3c9599d3c322b9f1e1a01061730f4fe558ef5e1047f",
+    "settings": "7fa854938859334ed0abc71aadca88474d2c201bf86bb506913cbd16abaecc10"
+  },
+  "modules": [
+    {
+      "name": "structural",
+      "status": "PASS",
+      "warnings": [],
+      "limitations": [
+        "Two-stage PLS score regression; percentile intervals, not BCa.",
+        "Total effects evaluated at moderator zero; conditional paths involving multiple distinct moderators not reported.",
+        "Hypothesis decisions are interval-based, not causal identification.",
+        "Bootstrap replicates refit measurement scores; no external software equivalence established."
+      ],
+      "settings": {
+        "bootstrap": 30,
+        "seed": 123
+      }
+    },
+    {
+      "name": "ipma",
+      "status": "REVIEW",
+      "warnings": [
+        "Explicit additive-only model; interactions excluded"
+      ],
+      "limitations": [
+        "Additive reflective PLS only; theoretical indicator ranges required; negative weights rejected.",
+        "Importance is unstandardized total effect on 0–100 composite scales; indicator importance uses chain rule, not a separately estimated item effect.",
+        "NCA goal is percentage of observed outcome range, not theoretical scale; bottleneck is descriptive unless prespecified d and p criteria met.",
+        "Quadrants use sample means; improvement potential is linear extrapolation, not causal intervention.",
+        "Exploratory cIPMA-style integration; no external software equivalence established."
+      ],
+      "settings": {
+        "additiveOnly": true,
+        "ranges": {
+          "DIR1": [
+            1,
+            7
+          ],
+          "DIR2": [
+            1,
+            7
+          ],
+          "DIR3": [
+            1,
+            7
+          ],
+          "DIR4": [
+            1,
+            7
+          ],
+          "OA1": [
+            1,
+            7
+          ],
+          "OA2": [
+            1,
+            7
+          ],
+          "OA3": [
+            1,
+            7
+          ],
+          "OA4": [
+            1,
+            7
+          ],
+          "MCP1": [
+            1,
+            7
+          ],
+          "MCP2": [
+            1,
+            7
+          ],
+          "MCP3": [
+            1,
+            7
+          ],
+          "MCP4": [
+            1,
+            7
+          ],
+          "TMS1": [
+            1,
+            7
+          ],
+          "TMS2": [
+            1,
+            7
+          ],
+          "TMS3": [
+            1,
+            7
+          ],
+          "TMS4": [
+            1,
+            7
+          ],
+          "HDC1": [
+            1,
+            7
+          ],
+          "HDC2": [
+            1,
+            7
+          ],
+          "HDC3": [
+            1,
+            7
+          ],
+          "HDC4": [
+            1,
+            7
+          ],
+          "CA1": [
+            1,
+            7
+          ],
+          "CA2": [
+            1,
+            7
+          ],
+          "CA3": [
+            1,
+            7
+          ],
+          "CA4": [
+            1,
+            7
+          ]
+        },
+        "permutations": 100,
+        "seed": 123
+      }
+    },
+    {
+      "name": "micom",
+      "status": "REVIEW",
+      "warnings": [
+        "Explicit additive-only model; interactions excluded",
+        "Measurement invariance gate not established"
+      ],
+      "limitations": [
+        "Exploratory MICOM-style common-reference scoring: group weights converted to raw scale, pooled centering and scaling; external MICOM equivalence not established.",
+        "Configural invariance requires researcher confirmation of coding, measurement and estimation settings. Non-rejection is not proof of equality.",
+        "Two-sided permutation MGA with Holm adjustment; independent within-group percentile bootstrap differences.",
+        "Any failed replicate aborts analysis; independent observations assumed."
+      ],
+      "settings": {
+        "additiveOnly": true,
+        "bootstrap": 100,
+        "permutations": 100,
+        "seed": 123
+      }
+    },
+    {
+      "name": "predictive",
+      "status": "REVIEW",
+      "warnings": [
+        "Descriptive loss comparison only"
+      ],
+      "limitations": [
+        "Exogenous-only recursive prediction; not validated against SmartPLS PLSpredict.",
+        "All scaling, weights and regression coefficients fitted within training folds.",
+        "CVPAT-oriented descriptive loss comparison only; no inferential CVPAT p-values. Repeated folds are dependent.",
+        "Complete numeric indicators required; independent case splits assumed."
+      ],
+      "settings": {
+        "folds": 5,
+        "repeats": 2,
+        "seed": 123
+      }
+    },
+    {
+      "name": "nca",
+      "status": "REVIEW",
+      "warnings": [
+        "Incomplete ceiling/permutation assessment"
+      ],
+      "limitations": [
+        "Observed scope only; supplied numeric scores, not re-estimated PLS scores.",
+        "CR-FDH uses existing frontier regression implementation; external equivalence unverified.",
+        "Holm family includes both ceiling methods and all requested conditions.",
+        "Failed permutations suppress p-values; necessity is not established by statistical criteria alone."
+      ],
+      "settings": {
+        "conditions": [
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "HDC"
+        ],
+        "permutations": 100,
+        "seed": 123
+      }
+    },
+    {
+      "name": "qca",
+      "status": "PASS",
+      "warnings": [],
+      "limitations": [
+        "Fixed theoretical anchors; no learned calibration.",
+        "Complex solutions only; no logical remainders used.",
+        "Contrarian cases: solution membership > .5 and outcome membership < .5.",
+        "Jaccard compares exact alternative solution term sets, not semantic equivalence.",
+        "Single random split; descriptive holdout metrics, not causal validation."
+      ],
+      "settings": {
+        "conditions": [
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "HDC"
+        ],
+        "seed": 123
+      }
+    },
+    {
+      "name": "ann",
+      "status": "REVIEW",
+      "warnings": [
+        "Supplied scores; no fold-specific PLS estimation"
+      ],
+      "limitations": [
+        "Fixed supplied score columns; no fold-specific PLS estimation.",
+        "Architecture tuning only for ANN; ridge lambda tuned separately.",
+        "Comparisons descriptive; no inferential superiority test.",
+        "Use predictors available at prediction time."
+      ],
+      "settings": {
+        "models": [
+          {
+            "outcome": "CA",
+            "inputs": [
+              "DIR",
+              "OA",
+              "MCP",
+              "TMS",
+              "HDC"
+            ]
+          }
+        ],
+        "outer": 5,
+        "inner": 3,
+        "epochs": 30,
+        "seed": 123,
+        "permutations": 5
+      }
+    }
+  ],
+  "records": [
+    {
+      "id": "E00001",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/0",
+      "value": {
+        "effect": "DIR → HDC",
+        "beta": 0.669737422762762,
+        "se": 0.031463796987472745,
+        "lo": 0.6129135236492501,
+        "hi": 0.7194495156026832,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00002",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/1",
+      "value": {
+        "effect": "OA → HDC",
+        "beta": 0.41990143826880355,
+        "se": 0.03644183700186953,
+        "lo": 0.36021564946327245,
+        "hi": 0.48160136286028465,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00003",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/2",
+      "value": {
+        "effect": "MCP → HDC",
+        "beta": 0.14516821654760104,
+        "se": 0.024364013045773143,
+        "lo": 0.10162053467414388,
+        "hi": 0.19279880928171858,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00004",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/3",
+      "value": {
+        "effect": "TMS → HDC",
+        "beta": 0.22493239169838788,
+        "se": 0.042760531472203496,
+        "lo": 0.14062808563685375,
+        "hi": 0.29931567918416946,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00005",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/4",
+      "value": {
+        "effect": "HDC → CA",
+        "beta": 0.6348193903521482,
+        "se": 0.0327096699380971,
+        "lo": 0.5691791724802566,
+        "hi": 0.6741160268961325,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00006",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/5",
+      "value": {
+        "effect": "OA → CA",
+        "beta": 0.2385701744985483,
+        "se": 0.035262371173519096,
+        "lo": 0.18073784862794248,
+        "hi": 0.2979511767687464,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00007",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/6",
+      "value": {
+        "effect": "TMS → CA",
+        "beta": 0.21375888685128067,
+        "se": 0.036252964542778404,
+        "lo": 0.1557718637416505,
+        "hi": 0.28271743827783563,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00008",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/7",
+      "value": {
+        "effect": "Indirect DIR → HDC → CA",
+        "beta": 0.42516230241427555,
+        "se": 0.027794527873032864,
+        "lo": 0.3732470251773526,
+        "hi": 0.47009726185507733,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00009",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/8",
+      "value": {
+        "effect": "Indirect OA → HDC → CA",
+        "beta": 0.26656157504979205,
+        "se": 0.02764490403707223,
+        "lo": 0.2161684188267369,
+        "hi": 0.30881626288862946,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00010",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/9",
+      "value": {
+        "effect": "Indirect MCP → HDC → CA",
+        "beta": 0.09215559872725672,
+        "se": 0.01639628939147887,
+        "lo": 0.06283374609534946,
+        "hi": 0.12182842857008139,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00011",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/10",
+      "value": {
+        "effect": "Indirect TMS → HDC → CA",
+        "beta": 0.1427914437684212,
+        "se": 0.025326628776441297,
+        "lo": 0.084057832848537,
+        "hi": 0.18155524801709086,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00012",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/11",
+      "value": {
+        "effect": "Total at reference DIR → HDC",
+        "beta": 0.669737422762762,
+        "se": 0.031463796987472745,
+        "lo": 0.6129135236492501,
+        "hi": 0.7194495156026832,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00013",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/12",
+      "value": {
+        "effect": "Total at reference DIR → CA",
+        "beta": 0.42516230241427555,
+        "se": 0.027794527873032864,
+        "lo": 0.3732470251773526,
+        "hi": 0.47009726185507733,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00014",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/13",
+      "value": {
+        "effect": "Total indirect at reference DIR → CA",
+        "beta": 0.42516230241427555,
+        "se": 0.027794527873032864,
+        "lo": 0.3732470251773526,
+        "hi": 0.47009726185507733,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00015",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/14",
+      "value": {
+        "effect": "Total at reference OA → HDC",
+        "beta": 0.41990143826880355,
+        "se": 0.03644183700186953,
+        "lo": 0.36021564946327245,
+        "hi": 0.48160136286028465,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00016",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/15",
+      "value": {
+        "effect": "Total at reference OA → CA",
+        "beta": 0.5051317495483404,
+        "se": 0.03623287144080381,
+        "lo": 0.4423829580561851,
+        "hi": 0.5659834289621379,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00017",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/16",
+      "value": {
+        "effect": "Total indirect at reference OA → CA",
+        "beta": 0.26656157504979205,
+        "se": 0.02764490403707223,
+        "lo": 0.2161684188267369,
+        "hi": 0.30881626288862946,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00018",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/17",
+      "value": {
+        "effect": "Total at reference MCP → HDC",
+        "beta": 0.14516821654760104,
+        "se": 0.024364013045773143,
+        "lo": 0.10162053467414388,
+        "hi": 0.19279880928171858,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00019",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/18",
+      "value": {
+        "effect": "Total at reference MCP → CA",
+        "beta": 0.09215559872725672,
+        "se": 0.01639628939147887,
+        "lo": 0.06283374609534946,
+        "hi": 0.12182842857008139,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00020",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/19",
+      "value": {
+        "effect": "Total indirect at reference MCP → CA",
+        "beta": 0.09215559872725672,
+        "se": 0.01639628939147887,
+        "lo": 0.06283374609534946,
+        "hi": 0.12182842857008139,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00021",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/20",
+      "value": {
+        "effect": "Total at reference TMS → HDC",
+        "beta": 0.22493239169838788,
+        "se": 0.042760531472203496,
+        "lo": 0.14062808563685375,
+        "hi": 0.29931567918416946,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00022",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/21",
+      "value": {
+        "effect": "Total at reference TMS → CA",
+        "beta": 0.35655033061970187,
+        "se": 0.04131223015712607,
+        "lo": 0.2738740559672688,
+        "hi": 0.4199760528340622,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00023",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/22",
+      "value": {
+        "effect": "Total indirect at reference TMS → CA",
+        "beta": 0.1427914437684212,
+        "se": 0.025326628776441297,
+        "lo": 0.084057832848537,
+        "hi": 0.18155524801709086,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00024",
+      "module": "structural",
+      "status": "PASS",
+      "category": "structural effect",
+      "path": "/results/structural/table/23",
+      "value": {
+        "effect": "Total at reference HDC → CA",
+        "beta": 0.6348193903521482,
+        "se": 0.0327096699380971,
+        "lo": 0.5691791724802566,
+        "hi": 0.6741160268961325,
+        "decision": "Excludes zero"
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00025",
+      "module": "structural",
+      "status": "PASS",
+      "category": "explained variance",
+      "path": "/results/structural/r2",
+      "value": {
+        "HDC": 0.6835821831540798,
+        "CA": 0.6516314909612217
+      },
+      "engineVersion": "0.12.3.1"
+    },
+    {
+      "id": "E00026",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "construct IPMA/cIPMA",
+      "path": "/results/ipma/constructs/0",
+      "value": {
+        "construct": "DIR",
+        "importance": 0.4521291613383737,
+        "standardizedTotal": 0.4251623024142749,
+        "performance": 48.811276556268325,
+        "improvementPotential": 23.14391460059635,
+        "nca": {
+          "d": 0.16157547729350918,
+          "p": 0.009900990099009901,
+          "valid": 100,
+          "goalObservedPercent": 80,
+          "outcomeThreshold": 80,
+          "requiredPerformance": 37.532869983020035,
+          "belowThreshold": 83,
+          "supported": true,
+          "bottleneck": [
+            [
+              0,
+              0,
+              "NN"
+            ],
+            [
+              10,
+              10,
+              "NN"
+            ],
+            [
+              20,
+              20,
+              "NN"
+            ],
+            [
+              30,
+              30,
+              "NN"
+            ],
+            [
+              40,
+              40,
+              "NN"
+            ],
+            [
+              50,
+              50,
+              "NN"
+            ],
+            [
+              60,
+              60,
+              21.78090020301048
+            ],
+            [
+              70,
+              70,
+              30.410914169708295
+            ],
+            [
+              80,
+              80,
+              39.17817166058341
+            ],
+            [
+              90,
+              90,
+              47.80818562728122
+            ],
+            [
+              100,
+              100,
+              61.13615024233578
+            ]
+          ]
+        },
+        "quadrant": "High importance / Low performance"
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00027",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "construct IPMA/cIPMA",
+      "path": "/results/ipma/constructs/1",
+      "value": {
+        "construct": "OA",
+        "importance": 0.5391464116484099,
+        "standardizedTotal": 0.5051317495483405,
+        "performance": 50.329021069977294,
+        "improvementPotential": 26.779930053185517,
+        "nca": {
+          "d": 0.14554528504556602,
+          "p": 0.009900990099009901,
+          "valid": 100,
+          "goalObservedPercent": 80,
+          "outcomeThreshold": 80,
+          "requiredPerformance": 24.976187909479865,
+          "belowThreshold": 26,
+          "supported": true,
+          "bottleneck": [
+            [
+              0,
+              0,
+              "NN"
+            ],
+            [
+              10,
+              10,
+              "NN"
+            ],
+            [
+              20,
+              20,
+              "NN"
+            ],
+            [
+              30,
+              30,
+              "NN"
+            ],
+            [
+              40,
+              40,
+              "NN"
+            ],
+            [
+              50,
+              50,
+              12.388305445191634
+            ],
+            [
+              60,
+              60,
+              12.388305445191634
+            ],
+            [
+              70,
+              70,
+              12.388305445191634
+            ],
+            [
+              80,
+              80,
+              24.976187909479865
+            ],
+            [
+              90,
+              90,
+              50
+            ],
+            [
+              100,
+              100,
+              50
+            ]
+          ]
+        },
+        "quadrant": "High importance / High performance"
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00028",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "construct IPMA/cIPMA",
+      "path": "/results/ipma/constructs/2",
+      "value": {
+        "construct": "MCP",
+        "importance": 0.10490462868359948,
+        "standardizedTotal": 0.09215559872725657,
+        "performance": 51.413822725989576,
+        "improvementPotential": 5.096914886085603,
+        "nca": {
+          "d": 0.09681811719936506,
+          "p": 0.18811881188118812,
+          "valid": 100,
+          "goalObservedPercent": 80,
+          "outcomeThreshold": 80,
+          "requiredPerformance": 29.500025496788634,
+          "belowThreshold": 37,
+          "supported": false,
+          "bottleneck": [
+            [
+              0,
+              0,
+              "NN"
+            ],
+            [
+              10,
+              10,
+              "NN"
+            ],
+            [
+              20,
+              20,
+              "NN"
+            ],
+            [
+              30,
+              30,
+              "NN"
+            ],
+            [
+              40,
+              40,
+              "NN"
+            ],
+            [
+              50,
+              50,
+              "NN"
+            ],
+            [
+              60,
+              60,
+              9.255077928237291
+            ],
+            [
+              70,
+              70,
+              17.252839347717163
+            ],
+            [
+              80,
+              80,
+              30.537552038979275
+            ],
+            [
+              90,
+              90,
+              30.537552038979275
+            ],
+            [
+              100,
+              100,
+              30.537552038979275
+            ]
+          ]
+        },
+        "quadrant": "Low importance / High performance"
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00029",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "construct IPMA/cIPMA",
+      "path": "/results/ipma/constructs/3",
+      "value": {
+        "construct": "TMS",
+        "importance": 0.3763132658901665,
+        "standardizedTotal": 0.3565503306197022,
+        "performance": 49.745196684732285,
+        "improvementPotential": 18.911549162236362,
+        "nca": {
+          "d": 0.1595605645849615,
+          "p": 0.009900990099009901,
+          "valid": 100,
+          "goalObservedPercent": 80,
+          "outcomeThreshold": 80,
+          "requiredPerformance": 37.23120195389612,
+          "belowThreshold": 69,
+          "supported": true,
+          "bottleneck": [
+            [
+              0,
+              0,
+              "NN"
+            ],
+            [
+              10,
+              10,
+              "NN"
+            ],
+            [
+              20,
+              20,
+              "NN"
+            ],
+            [
+              30,
+              30,
+              7.9506197409802715
+            ],
+            [
+              40,
+              40,
+              7.9506197409802715
+            ],
+            [
+              50,
+              50,
+              7.9506197409802715
+            ],
+            [
+              60,
+              60,
+              7.9506197409802715
+            ],
+            [
+              70,
+              70,
+              33.33333333333333
+            ],
+            [
+              80,
+              80,
+              37.23120195389611
+            ],
+            [
+              90,
+              90,
+              37.23120195389611
+            ],
+            [
+              100,
+              100,
+              41.84511736404218
+            ]
+          ]
+        },
+        "quadrant": "Low importance / High performance"
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00030",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "construct IPMA/cIPMA",
+      "path": "/results/ipma/constructs/4",
+      "value": {
+        "construct": "HDC",
+        "importance": 0.6381130662846349,
+        "standardizedTotal": 0.6348193903521474,
+        "performance": 48.233959321174986,
+        "improvementPotential": 33.032586946980175,
+        "nca": {
+          "d": 0.25171441754542373,
+          "p": 0.009900990099009901,
+          "valid": 100,
+          "goalObservedPercent": 80,
+          "outcomeThreshold": 80,
+          "requiredPerformance": 66.62787741345231,
+          "belowThreshold": 233,
+          "supported": true,
+          "bottleneck": [
+            [
+              0,
+              0,
+              "NN"
+            ],
+            [
+              10,
+              10,
+              "NN"
+            ],
+            [
+              20,
+              20,
+              "NN"
+            ],
+            [
+              30,
+              30,
+              "NN"
+            ],
+            [
+              40,
+              40,
+              "NN"
+            ],
+            [
+              50,
+              50,
+              "NN"
+            ],
+            [
+              60,
+              60,
+              33.33333333333333
+            ],
+            [
+              70,
+              70,
+              45.794763065181556
+            ],
+            [
+              80,
+              80,
+              66.6278774134523
+            ],
+            [
+              90,
+              90,
+              70.87190360148512
+            ],
+            [
+              100,
+              100,
+              75.0455195559083
+            ]
+          ]
+        },
+        "quadrant": "High importance / Low performance"
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00031",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/0",
+      "value": {
+        "construct": "DIR",
+        "indicator": "DIR1",
+        "weight": 0.2621507134208799,
+        "importance": 0.11852598220323879,
+        "performance": 48.94444444444447
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00032",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/1",
+      "value": {
+        "construct": "DIR",
+        "indicator": "DIR2",
+        "weight": 0.25197219898120216,
+        "importance": 0.11392397900595676,
+        "performance": 48.83333333333335
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00033",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/2",
+      "value": {
+        "construct": "DIR",
+        "indicator": "DIR3",
+        "weight": 0.23873598036700716,
+        "importance": 0.1079394985846294,
+        "performance": 48.38888888888892
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00034",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/3",
+      "value": {
+        "construct": "DIR",
+        "indicator": "DIR4",
+        "weight": 0.2471411072309107,
+        "importance": 0.11173970154454875,
+        "performance": 49.05555555555555
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00035",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/4",
+      "value": {
+        "construct": "OA",
+        "indicator": "OA1",
+        "weight": 0.24806223968361527,
+        "importance": 0.13374186639088897,
+        "performance": 50.388888888888886
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00036",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/5",
+      "value": {
+        "construct": "OA",
+        "indicator": "OA2",
+        "weight": 0.2533664857475927,
+        "importance": 0.1366016316227826,
+        "performance": 50.00000000000002
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00037",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/6",
+      "value": {
+        "construct": "OA",
+        "indicator": "OA3",
+        "weight": 0.25670167328850213,
+        "importance": 0.13839978601763842,
+        "performance": 50.27777777777781
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00038",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/7",
+      "value": {
+        "construct": "OA",
+        "indicator": "OA4",
+        "weight": 0.2418696012802899,
+        "importance": 0.13040312761709996,
+        "performance": 50.66666666666667
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00039",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/8",
+      "value": {
+        "construct": "MCP",
+        "indicator": "MCP1",
+        "weight": 0.2830744669935025,
+        "importance": 0.02969582184976122,
+        "performance": 51.50000000000004
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00040",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/9",
+      "value": {
+        "construct": "MCP",
+        "indicator": "MCP2",
+        "weight": 0.2038525958203131,
+        "importance": 0.02138508087071783,
+        "performance": 51.833333333333364
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00041",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/10",
+      "value": {
+        "construct": "MCP",
+        "indicator": "MCP3",
+        "weight": 0.259709445087354,
+        "importance": 0.02724472290251254,
+        "performance": 51.611111111111164
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00042",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/11",
+      "value": {
+        "construct": "MCP",
+        "indicator": "MCP4",
+        "weight": 0.2533634920988304,
+        "importance": 0.026579003060607894,
+        "performance": 50.77777777777778
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00043",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/12",
+      "value": {
+        "construct": "TMS",
+        "indicator": "TMS1",
+        "weight": 0.2431650672250493,
+        "importance": 0.0915062405978602,
+        "performance": 50.3888888888889
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00044",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/13",
+      "value": {
+        "construct": "TMS",
+        "indicator": "TMS2",
+        "weight": 0.2554208409237021,
+        "importance": 0.09611825082441103,
+        "performance": 49.222222222222236
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00045",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/14",
+      "value": {
+        "construct": "TMS",
+        "indicator": "TMS3",
+        "weight": 0.2675419746174816,
+        "importance": 0.10067959423100853,
+        "performance": 48.61111111111113
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00046",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/15",
+      "value": {
+        "construct": "TMS",
+        "indicator": "TMS4",
+        "weight": 0.23387211723376708,
+        "importance": 0.08800918023688678,
+        "performance": 50.944444444444436
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00047",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/16",
+      "value": {
+        "construct": "HDC",
+        "indicator": "HDC1",
+        "weight": 0.24728196574925718,
+        "importance": 0.15779385340115057,
+        "performance": 48.555555555555586
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00048",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/17",
+      "value": {
+        "construct": "HDC",
+        "indicator": "HDC2",
+        "weight": 0.24998686089624442,
+        "importance": 0.15951988233737302,
+        "performance": 48.8888888888889
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00049",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/18",
+      "value": {
+        "construct": "HDC",
+        "indicator": "HDC3",
+        "weight": 0.2523142160891065,
+        "importance": 0.1610049980958237,
+        "performance": 47.777777777777786
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00050",
+      "module": "ipma",
+      "status": "REVIEW",
+      "category": "indicator IPMA",
+      "path": "/results/ipma/indicators/19",
+      "value": {
+        "construct": "HDC",
+        "indicator": "HDC4",
+        "weight": 0.250416957265392,
+        "importance": 0.15979433245028768,
+        "performance": 47.72222222222225
+      },
+      "engineVersion": "0.12.3.2"
+    },
+    {
+      "id": "E00051",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "measurement invariance",
+      "path": "/results/micom/constructs/0",
+      "value": {
+        "construct": "DIR",
+        "c": 0.9998174397943125,
+        "meanDiff": 0.014736138056647695,
+        "varianceDiff": 0.13059951901656164,
+        "c05": 0.9998216710478347,
+        "meanCI": [
+          -0.21553385078431408,
+          0.1871959800605787
+        ],
+        "varianceCI": [
+          -0.28250837547398144,
+          0.25392368609702104
+        ],
+        "composition": false,
+        "meanEqual": true,
+        "varianceEqual": true,
+        "status": "Unconfirmed configural"
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00052",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "measurement invariance",
+      "path": "/results/micom/constructs/1",
+      "value": {
+        "construct": "OA",
+        "c": 0.9998228294411444,
+        "meanDiff": 0.08127886187252838,
+        "varianceDiff": -0.33948770356708025,
+        "c05": 0.9996165469524547,
+        "meanCI": [
+          -0.16427754997487312,
+          0.2574633819325851
+        ],
+        "varianceCI": [
+          -0.29734790263454486,
+          0.29291867794245885
+        ],
+        "composition": true,
+        "meanEqual": true,
+        "varianceEqual": false,
+        "status": "Unconfirmed configural"
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00053",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "measurement invariance",
+      "path": "/results/micom/constructs/2",
+      "value": {
+        "construct": "MCP",
+        "c": 0.9991840740376988,
+        "meanDiff": 0.1163798470212406,
+        "varianceDiff": -0.1469438978583819,
+        "c05": 0.9955632043941697,
+        "meanCI": [
+          -0.2264752008530461,
+          0.21051521445292531
+        ],
+        "varianceCI": [
+          -0.24402860223528552,
+          0.2892194284549099
+        ],
+        "composition": true,
+        "meanEqual": true,
+        "varianceEqual": true,
+        "status": "Unconfirmed configural"
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00054",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "measurement invariance",
+      "path": "/results/micom/constructs/3",
+      "value": {
+        "construct": "TMS",
+        "c": 0.9994483861905618,
+        "meanDiff": 0.04184144290882699,
+        "varianceDiff": -0.03332327491357501,
+        "c05": 0.9979747862293915,
+        "meanCI": [
+          -0.21091343154527326,
+          0.2696694502063933
+        ],
+        "varianceCI": [
+          -0.33166530631713464,
+          0.27468779437144164
+        ],
+        "composition": true,
+        "meanEqual": true,
+        "varianceEqual": true,
+        "status": "Unconfirmed configural"
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00055",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "measurement invariance",
+      "path": "/results/micom/constructs/4",
+      "value": {
+        "construct": "HDC",
+        "c": 0.9999642549088461,
+        "meanDiff": 0.027633851363599894,
+        "varianceDiff": -0.06870575770097431,
+        "c05": 0.9999391024558754,
+        "meanCI": [
+          -0.19681370081224342,
+          0.2581714196126421
+        ],
+        "varianceCI": [
+          -0.27134816407148954,
+          0.28149427883993855
+        ],
+        "composition": true,
+        "meanEqual": true,
+        "varianceEqual": true,
+        "status": "Unconfirmed configural"
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00056",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "measurement invariance",
+      "path": "/results/micom/constructs/5",
+      "value": {
+        "construct": "CA",
+        "c": 0.9999521304088702,
+        "meanDiff": 0.044409211640822566,
+        "varianceDiff": -0.21790633256293857,
+        "c05": 0.999903217072092,
+        "meanCI": [
+          -0.160316974325623,
+          0.22565981231439186
+        ],
+        "varianceCI": [
+          -0.30040025978399704,
+          0.3118059576737153
+        ],
+        "composition": true,
+        "meanEqual": true,
+        "varianceEqual": true,
+        "status": "Unconfirmed configural"
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00057",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "group comparison",
+      "path": "/results/micom/paths/0",
+      "value": {
+        "path": "DIR → HDC",
+        "betaA": 0.7170351352085049,
+        "betaB": 0.6213055561909019,
+        "diff": 0.09572957901760304,
+        "p": 0.12871287128712872,
+        "bootstrapCI": [
+          -0.05192678742018015,
+          0.19280354365347338
+        ],
+        "holmP": 0.7722772277227723
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00058",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "group comparison",
+      "path": "/results/micom/paths/1",
+      "value": {
+        "path": "OA → HDC",
+        "betaA": 0.325415471837888,
+        "betaB": 0.5017436389212757,
+        "diff": -0.17632816708338772,
+        "p": 0.019801980198019802,
+        "bootstrapCI": [
+          -0.3018778312604402,
+          -0.054195274283662505
+        ],
+        "holmP": 0.13861386138613863
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00059",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "group comparison",
+      "path": "/results/micom/paths/2",
+      "value": {
+        "path": "MCP → HDC",
+        "betaA": 0.18430148648692155,
+        "betaB": 0.11004800543087821,
+        "diff": 0.07425348105604333,
+        "p": 0.19801980198019803,
+        "bootstrapCI": [
+          -0.011141843525409739,
+          0.20956123659410164
+        ],
+        "holmP": 0.9900990099009901
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00060",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "group comparison",
+      "path": "/results/micom/paths/3",
+      "value": {
+        "path": "TMS → HDC",
+        "betaA": 0.2276568922373684,
+        "betaB": 0.22013665385757178,
+        "diff": 0.007520238379796623,
+        "p": 0.900990099009901,
+        "bootstrapCI": [
+          -0.12855004021892677,
+          0.15234695988355174
+        ],
+        "holmP": 1
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00061",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "group comparison",
+      "path": "/results/micom/paths/4",
+      "value": {
+        "path": "HDC → CA",
+        "betaA": 0.6399337957928225,
+        "betaB": 0.6371037861067124,
+        "diff": 0.0028300096861101354,
+        "p": 0.9504950495049505,
+        "bootstrapCI": [
+          -0.1020341743918855,
+          0.11284460022827454
+        ],
+        "holmP": 1
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00062",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "group comparison",
+      "path": "/results/micom/paths/5",
+      "value": {
+        "path": "OA → CA",
+        "betaA": 0.23478051541960507,
+        "betaB": 0.2313395762378145,
+        "diff": 0.003440939181790559,
+        "p": 0.9603960396039604,
+        "bootstrapCI": [
+          -0.1299041499925574,
+          0.12130932205962124
+        ],
+        "holmP": 1
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00063",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "group comparison",
+      "path": "/results/micom/paths/6",
+      "value": {
+        "path": "TMS → CA",
+        "betaA": 0.20708417979890636,
+        "betaB": 0.2199994077956888,
+        "diff": -0.012915227996782436,
+        "p": 0.8415841584158416,
+        "bootstrapCI": [
+          -0.16552206500396605,
+          0.1111793758336834
+        ],
+        "holmP": 1
+      },
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00064",
+      "module": "micom",
+      "status": "REVIEW",
+      "category": "invariance gate",
+      "path": "/results/micom/interpretationGate",
+      "value": false,
+      "engineVersion": "0.12.3.3"
+    },
+    {
+      "id": "E00065",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "indicator prediction",
+      "path": "/results/predictive/metrics/0",
+      "value": {
+        "construct": "HDC",
+        "indicator": "HDC1",
+        "n": 600,
+        "rmse": 0.8654971603122426,
+        "mae": 0.6980232830245428,
+        "lmRMSE": 0.8812133649783854,
+        "lmMAE": 0.712365579838563,
+        "meanRMSE": 1.3676597002016084,
+        "q2": 0.5995251988326306,
+        "lowerRMSE": true
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00066",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "indicator prediction",
+      "path": "/results/predictive/metrics/1",
+      "value": {
+        "construct": "HDC",
+        "indicator": "HDC2",
+        "n": 600,
+        "rmse": 0.8446603389070012,
+        "mae": 0.6688550979146366,
+        "lmRMSE": 0.8612879327946307,
+        "lmMAE": 0.6799590564570753,
+        "meanRMSE": 1.328593136450067,
+        "q2": 0.5958149967163879,
+        "lowerRMSE": true
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00067",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "indicator prediction",
+      "path": "/results/predictive/metrics/2",
+      "value": {
+        "construct": "HDC",
+        "indicator": "HDC3",
+        "n": 600,
+        "rmse": 0.8515024237629181,
+        "mae": 0.6888624316661571,
+        "lmRMSE": 0.8683315686965366,
+        "lmMAE": 0.7043816378181618,
+        "meanRMSE": 1.3193248483810032,
+        "q2": 0.5834488931331312,
+        "lowerRMSE": true
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00068",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "indicator prediction",
+      "path": "/results/predictive/metrics/3",
+      "value": {
+        "construct": "HDC",
+        "indicator": "HDC4",
+        "n": 600,
+        "rmse": 0.8412270595934399,
+        "mae": 0.678154973183352,
+        "lmRMSE": 0.8687136074112995,
+        "lmMAE": 0.7018271829218996,
+        "meanRMSE": 1.3461725578675117,
+        "q2": 0.6094964358696162,
+        "lowerRMSE": true
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00069",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "indicator prediction",
+      "path": "/results/predictive/metrics/4",
+      "value": {
+        "construct": "CA",
+        "indicator": "CA1",
+        "n": 600,
+        "rmse": 0.9970738615302955,
+        "mae": 0.787486144885565,
+        "lmRMSE": 1.0277020884684294,
+        "lmMAE": 0.8054418835032588,
+        "meanRMSE": 1.3466406247481988,
+        "q2": 0.4517845904139465,
+        "lowerRMSE": true
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00070",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "indicator prediction",
+      "path": "/results/predictive/metrics/5",
+      "value": {
+        "construct": "CA",
+        "indicator": "CA2",
+        "n": 600,
+        "rmse": 0.962017456282292,
+        "mae": 0.7667459293740586,
+        "lmRMSE": 0.9939069483899873,
+        "lmMAE": 0.7910915176288054,
+        "meanRMSE": 1.3030626317342613,
+        "q2": 0.45495128007416163,
+        "lowerRMSE": true
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00071",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "indicator prediction",
+      "path": "/results/predictive/metrics/6",
+      "value": {
+        "construct": "CA",
+        "indicator": "CA3",
+        "n": 600,
+        "rmse": 1.0259754937806183,
+        "mae": 0.828334507156971,
+        "lmRMSE": 1.0500672197600498,
+        "lmMAE": 0.838298108212683,
+        "meanRMSE": 1.3533959345127202,
+        "q2": 0.42532243919621904,
+        "lowerRMSE": true
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00072",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "indicator prediction",
+      "path": "/results/predictive/metrics/7",
+      "value": {
+        "construct": "CA",
+        "indicator": "CA4",
+        "n": 600,
+        "rmse": 1.0037203360820677,
+        "mae": 0.8069494178121442,
+        "lmRMSE": 1.0239656589848694,
+        "lmMAE": 0.823057160859348,
+        "meanRMSE": 1.3728290943239145,
+        "q2": 0.46544487517523836,
+        "lowerRMSE": true
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00073",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "descriptive loss comparison",
+      "path": "/results/predictive/comparisons/0",
+      "value": {
+        "target": "HDC",
+        "benchmark": "LM",
+        "meanLossDifference": -0.03294029414833079,
+        "repeatDifferences": [
+          -0.026552582566268055,
+          -0.03932800573039352
+        ],
+        "lowerLoss": true,
+        "p": null
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00074",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "descriptive loss comparison",
+      "path": "/results/predictive/comparisons/1",
+      "value": {
+        "target": "HDC",
+        "benchmark": "Mean",
+        "meanLossDifference": -1.073298905697873,
+        "repeatDifferences": [
+          -1.0750524383535482,
+          -1.071545373042198
+        ],
+        "lowerLoss": true,
+        "p": null
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00075",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "descriptive loss comparison",
+      "path": "/results/predictive/comparisons/2",
+      "value": {
+        "target": "CA",
+        "benchmark": "LM",
+        "meanLossDifference": -0.05386383576332993,
+        "repeatDifferences": [
+          -0.042142932538361405,
+          -0.06558473898829846
+        ],
+        "lowerLoss": true,
+        "p": null
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00076",
+      "module": "predictive",
+      "status": "REVIEW",
+      "category": "descriptive loss comparison",
+      "path": "/results/predictive/comparisons/3",
+      "value": {
+        "target": "CA",
+        "benchmark": "Mean",
+        "meanLossDifference": -0.8120098434450884,
+        "repeatDifferences": [
+          -0.8101935337817537,
+          -0.8138261531084231
+        ],
+        "lowerLoss": true,
+        "p": null
+      },
+      "engineVersion": "0.12.3.4"
+    },
+    {
+      "id": "E00077",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/0",
+      "value": {
+        "condition": "DIR",
+        "method": "CE-FDH",
+        "status": "ok",
+        "scope": 34.5,
+        "area": 5.5625,
+        "d": 0.161231884057971,
+        "points": [
+          [
+            1,
+            4.5
+          ],
+          [
+            2.25,
+            4.75
+          ],
+          [
+            2.75,
+            5.75
+          ],
+          [
+            3.25,
+            6.25
+          ],
+          [
+            3.75,
+            6.5
+          ],
+          [
+            4.25,
+            6.75
+          ],
+          [
+            4.5,
+            7
+          ]
+        ],
+        "line": null,
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            "NN"
+          ],
+          [
+            40,
+            3.4000000000000004,
+            "NN"
+          ],
+          [
+            50,
+            4,
+            "NN"
+          ],
+          [
+            60,
+            4.6,
+            21.73913043478261
+          ],
+          [
+            70,
+            5.199999999999999,
+            30.434782608695652
+          ],
+          [
+            80,
+            5.800000000000001,
+            39.130434782608695
+          ],
+          [
+            90,
+            6.4,
+            47.82608695652174
+          ],
+          [
+            100,
+            7,
+            60.869565217391305
+          ]
+        ],
+        "accuracy": 100,
+        "xmin": 1,
+        "xmax": 6.75,
+        "ymin": 1,
+        "ymax": 7,
+        "p": 0.009900990099009901,
+        "valid": 100,
+        "failed": 0,
+        "holm": 0.09900990099009901,
+        "meetsCriteria": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00078",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/1",
+      "value": {
+        "condition": "DIR",
+        "method": "CR-FDH",
+        "status": "ok",
+        "scope": 34.5,
+        "area": 4.714220476112397,
+        "d": 0.1366440717713738,
+        "points": [
+          [
+            1,
+            4.5
+          ],
+          [
+            2.25,
+            4.75
+          ],
+          [
+            2.75,
+            5.75
+          ],
+          [
+            3.25,
+            6.25
+          ],
+          [
+            3.75,
+            6.5
+          ],
+          [
+            4.25,
+            6.75
+          ],
+          [
+            4.5,
+            7
+          ]
+        ],
+        "line": {
+          "a": 3.531809145129225,
+          "b": 0.7713717693836978
+        },
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            "NN"
+          ],
+          [
+            40,
+            3.4000000000000004,
+            "NN"
+          ],
+          [
+            50,
+            4,
+            "NN"
+          ],
+          [
+            60,
+            4.6,
+            6.692066337965022
+          ],
+          [
+            70,
+            5.199999999999999,
+            20.219632451815304
+          ],
+          [
+            80,
+            5.800000000000001,
+            33.747198565665634
+          ],
+          [
+            90,
+            6.4,
+            47.27476467951591
+          ],
+          [
+            100,
+            7,
+            60.8023307933662
+          ]
+        ],
+        "accuracy": 98.66666666666667,
+        "xmin": 1,
+        "xmax": 6.75,
+        "ymin": 1,
+        "ymax": 7,
+        "p": null,
+        "valid": 87,
+        "failed": 13
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00079",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/2",
+      "value": {
+        "condition": "OA",
+        "method": "CE-FDH",
+        "status": "ok",
+        "scope": 36,
+        "area": 5.25,
+        "d": 0.14583333333333334,
+        "points": [
+          [
+            1,
+            3.5
+          ],
+          [
+            1.75,
+            5.5
+          ],
+          [
+            2.5,
+            6
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "line": null,
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            "NN"
+          ],
+          [
+            40,
+            3.4000000000000004,
+            "NN"
+          ],
+          [
+            50,
+            4,
+            12.5
+          ],
+          [
+            60,
+            4.6,
+            12.5
+          ],
+          [
+            70,
+            5.199999999999999,
+            12.5
+          ],
+          [
+            80,
+            5.800000000000001,
+            25
+          ],
+          [
+            90,
+            6.4,
+            50
+          ],
+          [
+            100,
+            7,
+            50
+          ]
+        ],
+        "accuracy": 100,
+        "xmin": 1,
+        "xmax": 7,
+        "ymin": 1,
+        "ymax": 7,
+        "p": 0.009900990099009901,
+        "valid": 100,
+        "failed": 0,
+        "holm": 0.09900990099009901,
+        "meetsCriteria": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00080",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/3",
+      "value": {
+        "condition": "OA",
+        "method": "CR-FDH",
+        "status": "ok",
+        "scope": 36,
+        "area": 3.9421875000000006,
+        "d": 0.10950520833333335,
+        "points": [
+          [
+            1,
+            3.5
+          ],
+          [
+            1.75,
+            5.5
+          ],
+          [
+            2.5,
+            6
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "line": {
+          "a": 3.033333333333333,
+          "b": 1.0666666666666667
+        },
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            "NN"
+          ],
+          [
+            40,
+            3.4000000000000004,
+            "NN"
+          ],
+          [
+            50,
+            4,
+            "NN"
+          ],
+          [
+            60,
+            4.6,
+            7.8124999999999964
+          ],
+          [
+            70,
+            5.199999999999999,
+            17.187499999999993
+          ],
+          [
+            80,
+            5.800000000000001,
+            26.562500000000014
+          ],
+          [
+            90,
+            6.4,
+            35.93750000000001
+          ],
+          [
+            100,
+            7,
+            45.3125
+          ]
+        ],
+        "accuracy": 99,
+        "xmin": 1,
+        "xmax": 7,
+        "ymin": 1,
+        "ymax": 7,
+        "p": null,
+        "valid": 92,
+        "failed": 8
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00081",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/4",
+      "value": {
+        "condition": "MCP",
+        "method": "CE-FDH",
+        "status": "ok",
+        "scope": 34.5,
+        "area": 3.3125,
+        "d": 0.09601449275362318,
+        "points": [
+          [
+            1,
+            4.25
+          ],
+          [
+            1.5,
+            5
+          ],
+          [
+            2,
+            5.75
+          ],
+          [
+            2.75,
+            7
+          ]
+        ],
+        "line": null,
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            "NN"
+          ],
+          [
+            40,
+            3.4000000000000004,
+            "NN"
+          ],
+          [
+            50,
+            4,
+            "NN"
+          ],
+          [
+            60,
+            4.6,
+            8.695652173913043
+          ],
+          [
+            70,
+            5.199999999999999,
+            17.391304347826086
+          ],
+          [
+            80,
+            5.800000000000001,
+            30.434782608695652
+          ],
+          [
+            90,
+            6.4,
+            30.434782608695652
+          ],
+          [
+            100,
+            7,
+            30.434782608695652
+          ]
+        ],
+        "accuracy": 100,
+        "xmin": 1,
+        "xmax": 6.75,
+        "ymin": 1,
+        "ymax": 7,
+        "p": 0.19801980198019803,
+        "valid": 100,
+        "failed": 0,
+        "holm": 1,
+        "meetsCriteria": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00082",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/5",
+      "value": {
+        "condition": "MCP",
+        "method": "CR-FDH",
+        "status": "ok",
+        "scope": 34.5,
+        "area": 2.453521361815755,
+        "d": 0.07111656121205087,
+        "points": [
+          [
+            1,
+            4.25
+          ],
+          [
+            1.5,
+            5
+          ],
+          [
+            2,
+            5.75
+          ],
+          [
+            2.75,
+            7
+          ]
+        ],
+        "line": {
+          "a": 2.654205607476636,
+          "b": 1.5700934579439252
+        },
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            "NN"
+          ],
+          [
+            40,
+            3.4000000000000004,
+            "NN"
+          ],
+          [
+            50,
+            4,
+            "NN"
+          ],
+          [
+            60,
+            4.6,
+            4.161490683229807
+          ],
+          [
+            70,
+            5.199999999999999,
+            10.807453416149057
+          ],
+          [
+            80,
+            5.800000000000001,
+            17.45341614906833
+          ],
+          [
+            90,
+            6.4,
+            24.099378881987576
+          ],
+          [
+            100,
+            7,
+            30.74534161490684
+          ]
+        ],
+        "accuracy": 99.33333333333333,
+        "xmin": 1,
+        "xmax": 6.75,
+        "ymin": 1,
+        "ymax": 7,
+        "p": null,
+        "valid": 97,
+        "failed": 3
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00083",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/6",
+      "value": {
+        "condition": "TMS",
+        "method": "CE-FDH",
+        "status": "ok",
+        "scope": 36,
+        "area": 5.8125,
+        "d": 0.16145833333333334,
+        "points": [
+          [
+            1,
+            2.75
+          ],
+          [
+            1.5,
+            4.75
+          ],
+          [
+            2.5,
+            5
+          ],
+          [
+            3,
+            5.5
+          ],
+          [
+            3.25,
+            6.75
+          ],
+          [
+            3.5,
+            7
+          ]
+        ],
+        "line": null,
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            8.333333333333334
+          ],
+          [
+            40,
+            3.4000000000000004,
+            8.333333333333334
+          ],
+          [
+            50,
+            4,
+            8.333333333333334
+          ],
+          [
+            60,
+            4.6,
+            8.333333333333334
+          ],
+          [
+            70,
+            5.199999999999999,
+            33.333333333333336
+          ],
+          [
+            80,
+            5.800000000000001,
+            37.5
+          ],
+          [
+            90,
+            6.4,
+            37.5
+          ],
+          [
+            100,
+            7,
+            41.666666666666664
+          ]
+        ],
+        "accuracy": 100,
+        "xmin": 1,
+        "xmax": 7,
+        "ymin": 1,
+        "ymax": 7,
+        "p": 0.009900990099009901,
+        "valid": 100,
+        "failed": 0,
+        "holm": 0.09900990099009901,
+        "meetsCriteria": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00084",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/7",
+      "value": {
+        "condition": "TMS",
+        "method": "CR-FDH",
+        "status": "ok",
+        "scope": 36,
+        "area": 5.034869617950273,
+        "d": 0.13985748938750758,
+        "points": [
+          [
+            1,
+            2.75
+          ],
+          [
+            1.5,
+            4.75
+          ],
+          [
+            2.5,
+            5
+          ],
+          [
+            3,
+            5.5
+          ],
+          [
+            3.25,
+            6.75
+          ],
+          [
+            3.5,
+            7
+          ]
+        ],
+        "line": {
+          "a": 1.7587628865979386,
+          "b": 1.4371134020618554
+        },
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            "NN"
+          ],
+          [
+            40,
+            3.4000000000000004,
+            2.3672883787661414
+          ],
+          [
+            50,
+            4,
+            9.32568149210904
+          ],
+          [
+            60,
+            4.6,
+            16.284074605451934
+          ],
+          [
+            70,
+            5.199999999999999,
+            23.242467718794828
+          ],
+          [
+            80,
+            5.800000000000001,
+            30.20086083213774
+          ],
+          [
+            90,
+            6.4,
+            37.15925394548063
+          ],
+          [
+            100,
+            7,
+            44.11764705882353
+          ]
+        ],
+        "accuracy": 98.33333333333333,
+        "xmin": 1,
+        "xmax": 7,
+        "ymin": 1,
+        "ymax": 7,
+        "p": null,
+        "valid": 93,
+        "failed": 7
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00085",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/8",
+      "value": {
+        "condition": "HDC",
+        "method": "CE-FDH",
+        "status": "ok",
+        "scope": 36,
+        "area": 9.0625,
+        "d": 0.2517361111111111,
+        "points": [
+          [
+            1,
+            4.5
+          ],
+          [
+            3,
+            4.75
+          ],
+          [
+            3.75,
+            5.25
+          ],
+          [
+            4.75,
+            5.75
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5.25,
+            6.75
+          ],
+          [
+            5.5,
+            7
+          ]
+        ],
+        "line": null,
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            "NN"
+          ],
+          [
+            40,
+            3.4000000000000004,
+            "NN"
+          ],
+          [
+            50,
+            4,
+            "NN"
+          ],
+          [
+            60,
+            4.6,
+            33.333333333333336
+          ],
+          [
+            70,
+            5.199999999999999,
+            45.833333333333336
+          ],
+          [
+            80,
+            5.800000000000001,
+            66.66666666666667
+          ],
+          [
+            90,
+            6.4,
+            70.83333333333333
+          ],
+          [
+            100,
+            7,
+            75
+          ]
+        ],
+        "accuracy": 100,
+        "xmin": 1,
+        "xmax": 7,
+        "ymin": 1,
+        "ymax": 7,
+        "p": 0.009900990099009901,
+        "valid": 100,
+        "failed": 0,
+        "holm": 0.09900990099009901,
+        "meetsCriteria": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00086",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling and bottleneck",
+      "path": "/results/nca/results/9",
+      "value": {
+        "condition": "HDC",
+        "method": "CR-FDH",
+        "status": "ok",
+        "scope": 36,
+        "area": 7.91365899102227,
+        "d": 0.21982386086172973,
+        "points": [
+          [
+            1,
+            4.5
+          ],
+          [
+            3,
+            4.75
+          ],
+          [
+            3.75,
+            5.25
+          ],
+          [
+            4.75,
+            5.75
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            5.25,
+            6.75
+          ],
+          [
+            5.5,
+            7
+          ]
+        ],
+        "line": {
+          "a": 3.5539641203703707,
+          "b": 0.5353009259259259
+        },
+        "bottleneck": [
+          [
+            0,
+            1,
+            "NN"
+          ],
+          [
+            10,
+            1.6,
+            "NN"
+          ],
+          [
+            20,
+            2.2,
+            "NN"
+          ],
+          [
+            30,
+            2.8,
+            "NN"
+          ],
+          [
+            40,
+            3.4000000000000004,
+            "NN"
+          ],
+          [
+            50,
+            4,
+            "NN"
+          ],
+          [
+            60,
+            4.6,
+            15.901801801801781
+          ],
+          [
+            70,
+            5.199999999999999,
+            34.58288288288285
+          ],
+          [
+            80,
+            5.800000000000001,
+            53.26396396396397
+          ],
+          [
+            90,
+            6.4,
+            71.94504504504503
+          ],
+          [
+            100,
+            7,
+            90.62612612612611
+          ]
+        ],
+        "accuracy": 97.33333333333333,
+        "xmin": 1,
+        "xmax": 7,
+        "ymin": 1,
+        "ymax": 7,
+        "p": null,
+        "valid": 84,
+        "failed": 16
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00087",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling comparison",
+      "path": "/results/nca/robustness/0",
+      "value": {
+        "condition": "DIR",
+        "deltaD": -0.024587812286597205,
+        "bothMeet": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00088",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling comparison",
+      "path": "/results/nca/robustness/1",
+      "value": {
+        "condition": "OA",
+        "deltaD": -0.03632812499999999,
+        "bothMeet": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00089",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling comparison",
+      "path": "/results/nca/robustness/2",
+      "value": {
+        "condition": "MCP",
+        "deltaD": -0.024897931541572313,
+        "bothMeet": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00090",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling comparison",
+      "path": "/results/nca/robustness/3",
+      "value": {
+        "condition": "TMS",
+        "deltaD": -0.02160084394582576,
+        "bothMeet": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00091",
+      "module": "nca",
+      "status": "REVIEW",
+      "category": "ceiling comparison",
+      "path": "/results/nca/robustness/4",
+      "value": {
+        "condition": "HDC",
+        "deltaD": -0.03191225024938138,
+        "bothMeet": false
+      },
+      "engineVersion": "0.12.3.5"
+    },
+    {
+      "id": "E00092",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High base",
+      "path": "/results/qca/results/0/base/0",
+      "value": {
+        "terms": [
+          "-1--1",
+          "1--11"
+        ],
+        "expression": "OA*HDC + DIR*TMS*HDC",
+        "consistency": 0.8500113547652941,
+        "coverage": 0.7803504742694063,
+        "details": [
+          {
+            "term": "-1--1",
+            "expression": "OA*HDC",
+            "consistency": 0.868243677519276,
+            "raw": 0.691593520501713,
+            "unique": 0.24056436406752638
+          },
+          {
+            "term": "1--11",
+            "expression": "DIR*TMS*HDC",
+            "consistency": 0.9001432808337736,
+            "raw": 0.5397861102018799,
+            "unique": 0.08875695376769331
+          }
+        ]
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00093",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/0",
+      "value": [
+        "DIR",
+        0.746382382253947,
+        0.7036462605492507
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00094",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/1",
+      "value": [
+        "~DIR",
+        0.6016430594899995,
+        0.5419989350348215
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00095",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/2",
+      "value": [
+        "OA",
+        0.7903386858586747,
+        0.7178823568010586
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00096",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/3",
+      "value": [
+        "~OA",
+        0.5624048754094363,
+        0.525686062636424
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00097",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/4",
+      "value": [
+        "MCP",
+        0.7179341579785089,
+        0.6332033069220383
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00098",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/5",
+      "value": [
+        "~MCP",
+        0.6302628951421507,
+        0.6077945916515917
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00099",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/6",
+      "value": [
+        "TMS",
+        0.7070168555811283,
+        0.6614608330182927
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00100",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/7",
+      "value": [
+        "~TMS",
+        0.6288868204575314,
+        0.5707252772901067
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00101",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/8",
+      "value": [
+        "HDC",
+        0.839801102008529,
+        0.810790709637903
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00102",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High necessity",
+      "path": "/results/qca/results/0/necessity/9",
+      "value": [
+        "~HDC",
+        0.5352535873716333,
+        0.47158923356371674
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00103",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High robustness",
+      "path": "/results/qca/results/0/robustness/0",
+      "value": {
+        "label": "baseline",
+        "f": 3,
+        "c": 0.8,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-1--1",
+              "1--11"
+            ],
+            "expression": "OA*HDC + DIR*TMS*HDC",
+            "consistency": 0.8500113547652941,
+            "coverage": 0.7803504742694063,
+            "details": [
+              {
+                "term": "-1--1",
+                "expression": "OA*HDC",
+                "consistency": 0.868243677519276,
+                "raw": 0.691593520501713,
+                "unique": 0.24056436406752638
+              },
+              {
+                "term": "1--11",
+                "expression": "DIR*TMS*HDC",
+                "consistency": 0.9001432808337736,
+                "raw": 0.5397861102018799,
+                "unique": 0.08875695376769331
+              }
+            ]
+          }
+        ],
+        "jaccard": 1,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00104",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High robustness",
+      "path": "/results/qca/results/0/robustness/1",
+      "value": {
+        "label": "frequency +1",
+        "f": 4,
+        "c": 0.8,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-1-01",
+              "-11-1",
+              "1--11"
+            ],
+            "expression": "OA*~TMS*HDC + OA*MCP*HDC + DIR*TMS*HDC",
+            "consistency": 0.8524004835909091,
+            "coverage": 0.7434352827475589,
+            "details": [
+              {
+                "term": "-1-01",
+                "expression": "OA*~TMS*HDC",
+                "consistency": 0.8677995032591016,
+                "raw": 0.5060214389363685,
+                "unique": 0.04994289560407162
+              },
+              {
+                "term": "-11-1",
+                "expression": "OA*MCP*HDC",
+                "consistency": 0.8784323185060608,
+                "raw": 0.5275856139374041,
+                "unique": 0.03006070706240689
+              },
+              {
+                "term": "1--11",
+                "expression": "DIR*TMS*HDC",
+                "consistency": 0.9001432808337736,
+                "raw": 0.5397861102018799,
+                "unique": 0.12811420917838628
+              }
+            ]
+          }
+        ],
+        "jaccard": 0,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00105",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High robustness",
+      "path": "/results/qca/results/0/robustness/2",
+      "value": {
+        "label": "consistency +.05",
+        "f": 3,
+        "c": 0.8500000000000001,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-1--1",
+              "1--11"
+            ],
+            "expression": "OA*HDC + DIR*TMS*HDC",
+            "consistency": 0.8500113547652941,
+            "coverage": 0.7803504742694063,
+            "details": [
+              {
+                "term": "-1--1",
+                "expression": "OA*HDC",
+                "consistency": 0.868243677519276,
+                "raw": 0.691593520501713,
+                "unique": 0.24056436406752638
+              },
+              {
+                "term": "1--11",
+                "expression": "DIR*TMS*HDC",
+                "consistency": 0.9001432808337736,
+                "raw": 0.5397861102018799,
+                "unique": 0.08875695376769331
+              }
+            ]
+          }
+        ],
+        "jaccard": 1,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00106",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High robustness",
+      "path": "/results/qca/results/0/robustness/3",
+      "value": {
+        "label": "consistency -.05",
+        "f": 3,
+        "c": 0.75,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-1--1",
+              "1--11"
+            ],
+            "expression": "OA*HDC + DIR*TMS*HDC",
+            "consistency": 0.8500113547652941,
+            "coverage": 0.7803504742694063,
+            "details": [
+              {
+                "term": "-1--1",
+                "expression": "OA*HDC",
+                "consistency": 0.868243677519276,
+                "raw": 0.691593520501713,
+                "unique": 0.24056436406752638
+              },
+              {
+                "term": "1--11",
+                "expression": "DIR*TMS*HDC",
+                "consistency": 0.9001432808337736,
+                "raw": 0.5397861102018799,
+                "unique": 0.08875695376769331
+              }
+            ]
+          }
+        ],
+        "jaccard": 1,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00107",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High robustness",
+      "path": "/results/qca/results/0/robustness/4",
+      "value": {
+        "label": "PRI +.05",
+        "f": 3,
+        "c": 0.8,
+        "p": 0.55,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-1--1",
+              "1--11"
+            ],
+            "expression": "OA*HDC + DIR*TMS*HDC",
+            "consistency": 0.8500113547652941,
+            "coverage": 0.7803504742694063,
+            "details": [
+              {
+                "term": "-1--1",
+                "expression": "OA*HDC",
+                "consistency": 0.868243677519276,
+                "raw": 0.691593520501713,
+                "unique": 0.24056436406752638
+              },
+              {
+                "term": "1--11",
+                "expression": "DIR*TMS*HDC",
+                "consistency": 0.9001432808337736,
+                "raw": 0.5397861102018799,
+                "unique": 0.08875695376769331
+              }
+            ]
+          }
+        ],
+        "jaccard": 1,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00108",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High robustness",
+      "path": "/results/qca/results/0/robustness/5",
+      "value": {
+        "label": "crossover -0.05",
+        "f": 3,
+        "c": 0.8,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "--111",
+              "-1--1",
+              "1--11"
+            ],
+            "expression": "MCP*TMS*HDC + OA*HDC + DIR*TMS*HDC",
+            "consistency": 0.8503986477509903,
+            "coverage": 0.7993074843010407,
+            "details": [
+              {
+                "term": "--111",
+                "expression": "MCP*TMS*HDC",
+                "consistency": 0.8945235330192375,
+                "raw": 0.513007359031818,
+                "unique": 0.006406667082914857
+              },
+              {
+                "term": "-1--1",
+                "expression": "OA*HDC",
+                "consistency": 0.8721945690943125,
+                "raw": 0.7044709684237908,
+                "unique": 0.18501274522894803
+              },
+              {
+                "term": "1--11",
+                "expression": "DIR*TMS*HDC",
+                "consistency": 0.9003800592051613,
+                "raw": 0.5592662152516981,
+                "unique": 0.021801264651327867
+              }
+            ]
+          }
+        ],
+        "jaccard": 0,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00109",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High robustness",
+      "path": "/results/qca/results/0/robustness/6",
+      "value": {
+        "label": "crossover 0.05",
+        "f": 3,
+        "c": 0.8,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "--111",
+              "-1--1",
+              "1--11"
+            ],
+            "expression": "MCP*TMS*HDC + OA*HDC + DIR*TMS*HDC",
+            "consistency": 0.8459563463906762,
+            "coverage": 0.7757602977073271,
+            "details": [
+              {
+                "term": "--111",
+                "expression": "MCP*TMS*HDC",
+                "consistency": 0.8979149429989686,
+                "raw": 0.4744911080432752,
+                "unique": 0.0080413706921557
+              },
+              {
+                "term": "-1--1",
+                "expression": "OA*HDC",
+                "consistency": 0.8663481778888751,
+                "raw": 0.679146466065526,
+                "unique": 0.1987308299646733
+              },
+              {
+                "term": "1--11",
+                "expression": "DIR*TMS*HDC",
+                "consistency": 0.9012247887079385,
+                "raw": 0.5239973619472704,
+                "unique": 0.028053074004459715
+              }
+            ]
+          }
+        ],
+        "jaccard": 0,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00110",
+      "module": "qca",
+      "status": "PASS",
+      "category": "High predictive",
+      "path": "/results/qca/results/0/predictive/0",
+      "value": {
+        "expression": "OA*~TMS*HDC + OA*MCP*HDC + DIR*TMS*HDC",
+        "terms": [
+          "-1-01",
+          "-11-1",
+          "1--11"
+        ],
+        "train": {
+          "consistency": 0.8507348786227399,
+          "coverage": 0.736955580526244,
+          "pri": 0.7080606728278527,
+          "contrarian": [
+            {
+              "row": 29,
+              "x": 0.5909888835462466,
+              "y": 0.24896038414562183
+            },
+            {
+              "row": 105,
+              "x": 0.5909888835462467,
+              "y": 0.24896038414562183
+            },
+            {
+              "row": 133,
+              "x": 0.6761445794546062,
+              "y": 0.4090111164537534
+            },
+            {
+              "row": 78,
+              "x": 0.5909888835462466,
+              "y": 0.32385542054539385
+            },
+            {
+              "row": 277,
+              "x": 0.5909888835462466,
+              "y": 0.4090111164537534
+            },
+            {
+              "row": 2,
+              "x": 0.5909888835462466,
+              "y": 0.32385542054539385
+            },
+            {
+              "row": 271,
+              "x": 0.5909888835462466,
+              "y": 0.4090111164537534
+            },
+            {
+              "row": 33,
+              "x": 0.5909888835462466,
+              "y": 0.24896038414562183
+            },
+            {
+              "row": 125,
+              "x": 0.5909888835462466,
+              "y": 0.4090111164537534
+            },
+            {
+              "row": 155,
+              "x": 0.7510396158543782,
+              "y": 0.18660549686337077
+            }
+          ]
+        },
+        "test": {
+          "consistency": 0.8563383624028238,
+          "coverage": 0.7591121343489949,
+          "pri": 0.7361398883575606,
+          "contrarian": [
+            {
+              "row": 6,
+              "x": 0.6761445794546062,
+              "y": 0.4090111164537534
+            },
+            {
+              "row": 43,
+              "x": 0.5909888835462466,
+              "y": 0.4090111164537534
+            },
+            {
+              "row": 122,
+              "x": 0.7510396158543782,
+              "y": 0.32385542054539385
+            },
+            {
+              "row": 41,
+              "x": 0.6761445794546062,
+              "y": 0.24896038414562183
+            },
+            {
+              "row": 67,
+              "x": 0.6761445794546062,
+              "y": 0.07067385099013596
+            }
+          ]
+        },
+        "propositions": [
+          {
+            "term": "-1-01",
+            "train": {
+              "consistency": 0.8705827714593624,
+              "coverage": 0.5218279930388707,
+              "pri": 0.6811204781574661,
+              "contrarian": [
+                {
+                  "row": 29,
+                  "x": 0.5909888835462466,
+                  "y": 0.24896038414562183
+                },
+                {
+                  "row": 105,
+                  "x": 0.5909888835462467,
+                  "y": 0.24896038414562183
+                },
+                {
+                  "row": 133,
+                  "x": 0.6761445794546062,
+                  "y": 0.4090111164537534
+                },
+                {
+                  "row": 277,
+                  "x": 0.5909888835462466,
+                  "y": 0.4090111164537534
+                },
+                {
+                  "row": 2,
+                  "x": 0.5909888835462466,
+                  "y": 0.32385542054539385
+                },
+                {
+                  "row": 125,
+                  "x": 0.5909888835462466,
+                  "y": 0.4090111164537534
+                }
+              ]
+            },
+            "test": {
+              "consistency": 0.8603757551198696,
+              "coverage": 0.4677794033409969,
+              "pri": 0.6504844924856137,
+              "contrarian": [
+                {
+                  "row": 43,
+                  "x": 0.5909888835462466,
+                  "y": 0.4090111164537534
+                },
+                {
+                  "row": 122,
+                  "x": 0.7510396158543782,
+                  "y": 0.32385542054539385
+                },
+                {
+                  "row": 67,
+                  "x": 0.6761445794546062,
+                  "y": 0.07067385099013596
+                }
+              ]
+            }
+          },
+          {
+            "term": "-11-1",
+            "train": {
+              "consistency": 0.8720260361248305,
+              "coverage": 0.5258486914440864,
+              "pri": 0.7032386717891614,
+              "contrarian": [
+                {
+                  "row": 29,
+                  "x": 0.5909888835462466,
+                  "y": 0.24896038414562183
+                },
+                {
+                  "row": 2,
+                  "x": 0.5909888835462466,
+                  "y": 0.32385542054539385
+                },
+                {
+                  "row": 271,
+                  "x": 0.5909888835462466,
+                  "y": 0.4090111164537534
+                },
+                {
+                  "row": 33,
+                  "x": 0.5909888835462466,
+                  "y": 0.24896038414562183
+                }
+              ]
+            },
+            "test": {
+              "consistency": 0.8941472255176568,
+              "coverage": 0.5317878867025625,
+              "pri": 0.7828336224376411,
+              "contrarian": [
+                {
+                  "row": 43,
+                  "x": 0.5909888835462466,
+                  "y": 0.4090111164537534
+                },
+                {
+                  "row": 122,
+                  "x": 0.6761445794546062,
+                  "y": 0.32385542054539385
+                },
+                {
+                  "row": 67,
+                  "x": 0.6761445794546062,
+                  "y": 0.07067385099013596
+                }
+              ]
+            }
+          },
+          {
+            "term": "1--11",
+            "train": {
+              "consistency": 0.9073162160853661,
+              "coverage": 0.5171266465931155,
+              "pri": 0.7887006489508064,
+              "contrarian": [
+                {
+                  "row": 78,
+                  "x": 0.5909888835462466,
+                  "y": 0.32385542054539385
+                },
+                {
+                  "row": 155,
+                  "x": 0.7510396158543782,
+                  "y": 0.18660549686337077
+                }
+              ]
+            },
+            "test": {
+              "consistency": 0.8854148973380697,
+              "coverage": 0.5946079270431199,
+              "pri": 0.7714034111632009,
+              "contrarian": [
+                {
+                  "row": 6,
+                  "x": 0.6761445794546062,
+                  "y": 0.4090111164537534
+                },
+                {
+                  "row": 41,
+                  "x": 0.6761445794546062,
+                  "y": 0.24896038414562183
+                }
+              ]
+            }
+          }
+        ]
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00111",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low base",
+      "path": "/results/qca/results/1/base/0",
+      "value": {
+        "terms": [
+          "-0-00",
+          "-010-",
+          "0---0"
+        ],
+        "expression": "~OA*~TMS*~HDC + ~OA*MCP*~TMS + ~DIR*~HDC",
+        "consistency": 0.8548737172658841,
+        "coverage": 0.8048309860563667,
+        "details": [
+          {
+            "term": "-0-00",
+            "expression": "~OA*~TMS*~HDC",
+            "consistency": 0.9580750993294531,
+            "raw": 0.4882207209716265,
+            "unique": 0.030496017018426212
+          },
+          {
+            "term": "-010-",
+            "expression": "~OA*MCP*~TMS",
+            "consistency": 0.891441651089463,
+            "raw": 0.41466784874003837,
+            "unique": 0.028041027590965946
+          },
+          {
+            "term": "0---0",
+            "expression": "~DIR*~HDC",
+            "consistency": 0.8727145190693144,
+            "raw": 0.6757505115214933,
+            "unique": 0.28856923749377467
+          }
+        ]
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00112",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/0",
+      "value": [
+        "DIR",
+        0.5657581414364332,
+        0.6244520527035529
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00113",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/1",
+      "value": [
+        "~DIR",
+        0.7315013376711748,
+        0.7715248658549277
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00114",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/2",
+      "value": [
+        "OA",
+        0.5665757370482275,
+        0.6025225324451592
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00115",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/3",
+      "value": [
+        "~OA",
+        0.734713636382889,
+        0.8040272488073764
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00116",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/4",
+      "value": [
+        "MCP",
+        0.6526212836810787,
+        0.6738994030497443
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00117",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/5",
+      "value": [
+        "~MCP",
+        0.6447847741024874,
+        0.7279895507228805
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00118",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/6",
+      "value": [
+        "TMS",
+        0.5959776215484566,
+        0.6527991787657452
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00119",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/7",
+      "value": [
+        "~TMS",
+        0.6909282761044109,
+        0.7341129104627498
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00120",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/8",
+      "value": [
+        "HDC",
+        0.48773806926032703,
+        0.5513079551867546
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00121",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low necessity",
+      "path": "/results/qca/results/1/necessity/9",
+      "value": [
+        "~HDC",
+        0.8326079406271866,
+        0.8588555456628897
+      ],
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00122",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low robustness",
+      "path": "/results/qca/results/1/robustness/0",
+      "value": {
+        "label": "baseline",
+        "f": 3,
+        "c": 0.8,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-0-00",
+              "-010-",
+              "0---0"
+            ],
+            "expression": "~OA*~TMS*~HDC + ~OA*MCP*~TMS + ~DIR*~HDC",
+            "consistency": 0.8548737172658841,
+            "coverage": 0.8048309860563667,
+            "details": [
+              {
+                "term": "-0-00",
+                "expression": "~OA*~TMS*~HDC",
+                "consistency": 0.9580750993294531,
+                "raw": 0.4882207209716265,
+                "unique": 0.030496017018426212
+              },
+              {
+                "term": "-010-",
+                "expression": "~OA*MCP*~TMS",
+                "consistency": 0.891441651089463,
+                "raw": 0.41466784874003837,
+                "unique": 0.028041027590965946
+              },
+              {
+                "term": "0---0",
+                "expression": "~DIR*~HDC",
+                "consistency": 0.8727145190693144,
+                "raw": 0.6757505115214933,
+                "unique": 0.28856923749377467
+              }
+            ]
+          }
+        ],
+        "jaccard": 1,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00123",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low robustness",
+      "path": "/results/qca/results/1/robustness/1",
+      "value": {
+        "label": "frequency +1",
+        "f": 4,
+        "c": 0.8,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-0-00",
+              "0---0",
+              "1010-"
+            ],
+            "expression": "~OA*~TMS*~HDC + ~DIR*~HDC + DIR*~OA*MCP*~TMS",
+            "consistency": 0.8584764005063158,
+            "coverage": 0.7985668316592431,
+            "details": [
+              {
+                "term": "-0-00",
+                "expression": "~OA*~TMS*~HDC",
+                "consistency": 0.9580750993294531,
+                "raw": 0.4882207209716265,
+                "unique": 0.032177048428706896
+              },
+              {
+                "term": "0---0",
+                "expression": "~DIR*~HDC",
+                "consistency": 0.8727145190693144,
+                "raw": 0.6757505115214933,
+                "unique": 0.28856923749377456
+              },
+              {
+                "term": "1010-",
+                "expression": "DIR*~OA*MCP*~TMS",
+                "consistency": 0.8902162591833712,
+                "raw": 0.33080696400467424,
+                "unique": 0.02177687319384244
+              }
+            ]
+          }
+        ],
+        "jaccard": 0,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00124",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low robustness",
+      "path": "/results/qca/results/1/robustness/2",
+      "value": {
+        "label": "consistency +.05",
+        "f": 3,
+        "c": 0.8500000000000001,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-0-00",
+              "-010-",
+              "0---0"
+            ],
+            "expression": "~OA*~TMS*~HDC + ~OA*MCP*~TMS + ~DIR*~HDC",
+            "consistency": 0.8548737172658841,
+            "coverage": 0.8048309860563667,
+            "details": [
+              {
+                "term": "-0-00",
+                "expression": "~OA*~TMS*~HDC",
+                "consistency": 0.9580750993294531,
+                "raw": 0.4882207209716265,
+                "unique": 0.030496017018426212
+              },
+              {
+                "term": "-010-",
+                "expression": "~OA*MCP*~TMS",
+                "consistency": 0.891441651089463,
+                "raw": 0.41466784874003837,
+                "unique": 0.028041027590965946
+              },
+              {
+                "term": "0---0",
+                "expression": "~DIR*~HDC",
+                "consistency": 0.8727145190693144,
+                "raw": 0.6757505115214933,
+                "unique": 0.28856923749377467
+              }
+            ]
+          }
+        ],
+        "jaccard": 1,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00125",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low robustness",
+      "path": "/results/qca/results/1/robustness/3",
+      "value": {
+        "label": "consistency -.05",
+        "f": 3,
+        "c": 0.75,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-0-00",
+              "-010-",
+              "0---0"
+            ],
+            "expression": "~OA*~TMS*~HDC + ~OA*MCP*~TMS + ~DIR*~HDC",
+            "consistency": 0.8548737172658841,
+            "coverage": 0.8048309860563667,
+            "details": [
+              {
+                "term": "-0-00",
+                "expression": "~OA*~TMS*~HDC",
+                "consistency": 0.9580750993294531,
+                "raw": 0.4882207209716265,
+                "unique": 0.030496017018426212
+              },
+              {
+                "term": "-010-",
+                "expression": "~OA*MCP*~TMS",
+                "consistency": 0.891441651089463,
+                "raw": 0.41466784874003837,
+                "unique": 0.028041027590965946
+              },
+              {
+                "term": "0---0",
+                "expression": "~DIR*~HDC",
+                "consistency": 0.8727145190693144,
+                "raw": 0.6757505115214933,
+                "unique": 0.28856923749377467
+              }
+            ]
+          }
+        ],
+        "jaccard": 1,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00126",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low robustness",
+      "path": "/results/qca/results/1/robustness/4",
+      "value": {
+        "label": "PRI +.05",
+        "f": 3,
+        "c": 0.8,
+        "p": 0.55,
+        "anchors": [
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ],
+          [
+            2,
+            4,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "-0-00",
+              "0---0",
+              "0010-"
+            ],
+            "expression": "~OA*~TMS*~HDC + ~DIR*~HDC + ~DIR*~OA*MCP*~TMS",
+            "consistency": 0.8710756002691661,
+            "coverage": 0.7893660323609794,
+            "details": [
+              {
+                "term": "-0-00",
+                "expression": "~OA*~TMS*~HDC",
+                "consistency": 0.9580750993294531,
+                "raw": 0.4882207209716265,
+                "unique": 0.10103944694390736
+              },
+              {
+                "term": "0---0",
+                "expression": "~DIR*~HDC",
+                "consistency": 0.8727145190693144,
+                "raw": 0.6757505115214933,
+                "unique": 0.2885692374937745
+              },
+              {
+                "term": "0010-",
+                "expression": "~DIR*~OA*MCP*~TMS",
+                "consistency": 0.9223439418014936,
+                "raw": 0.3286594651191705,
+                "unique": 0.012576073895578641
+              }
+            ]
+          }
+        ],
+        "jaccard": 0,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00127",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low robustness",
+      "path": "/results/qca/results/1/robustness/5",
+      "value": {
+        "label": "crossover -0.05",
+        "f": 3,
+        "c": 0.8,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ],
+          [
+            2,
+            3.8,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "--100",
+              "-01-0",
+              "-010-",
+              "-1010",
+              "0---0",
+              "10-0-"
+            ],
+            "expression": "MCP*~TMS*~HDC + ~OA*MCP*~HDC + ~OA*MCP*~TMS + OA*~MCP*TMS*~HDC + ~DIR*~HDC + DIR*~OA*~TMS",
+            "consistency": 0.8366795457987187,
+            "coverage": 0.8199410765530639,
+            "details": [
+              {
+                "term": "--100",
+                "expression": "MCP*~TMS*~HDC",
+                "consistency": 0.9313735402720048,
+                "raw": 0.45849314507352334,
+                "unique": 0.0092854826069166
+              },
+              {
+                "term": "-01-0",
+                "expression": "~OA*MCP*~HDC",
+                "consistency": 0.9375509029241722,
+                "raw": 0.4937736867601131,
+                "unique": 0.015863705741949126
+              },
+              {
+                "term": "-010-",
+                "expression": "~OA*MCP*~TMS",
+                "consistency": 0.8948058337542241,
+                "raw": 0.4215571156570774,
+                "unique": 0.004471556188144724
+              },
+              {
+                "term": "-1010",
+                "expression": "OA*~MCP*TMS*~HDC",
+                "consistency": 0.92034440052754,
+                "raw": 0.3320005599674575,
+                "unique": 0.003895081990359365
+              },
+              {
+                "term": "0---0",
+                "expression": "~DIR*~HDC",
+                "consistency": 0.8594238780828324,
+                "raw": 0.6570584283639003,
+                "unique": 0.1222566854070715
+              },
+              {
+                "term": "10-0-",
+                "expression": "DIR*~OA*~TMS",
+                "consistency": 0.8896639366786698,
+                "raw": 0.4014293629408813,
+                "unique": 0.02795041664324923
+              }
+            ]
+          }
+        ],
+        "jaccard": 0,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00128",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low robustness",
+      "path": "/results/qca/results/1/robustness/6",
+      "value": {
+        "label": "crossover 0.05",
+        "f": 3,
+        "c": 0.8,
+        "p": 0.5,
+        "anchors": [
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ],
+          [
+            2,
+            4.2,
+            6
+          ]
+        ],
+        "solutions": [
+          {
+            "terms": [
+              "--000",
+              "-00-0",
+              "-010-",
+              "0---0",
+              "10-0-"
+            ],
+            "expression": "~MCP*~TMS*~HDC + ~OA*~MCP*~HDC + ~OA*MCP*~TMS + ~DIR*~HDC + DIR*~OA*~TMS",
+            "consistency": 0.8583704216393306,
+            "coverage": 0.8516749264747279,
+            "details": [
+              {
+                "term": "--000",
+                "expression": "~MCP*~TMS*~HDC",
+                "consistency": 0.9418502107734644,
+                "raw": 0.4807757022730104,
+                "unique": 0.012668320885421077
+              },
+              {
+                "term": "-00-0",
+                "expression": "~OA*~MCP*~HDC",
+                "consistency": 0.9465778072443432,
+                "raw": 0.5097375738913223,
+                "unique": 0.00810943933354571
+              },
+              {
+                "term": "-010-",
+                "expression": "~OA*MCP*~TMS",
+                "consistency": 0.8951464790226413,
+                "raw": 0.40553780615655327,
+                "unique": 0.01004153658108934
+              },
+              {
+                "term": "0---0",
+                "expression": "~DIR*~HDC",
+                "consistency": 0.8849608794085456,
+                "raw": 0.6969277693791134,
+                "unique": 0.13518297640889504
+              },
+              {
+                "term": "10-0-",
+                "expression": "DIR*~OA*~TMS",
+                "consistency": 0.8944800826371865,
+                "raw": 0.38400787621657284,
+                "unique": 0.016009267815427473
+              }
+            ]
+          }
+        ],
+        "jaccard": 0,
+        "status": "ok"
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00129",
+      "module": "qca",
+      "status": "PASS",
+      "category": "Low predictive",
+      "path": "/results/qca/results/1/predictive/0",
+      "value": {
+        "expression": "~OA*~TMS*~HDC + ~DIR*TMS*~HDC + ~DIR*~MCP*~HDC + DIR*~OA*MCP*~TMS",
+        "terms": [
+          "-0-00",
+          "0--10",
+          "0-0-0",
+          "1010-"
+        ],
+        "train": {
+          "consistency": 0.8620067529856399,
+          "coverage": 0.7630752816205002,
+          "pri": 0.742403097840671,
+          "contrarian": [
+            {
+              "row": 197,
+              "x": 0.5909888835462467,
+              "y": 0.24896038414562183
+            },
+            {
+              "row": 240,
+              "x": 0.5909888835462466,
+              "y": 0.32385542054539385
+            },
+            {
+              "row": 299,
+              "x": 0.5909888835462467,
+              "y": 0.1866054968633708
+            },
+            {
+              "row": 287,
+              "x": 0.5909888835462467,
+              "y": 0.32385542054539385
+            },
+            {
+              "row": 126,
+              "x": 0.5909888835462467,
+              "y": 0.40901111645375343
+            },
+            {
+              "row": 159,
+              "x": 0.8629811525007021,
+              "y": 0.32385542054539385
+            },
+            {
+              "row": 46,
+              "x": 0.8133945031366292,
+              "y": 0.40901111645375343
+            },
+            {
+              "row": 254,
+              "x": 0.6761445794546062,
+              "y": 0.40901111645375343
+            },
+            {
+              "row": 272,
+              "x": 0.8133945031366292,
+              "y": 0.24896038414562183
+            },
+            {
+              "row": 176,
+              "x": 0.6761445794546062,
+              "y": 0.40901111645375343
+            },
+            {
+              "row": 12,
+              "x": 0.6761445794546062,
+              "y": 0.32385542054539385
+            }
+          ]
+        },
+        "test": {
+          "consistency": 0.9047580436756785,
+          "coverage": 0.7321465566098029,
+          "pri": 0.8240929227131887,
+          "contrarian": []
+        },
+        "propositions": [
+          {
+            "term": "-0-00",
+            "train": {
+              "consistency": 0.9588924929550818,
+              "coverage": 0.491263947168792,
+              "pri": 0.9074728458083171,
+              "contrarian": []
+            },
+            "test": {
+              "consistency": 0.956192326989536,
+              "coverage": 0.48133330238697597,
+              "pri": 0.9052024580958719,
+              "contrarian": []
+            }
+          },
+          {
+            "term": "0--10",
+            "train": {
+              "consistency": 0.8873144139608858,
+              "coverage": 0.49546960515766586,
+              "pri": 0.7450268936215731,
+              "contrarian": [
+                {
+                  "row": 240,
+                  "x": 0.5909888835462466,
+                  "y": 0.32385542054539385
+                },
+                {
+                  "row": 299,
+                  "x": 0.5909888835462467,
+                  "y": 0.1866054968633708
+                },
+                {
+                  "row": 159,
+                  "x": 0.8629811525007021,
+                  "y": 0.32385542054539385
+                },
+                {
+                  "row": 254,
+                  "x": 0.6761445794546062,
+                  "y": 0.40901111645375343
+                },
+                {
+                  "row": 272,
+                  "x": 0.8133945031366292,
+                  "y": 0.24896038414562183
+                },
+                {
+                  "row": 176,
+                  "x": 0.6761445794546062,
+                  "y": 0.40901111645375343
+                }
+              ]
+            },
+            "test": {
+              "consistency": 0.9138146878048594,
+              "coverage": 0.48650492806271445,
+              "pri": 0.8070143117325091,
+              "contrarian": []
+            }
+          },
+          {
+            "term": "0-0-0",
+            "train": {
+              "consistency": 0.9129827871566834,
+              "coverage": 0.48822711729173457,
+              "pri": 0.7998615610987819,
+              "contrarian": [
+                {
+                  "row": 299,
+                  "x": 0.5909888835462467,
+                  "y": 0.1866054968633708
+                },
+                {
+                  "row": 287,
+                  "x": 0.5909888835462467,
+                  "y": 0.32385542054539385
+                },
+                {
+                  "row": 159,
+                  "x": 0.6761445794546062,
+                  "y": 0.32385542054539385
+                },
+                {
+                  "row": 46,
+                  "x": 0.8133945031366292,
+                  "y": 0.40901111645375343
+                },
+                {
+                  "row": 254,
+                  "x": 0.6761445794546062,
+                  "y": 0.40901111645375343
+                },
+                {
+                  "row": 272,
+                  "x": 0.5909888835462467,
+                  "y": 0.24896038414562183
+                },
+                {
+                  "row": 176,
+                  "x": 0.6761445794546062,
+                  "y": 0.40901111645375343
+                }
+              ]
+            },
+            "test": {
+              "consistency": 0.9317987680710814,
+              "coverage": 0.5106672456217062,
+              "pri": 0.857227434233218,
+              "contrarian": []
+            }
+          },
+          {
+            "term": "1010-",
+            "train": {
+              "consistency": 0.8814763871573948,
+              "coverage": 0.33281001246676595,
+              "pri": 0.6696156412469688,
+              "contrarian": [
+                {
+                  "row": 197,
+                  "x": 0.5909888835462467,
+                  "y": 0.24896038414562183
+                },
+                {
+                  "row": 126,
+                  "x": 0.5909888835462467,
+                  "y": 0.40901111645375343
+                },
+                {
+                  "row": 12,
+                  "x": 0.6761445794546062,
+                  "y": 0.32385542054539385
+                }
+              ]
+            },
+            "test": {
+              "consistency": 0.9110699391808542,
+              "coverage": 0.3262736719291071,
+              "pri": 0.7281908929692759,
+              "contrarian": []
+            }
+          }
+        ]
+      },
+      "engineVersion": "0.12.3.6"
+    },
+    {
+      "id": "E00130",
+      "module": "ann",
+      "status": "REVIEW",
+      "category": "summary",
+      "path": "/results/ann/results/0/validation/summary/0",
+      "value": {
+        "repeat": 1,
+        "models": {
+          "ann": {
+            "rmse": 0.7958136267593443,
+            "mae": 0.6387117920675223,
+            "r2": 0.6071253896128724
+          },
+          "ols": {
+            "rmse": 0.7608771569943203,
+            "mae": 0.6166300408701918,
+            "r2": 0.6408628659925502
+          },
+          "mean": {
+            "rmse": 1.270484583294456,
+            "mae": 0.9955972222222219,
+            "r2": -0.0013133804333764765
+          },
+          "ridge": {
+            "rmse": 0.7597154425088879,
+            "mae": 0.614928155158173,
+            "r2": 0.6419586967800267
+          },
+          "quadratic": {
+            "rmse": 0.7757651557904451,
+            "mae": 0.6255431228947546,
+            "r2": 0.6266709728205981
+          }
+        }
+      },
+      "engineVersion": "0.12.3.7"
+    },
+    {
+      "id": "E00131",
+      "module": "ann",
+      "status": "REVIEW",
+      "category": "rankSummary",
+      "path": "/results/ann/results/0/validation/rankSummary/0",
+      "value": {
+        "input": "HDC",
+        "meanRank": 1,
+        "rankSD": 0,
+        "topFrequency": 1
+      },
+      "engineVersion": "0.12.3.7"
+    },
+    {
+      "id": "E00132",
+      "module": "ann",
+      "status": "REVIEW",
+      "category": "rankSummary",
+      "path": "/results/ann/results/0/validation/rankSummary/1",
+      "value": {
+        "input": "OA",
+        "meanRank": 2,
+        "rankSD": 0,
+        "topFrequency": 0
+      },
+      "engineVersion": "0.12.3.7"
+    },
+    {
+      "id": "E00133",
+      "module": "ann",
+      "status": "REVIEW",
+      "category": "rankSummary",
+      "path": "/results/ann/results/0/validation/rankSummary/2",
+      "value": {
+        "input": "TMS",
+        "meanRank": 3.4,
+        "rankSD": 0.8,
+        "topFrequency": 0
+      },
+      "engineVersion": "0.12.3.7"
+    },
+    {
+      "id": "E00134",
+      "module": "ann",
+      "status": "REVIEW",
+      "category": "rankSummary",
+      "path": "/results/ann/results/0/validation/rankSummary/3",
+      "value": {
+        "input": "DIR",
+        "meanRank": 3.8,
+        "rankSD": 0.39999999999999997,
+        "topFrequency": 0
+      },
+      "engineVersion": "0.12.3.7"
+    },
+    {
+      "id": "E00135",
+      "module": "ann",
+      "status": "REVIEW",
+      "category": "rankSummary",
+      "path": "/results/ann/results/0/validation/rankSummary/4",
+      "value": {
+        "input": "MCP",
+        "meanRank": 4.8,
+        "rankSD": 0.39999999999999997,
+        "topFrequency": 0
+      },
+      "engineVersion": "0.12.3.7"
+    },
+    {
+      "id": "E00136",
+      "module": "ann",
+      "status": "REVIEW",
+      "category": "ANN model",
+      "path": "/results/ann/results/0/nested/model",
+      "value": {
+        "outcome": "CA",
+        "inputs": [
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "HDC"
+        ]
+      },
+      "engineVersion": "0.12.3.7"
+    },
+    {
+      "id": "E00137",
+      "module": "ann",
+      "status": "REVIEW",
+      "category": "ANN diagnostics",
+      "path": "/results/ann/results/0/statistics",
+      "value": {
+        "outcome": "CA",
+        "n": 300,
+        "reset": {
+          "F": 8.290539173550975,
+          "df1": 2,
+          "df2": 292,
+          "p": 0.0003147600649738578
+        },
+        "concordance": {
+          "W": 0.904,
+          "folds": 5,
+          "predictors": 5,
+          "tieCorrection": 0
+        },
+        "metrics": [
+          {
+            "repeat": 1,
+            "method": "ann",
+            "rmse": 0.7958136267593443,
+            "mae": 0.6387117920675223,
+            "r2": 0.6071253896128724,
+            "bias": 0.005991944201922639
+          },
+          {
+            "repeat": 1,
+            "method": "ols",
+            "rmse": 0.7608771569943203,
+            "mae": 0.6166300408701918,
+            "r2": 0.6408628659925502,
+            "bias": 0.005202455998809641
+          },
+          {
+            "repeat": 1,
+            "method": "mean",
+            "rmse": 1.270484583294456,
+            "mae": 0.9955972222222219,
+            "r2": -0.0013133804333764765,
+            "bias": 2.3684757858670008e-17
+          },
+          {
+            "repeat": 1,
+            "method": "ridge",
+            "rmse": 0.7597154425088879,
+            "mae": 0.614928155158173,
+            "r2": 0.6419586967800267,
+            "bias": 0.011220894401990587
+          },
+          {
+            "repeat": 1,
+            "method": "quadratic",
+            "rmse": 0.7757651557904451,
+            "mae": 0.6255431228947546,
+            "r2": 0.6266709728205981,
+            "bias": -0.003743470767737723
+          }
+        ],
+        "folds": [
+          {
+            "repeat": 1,
+            "fold": 1,
+            "method": "ann",
+            "rmse": 0.8420110322182466,
+            "mae": 0.6979828196724288,
+            "r2": 0.6398691619234467,
+            "bias": -0.0482573362232347
+          },
+          {
+            "repeat": 1,
+            "fold": 2,
+            "method": "ann",
+            "rmse": 0.7440030441045548,
+            "mae": 0.5864938587456996,
+            "r2": 0.7099641183371186,
+            "bias": 0.031020559986326423
+          },
+          {
+            "repeat": 1,
+            "fold": 3,
+            "method": "ann",
+            "rmse": 0.8099097602067232,
+            "mae": 0.6556678630624846,
+            "r2": 0.6240466072950055,
+            "bias": 0.08681002763504196
+          },
+          {
+            "repeat": 1,
+            "fold": 4,
+            "method": "ann",
+            "rmse": 0.832983829380619,
+            "mae": 0.6632770602877571,
+            "r2": 0.4737031741719936,
+            "bias": -0.027204850881991708
+          },
+          {
+            "repeat": 1,
+            "fold": 5,
+            "method": "ann",
+            "rmse": 0.744484825216413,
+            "mae": 0.5901373585692419,
+            "r2": 0.49653465602648195,
+            "bias": -0.012408679506528767
+          },
+          {
+            "repeat": 1,
+            "fold": 1,
+            "method": "ols",
+            "rmse": 0.7945448958893737,
+            "mae": 0.6783939870663188,
+            "r2": 0.6793275629190616,
+            "bias": -0.033655095508650666
+          },
+          {
+            "repeat": 1,
+            "fold": 2,
+            "method": "ols",
+            "rmse": 0.7155131669572046,
+            "mae": 0.5585561366658804,
+            "r2": 0.7317513376178348,
+            "bias": 0.04785614733028508
+          },
+          {
+            "repeat": 1,
+            "fold": 3,
+            "method": "ols",
+            "rmse": 0.7545472869874829,
+            "mae": 0.6194624262382611,
+            "r2": 0.6736875328302785,
+            "bias": 0.0902492891996412
+          },
+          {
+            "repeat": 1,
+            "fold": 4,
+            "method": "ols",
+            "rmse": 0.7501362968586263,
+            "mae": 0.6220940668970005,
+            "r2": 0.573186674586037,
+            "bias": -0.09239207120655694
+          },
+          {
+            "repeat": 1,
+            "fold": 5,
+            "method": "ols",
+            "rmse": 0.7869964957614937,
+            "mae": 0.604643587483499,
+            "r2": 0.4373951412525564,
+            "bias": 0.013954010179329571
+          },
+          {
+            "repeat": 1,
+            "fold": 1,
+            "method": "mean",
+            "rmse": 1.4032514326852952,
+            "mae": 1.1462499999999995,
+            "r2": -0.00022046633038197427,
+            "bias": 0.0208333333333332
+          },
+          {
+            "repeat": 1,
+            "fold": 2,
+            "method": "mean",
+            "rmse": 1.382680961257875,
+            "mae": 1.0643750000000003,
+            "r2": -0.0017198288017035157,
+            "bias": -0.057291666666666505
+          },
+          {
+            "repeat": 1,
+            "fold": 3,
+            "method": "mean",
+            "rmse": 1.328363540669705,
+            "mae": 1.053402777777778,
+            "r2": -0.011334068000676378,
+            "bias": 0.140625
+          },
+          {
+            "repeat": 1,
+            "fold": 4,
+            "method": "mean",
+            "rmse": 1.150204257977445,
+            "mae": 0.8498611111111111,
+            "r2": -0.0034772975677850315,
+            "bias": -0.06770833333333338
+          },
+          {
+            "repeat": 1,
+            "fold": 5,
+            "method": "mean",
+            "rmse": 1.0498640991747987,
+            "mae": 0.8640972222222222,
+            "r2": -0.0012074009241302974,
+            "bias": -0.0364583333333333
+          },
+          {
+            "repeat": 1,
+            "fold": 1,
+            "method": "ridge",
+            "rmse": 0.795276249437347,
+            "mae": 0.6786298300687015,
+            "r2": 0.6787369534715327,
+            "bias": -0.027127236605857512
+          },
+          {
+            "repeat": 1,
+            "fold": 2,
+            "method": "ridge",
+            "rmse": 0.7156877008304614,
+            "mae": 0.5588504975066516,
+            "r2": 0.7316204548042723,
+            "bias": 0.05343280301084518
+          },
+          {
+            "repeat": 1,
+            "fold": 3,
+            "method": "ridge",
+            "rmse": 0.7557794860209001,
+            "mae": 0.6209616152761638,
+            "r2": 0.6726209059411047,
+            "bias": 0.09548150876504558
+          },
+          {
+            "repeat": 1,
+            "fold": 4,
+            "method": "ridge",
+            "rmse": 0.7426353653737454,
+            "mae": 0.6111300343033359,
+            "r2": 0.5816797736596654,
+            "bias": -0.08498132878056754
+          },
+          {
+            "repeat": 1,
+            "fold": 5,
+            "method": "ridge",
+            "rmse": 0.7864188785243135,
+            "mae": 0.6050687986360141,
+            "r2": 0.4382206875152943,
+            "bias": 0.019298725620487192
+          },
+          {
+            "repeat": 1,
+            "fold": 1,
+            "method": "quadratic",
+            "rmse": 0.8232136080829369,
+            "mae": 0.6976479965943947,
+            "r2": 0.6557691177369872,
+            "bias": -0.03396423963654985
+          },
+          {
+            "repeat": 1,
+            "fold": 2,
+            "method": "quadratic",
+            "rmse": 0.7400371220088412,
+            "mae": 0.5755000339377621,
+            "r2": 0.7130479604808015,
+            "bias": -0.006927762558911262
+          },
+          {
+            "repeat": 1,
+            "fold": 3,
+            "method": "quadratic",
+            "rmse": 0.7770176183439804,
+            "mae": 0.6320159051866351,
+            "r2": 0.6539630499517765,
+            "bias": 0.06215926934435812
+          },
+          {
+            "repeat": 1,
+            "fold": 4,
+            "method": "quadratic",
+            "rmse": 0.7541020255056818,
+            "mae": 0.596857654748366,
+            "r2": 0.5686618968301653,
+            "bias": -0.034003954556545375
+          },
+          {
+            "repeat": 1,
+            "fold": 5,
+            "method": "quadratic",
+            "rmse": 0.7818542409682832,
+            "mae": 0.6256940240066134,
+            "r2": 0.4447232701374022,
+            "bias": -0.0059806664310402494
+          }
+        ],
+        "maxError": 0,
+        "limitations": [
+          "RESET is an in-sample classical OLS specification test on supplied scores, not a test of ANN superiority.",
+          "Kendall W is descriptive because CV folds overlap in training data.",
+          "Predictor provenance is not independently verified."
+        ]
+      },
+      "engineVersion": "0.12.3.7"
+    },
+    {
+      "id": "E00138",
+      "module": "ann",
+      "status": "REVIEW",
+      "category": "ANN comparison",
+      "path": "/results/ann/results/0/comparisons",
+      "value": [
+        {
+          "repeat": 1,
+          "bestRMSE": "ridge",
+          "annRelativeRMSE": {
+            "ols": 4.59160449802869,
+            "mean": -37.361410187619626,
+            "ridge": 4.751540146564026,
+            "quadratic": 2.5843479588189666
+          }
+        }
+      ],
+      "engineVersion": "0.12.3.7"
+    }
+  ],
+  "publicationReady": false,
+  "limitations": [
+    "Evidence extraction, not independent statistical validation.",
+    "Legacy results may lack fingerprints or permutation diagnostics.",
+    "No automatic causal or cross-method inference."
+  ],
+  "sourceHash": "efdf2b04170578e73b104e6229638c990e6edc1e46849266087eec15f55182ec"
+}
