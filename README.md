@@ -37,3 +37,6 @@ Synthetic benchmark only. All demo buttons load the same 300 rows; QCA/NCA use o
 
 ## V0.9.1 ANN
 Open ANN, load unified N300, select DIR/OA/MCP/TMS/HDC and CA. Seeded 70/15/15 split, train-only scaling, online Adam, validation early stopping, linear output. Exports metrics, predictions, loss and model JSON. Raw construct averages only in this UI; no direct PLS score integration yet. No external benchmark or browser E2E validation. Synthetic data only. Run `node test_ann.js` for reproducibility and holdout checks.
+
+## V0.9.2 ANN interpretation
+After training, the fixed model is evaluated on its original test split with 30 seeded permutations per predictor. Signed delta RMSE is retained; normalized importance clips negative changes to zero and divides by the largest positive change (NA if none). Permutation SD is descriptive, not a confidence interval. Olden is a signed connection-weight sum, not a causal effect; Garson is only computed for one hidden layer. Partial dependence averages predictions over test rows at seven observed quantiles and may extrapolate across correlated predictors. Do not tune the model on these test results. External benchmark and browser end-to-end validation pending.
