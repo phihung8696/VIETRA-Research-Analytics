@@ -22,3 +22,6 @@ Repeated shuffled K-fold; fit PLS and standardization on training rows only. Pre
 
 ## V0.7 experimental NCA
 Open NCA, load the synthetic demo or select CSV columns / latest PLS scores. Positive-direction CE-FDH staircase and CR-FDH OLS on frontier points, observed rectangular scope, pairwise complete observations, percentage bottlenecks based on observed ranges. NN means no restriction beyond observed minimum; blank export means unattainable. CR-FDH permutations with undefined frontier regressions return no p-value rather than silently dropping permutations. Permutation inference assumes exchangeable independent observations; conditional on fixed PLS scores. No R NCA benchmark or browser end-to-end validation yet. Run `node test_nca.js` for analytical examples and reproducibility checks.
+
+## V0.8.1 experimental fsQCA
+Direct logistic calibration (common anchors), calibrated CSV or PLS scores, positive/negative outcome, necessity, truth table, PRI and complex solutions via prime implicants and minimum-term exact cover. Up to eight conditions. Exact crossover cases are excluded from truth-row counts but retained in fuzzy metrics. No remainders in minimization. No external R QCA benchmark, intermediate/parsimonious solutions, unique coverage or browser end-to-end tests yet. Run `node test_qca.js`.
