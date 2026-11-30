@@ -415,7 +415,7 @@ Kendall W: 0.7625; constructs: 5; excluded constructs: 0. Descriptive agreement 
 
 ## Research audit and limitations
 
-Analysis engine version: 0.10.2; report version: 0.11.3; analysis timestamp: 2026-11-30T09:11:11.031Z
+Analysis engine version: 0.10.2; report version: 0.11.3; analysis timestamp: 2026-11-30T09:19:35.829Z
 
 ### Recorded settings
 

@@ -7,3 +7,7 @@
 
 ## V0.11.9
 - QCA Lab: registry-based composite scores, training-only percentile calibration, high/low solutions, RoN, robustness, holdout, CSV/JSON/narrative exports.
+
+## V0.11.11
+- Numerical inspector and crossover sensitivity; global import synchronization and version label fix.
+- 26 Node regression scripts passed.
