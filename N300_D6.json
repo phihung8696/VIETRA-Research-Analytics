@@ -1,0 +1,254 @@
+{
+  "version": "0.11.14.3",
+  "source": "N300_integrated_results.json",
+  "provenance": "Synthetic benchmark",
+  "audit": {
+    "version": "0.11.14.2",
+    "source": "N300_integrated_results.json",
+    "provenance": "Synthetic benchmark",
+    "kind": "synthesis",
+    "status": "PASS",
+    "statements": 11,
+    "matched": 11,
+    "cells": 60,
+    "issues": [],
+    "limitations": [
+      "Deterministic regeneration checks exact generated text, not arbitrary manuscript semantics.",
+      "Raw source is user-supplied; no independent estimation or authentication.",
+      "Hypothesis direction, causal identification, citation validity and core/peripheral correctness require separate review."
+    ]
+  },
+  "sections": [
+    {
+      "finding": 1,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          1
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      },
+      "discovery": "DIR: ranks 3, 3, 3, 4 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Rank variation across distinct analytical perspectives.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 2,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          1
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      },
+      "discovery": "DIR: NCA d = 0.1612, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 3,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          2
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      },
+      "discovery": "OA: ranks 2, 4, 2, 2 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Descriptive rank divergence; not a contradiction or proof of nonlinearity.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 4,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          2
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      },
+      "discovery": "OA: NCA d = 0.1458, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 5,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          3
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      },
+      "discovery": "MCP: ranks 5, 5, 4, 5 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Rank variation across distinct analytical perspectives.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 6,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          3
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      },
+      "discovery": "MCP: NCA d = 0.0960, permutation p = 0.1818. Necessity requires substantive and statistical assessment.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 7,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          4
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      },
+      "discovery": "TMS: ranks 4, 2, 5, 3 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Descriptive rank divergence; not a contradiction or proof of nonlinearity.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 8,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          4
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      },
+      "discovery": "TMS: NCA d = 0.1615, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 9,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          5
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      },
+      "discovery": "HDC: ranks 1, 1, 1, 1 across signed total effect, NCA d, high-outcome necessity consistency and ANN delta RMSE. Identical descriptive ranks.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 10,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          5
+        ],
+        "columns": [
+          "NCA d",
+          "NCA p"
+        ]
+      },
+      "discovery": "HDC: NCA d = 0.2517, permutation p = 0.0909. Necessity requires substantive and statistical assessment.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    },
+    {
+      "finding": 11,
+      "evidence": {
+        "source": "N300_integrated_results.json",
+        "rows": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "columns": [
+          "Total effect",
+          "NCA d",
+          "High necessity consistency",
+          "ANN delta RMSE"
+        ]
+      },
+      "discovery": "Descriptive Kendall W = 0.7625 across 5 complete constructs; different estimands and score methods limit interpretation.",
+      "dialogue": [],
+      "differentiation": "Review comparability of constructs, samples, methods and outcomes before asserting agreement or disagreement.",
+      "deepening": "Specify a theoretical mechanism and boundary conditions; the analytical result alone does not identify them.",
+      "development": "Theoretical contribution requires a verified literature gap and substantive justification.",
+      "direction": "Assess external validity and robustness before proposing practical recommendations."
+    }
+  ],
+  "references": [],
+  "limitations": [
+    "DOI syntax is not DOI verification.",
+    "Literature comparisons are user-authored and unverified.",
+    "Synthetic benchmarks are not empirical evidence."
+  ]
+}

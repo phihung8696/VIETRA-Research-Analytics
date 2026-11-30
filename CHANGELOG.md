@@ -38,3 +38,6 @@ Added descriptive evidence synthesis panel and N300 benchmark.
 
 ## V0.11.14.2 — Scientific Integrity Auditor
 Import original result JSON and matching VSWF evidence or synthesis JSON. Rebuild deterministic statements and registry, check references and selected numeric domains. Run `node test_scientific_audit.js`. Exact text changes require review; no independent statistical estimation, semantic or citation validation.
+
+## V0.11.14.3
+Added initial D6 discussion scaffold and literature registry.
