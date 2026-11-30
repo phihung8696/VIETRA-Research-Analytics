@@ -1,0 +1,12 @@
+'use strict';
+function assess(rows,model,r){
+ const names=r.names,n=rows.length, mean=a=>a.reduce((s,x)=>s+x,0)/a.length;
+ const z=a=>{let m=mean(a),d=Math.sqrt(mean(a.map(x=>(x-m)**2)));if(!(d>0))throw Error('Constant column');return a.map(x=>(x-m)/d)};
+ const cor=(a,b)=>mean(a.map((x,i)=>x*b[i]));
+ const B=names.map(k=>model.constructs[k].map(h=>z(rows.map(x=>Number(x[h]))))), S=names.map((_,i)=>z(r.scores.map(x=>x[i])));
+ function vif(x,others){if(!others.length)return 1;let Q=[];for(let a of others){let v=a.slice();for(let q of Q){let c=cor(v,q);v=v.map((x,i)=>x-c*q[i])}let d=Math.sqrt(cor(v,v));if(d>1e-9)Q.push(v.map(x=>x/d))}let R=Q.reduce((s,q)=>s+cor(x,q)**2,0);return R>=1-1e-10?null:1/(1-R)}
+ const htmt=(i,j)=>{if(i===j)return null;let within=b=>mean(b.flatMap((a,k)=>b.slice(k+1).map(c=>Math.abs(cor(a,c)))));let d=Math.sqrt(within(B[i])*within(B[j]));return d>1e-12?mean(B[i].flatMap(a=>B[j].map(b=>Math.abs(cor(a,b)))))/d:null};
+ return {htmt:names.map((k,i)=>[k,...names.map((_,j)=>htmt(i,j))]),fl:names.map((k,i)=>[k,...names.map((_,j)=>i===j?Math.sqrt(r.reliability[i][3]):cor(S[i],S[j]))]),cross:B.flatMap((b,i)=>b.map((a,j)=>[names[i],model.constructs[names[i]][j],...S.map(s=>cor(a,s))])),ivif:B.flatMap((b,i)=>b.map((a,j)=>[names[i],model.constructs[names[i]][j],vif(a,b.filter((_,k)=>k!==j))])),svif:names.flatMap((k,i)=>{let p=model.paths.filter(e=>e[1]===k).map(e=>names.indexOf(e[0]));return p.map(j=>[names[j],k,vif(S[j],p.filter(t=>t!==j).map(t=>S[t]))])})};
+}
+async function bootstrapPLS(rows,model,base,B=500,seed=123,progress=()=>{}){let fit=typeof module!=='undefined'?require('./pls.js'):fitPLS;let rand=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};let original=[...base.coefficients,...base.loadings],samples=original.map(()=>[]),failed=0;for(let b=0;b<B;b++){try{let r=fit(Array.from({length:rows.length},()=>rows[Math.floor(rand()*rows.length)]),model);[...r.coefficients,...r.loadings].forEach((x,i)=>samples[i].push(x[2]))}catch(e){failed++}if(b%20===0){progress(b+1,B);await new Promise(resolve=>setTimeout(resolve,0))}}let quant=(a,p)=>{let t=(a.length-1)*p,i=Math.floor(t);return a[i]+(a[Math.min(i+1,a.length-1)]-a[i])*(t-i)};return {failed,valid:B-failed,table:original.map((x,i)=>{let a=samples[i].sort((a,b)=>a-b);if(a.length<2)return [...x,null,null,null,null];let m=a.reduce((s,v)=>s+v,0)/a.length,sd=Math.sqrt(a.reduce((s,v)=>s+(v-m)**2,0)/(a.length-1));return [...x,m,sd,quant(a,.025),quant(a,.975)]})}}
+if(typeof module!=='undefined')module.exports={assess,bootstrapPLS};

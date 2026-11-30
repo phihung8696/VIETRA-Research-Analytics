@@ -14,9 +14,9 @@ function fitPLS(rows, model){
  let W=blocks.map(B=>B.map(()=>1/Math.sqrt(B.length))), S=blocks.map((B,i)=>score(B,W[i])), iter=0,delta=Infinity;
  for(;iter<300&&delta>1e-7;iter++){let next=blocks.map((B,i)=>{let incoming=pred[i],beta=incoming.length?reg(incoming.map(j=>S[j]),S[i]):[],z=Array(n).fill(0);incoming.forEach((j,l)=>S[j].forEach((x,t)=>z[t]+=beta[l]*x));succ[i].forEach(j=>{let c=corr(S[i],S[j]);S[j].forEach((x,t)=>z[t]+=c*x)});z=std(z);let w=B.map(a=>corr(a,z)),norm=Math.sqrt(dot(w,w));if(norm<1e-12)throw Error('Degenerate outer weights');w=w.map(x=>x/norm);if(dot(w,W[i])<0)w=w.map(x=>-x);return w});delta=Math.max(...next.flatMap((w,i)=>w.map((x,j)=>Math.abs(x-W[i][j]))));W=next;S=blocks.map((B,i)=>score(B,W[i]))}
  if(delta>1e-7)throw Error('PLS did not converge');
- S=S.map((s,i)=>corr(s,blocks[i][0])<0?s.map(x=>-x):s);
+ S=S.map((s,i)=>{if(corr(s,blocks[i][0])<0){W[i]=W[i].map(x=>-x);return s.map(x=>-x)}return s});
  let loadings=[],reliability=[],coefficients=[],r2=[];
  blocks.forEach((B,i)=>{let l=B.map(a=>corr(a,S[i])),m=B.length,sum=l.reduce((s,x)=>s+x,0),err=l.reduce((s,x)=>s+1-x*x,0),total=B.reduce((s,a)=>s+B.reduce((t,b)=>t+corr(a,b),0),0);l.forEach((x,j)=>loadings.push([names[i],constructs[names[i]][j],x]));reliability.push([names[i],total>0?m/(m-1)*(1-m/total):null,sum*sum+err>0?sum*sum/(sum*sum+err):null,dot(l,l)/m]);if(pred[i].length){let X=pred[i].map(j=>S[j]),b=reg(X,S[i]);b.forEach((v,j)=>coefficients.push([names[pred[i][j]],names[i],v]));r2.push([names[i],b.reduce((s,v,j)=>s+v*corr(X[j],S[i]),0)])}});
- return {iterations:iter,delta,loadings,reliability,coefficients,r2,scores:S[0].map((_,i)=>S.map(s=>s[i])),names};
+ return {weights:W.flatMap((w,i)=>w.map((v,j)=>[names[i],constructs[names[i]][j],v])),iterations:iter,delta,loadings,reliability,coefficients,r2,scores:S[0].map((_,i)=>S.map(s=>s[i])),names};
 }
 if(typeof module!=='undefined')module.exports=fitPLS;
