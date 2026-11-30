@@ -1,0 +1,4 @@
+300 [ 150, 150 ] 6 7 5 0
+600 [ 312, 288 ] 8 14 8 0
+
+PASS: group sizes, path counts, p bounds, Holm monotonicity relative to raw p, CI order, missing group rejection, unconfirmed configural gate.

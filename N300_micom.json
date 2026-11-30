@@ -1,0 +1,228 @@
+{
+  "version": "0.12.3.3",
+  "labels": [
+    "B2B",
+    "B2C"
+  ],
+  "n": [
+    150,
+    150
+  ],
+  "settings": {
+    "group": "Group",
+    "permutations": 100,
+    "bootstrap": 100,
+    "seed": 123,
+    "alpha": 0.05,
+    "configuralConfirmed": false
+  },
+  "constructs": [
+    {
+      "construct": "DIR",
+      "c": 0.9998174397943125,
+      "meanDiff": 0.014736138056647695,
+      "varianceDiff": 0.13059951901656164,
+      "c05": 0.9998216710478347,
+      "meanCI": [
+        -0.21553385078431408,
+        0.1871959800605787
+      ],
+      "varianceCI": [
+        -0.28250837547398144,
+        0.25392368609702104
+      ],
+      "composition": false,
+      "meanEqual": true,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "OA",
+      "c": 0.9998228294411444,
+      "meanDiff": 0.08127886187252838,
+      "varianceDiff": -0.33948770356708025,
+      "c05": 0.9996165469524547,
+      "meanCI": [
+        -0.16427754997487312,
+        0.2574633819325851
+      ],
+      "varianceCI": [
+        -0.29734790263454486,
+        0.29291867794245885
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": false,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "MCP",
+      "c": 0.9991840740376988,
+      "meanDiff": 0.1163798470212406,
+      "varianceDiff": -0.1469438978583819,
+      "c05": 0.9955632043941697,
+      "meanCI": [
+        -0.2264752008530461,
+        0.21051521445292531
+      ],
+      "varianceCI": [
+        -0.24402860223528552,
+        0.2892194284549099
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "TMS",
+      "c": 0.9994483861905618,
+      "meanDiff": 0.04184144290882699,
+      "varianceDiff": -0.03332327491357501,
+      "c05": 0.9979747862293915,
+      "meanCI": [
+        -0.21091343154527326,
+        0.2696694502063933
+      ],
+      "varianceCI": [
+        -0.33166530631713464,
+        0.27468779437144164
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "HDC",
+      "c": 0.9999642549088461,
+      "meanDiff": 0.027633851363599894,
+      "varianceDiff": -0.06870575770097431,
+      "c05": 0.9999391024558754,
+      "meanCI": [
+        -0.19681370081224342,
+        0.2581714196126421
+      ],
+      "varianceCI": [
+        -0.27134816407148954,
+        0.28149427883993855
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "CA",
+      "c": 0.9999521304088702,
+      "meanDiff": 0.044409211640822566,
+      "varianceDiff": -0.21790633256293857,
+      "c05": 0.999903217072092,
+      "meanCI": [
+        -0.160316974325623,
+        0.22565981231439186
+      ],
+      "varianceCI": [
+        -0.30040025978399704,
+        0.3118059576737153
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    }
+  ],
+  "paths": [
+    {
+      "path": "DIR → HDC",
+      "betaA": 0.7170351352085049,
+      "betaB": 0.6213055561909019,
+      "diff": 0.09572957901760304,
+      "p": 0.12871287128712872,
+      "bootstrapCI": [
+        -0.05192678742018015,
+        0.19280354365347338
+      ],
+      "holmP": 0.7722772277227723
+    },
+    {
+      "path": "OA → HDC",
+      "betaA": 0.325415471837888,
+      "betaB": 0.5017436389212757,
+      "diff": -0.17632816708338772,
+      "p": 0.019801980198019802,
+      "bootstrapCI": [
+        -0.3018778312604402,
+        -0.054195274283662505
+      ],
+      "holmP": 0.13861386138613863
+    },
+    {
+      "path": "MCP → HDC",
+      "betaA": 0.18430148648692155,
+      "betaB": 0.11004800543087821,
+      "diff": 0.07425348105604333,
+      "p": 0.19801980198019803,
+      "bootstrapCI": [
+        -0.011141843525409739,
+        0.20956123659410164
+      ],
+      "holmP": 0.9900990099009901
+    },
+    {
+      "path": "TMS → HDC",
+      "betaA": 0.2276568922373684,
+      "betaB": 0.22013665385757178,
+      "diff": 0.007520238379796623,
+      "p": 0.900990099009901,
+      "bootstrapCI": [
+        -0.12855004021892677,
+        0.15234695988355174
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "HDC → CA",
+      "betaA": 0.6399337957928225,
+      "betaB": 0.6371037861067124,
+      "diff": 0.0028300096861101354,
+      "p": 0.9504950495049505,
+      "bootstrapCI": [
+        -0.1020341743918855,
+        0.11284460022827454
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "OA → CA",
+      "betaA": 0.23478051541960507,
+      "betaB": 0.2313395762378145,
+      "diff": 0.003440939181790559,
+      "p": 0.9603960396039604,
+      "bootstrapCI": [
+        -0.1299041499925574,
+        0.12130932205962124
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "TMS → CA",
+      "betaA": 0.20708417979890636,
+      "betaB": 0.2199994077956888,
+      "diff": -0.012915227996782436,
+      "p": 0.8415841584158416,
+      "bootstrapCI": [
+        -0.16552206500396605,
+        0.1111793758336834
+      ],
+      "holmP": 1
+    }
+  ],
+  "interpretationGate": false,
+  "limitations": [
+    "Exploratory MICOM-style common-reference scoring: group weights converted to raw scale, pooled centering and scaling; external MICOM equivalence not established.",
+    "Configural invariance requires researcher confirmation of coding, measurement and estimation settings. Non-rejection is not proof of equality.",
+    "Two-sided permutation MGA with Holm adjustment; independent within-group percentile bootstrap differences.",
+    "Any failed replicate aborts analysis; independent observations assumed."
+  ]
+}

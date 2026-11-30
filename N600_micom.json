@@ -1,0 +1,350 @@
+{
+  "version": "0.12.3.3",
+  "labels": [
+    "B2B",
+    "B2C"
+  ],
+  "n": [
+    312,
+    288
+  ],
+  "settings": {
+    "group": "Group",
+    "permutations": 100,
+    "bootstrap": 100,
+    "seed": 123,
+    "alpha": 0.05,
+    "configuralConfirmed": false
+  },
+  "constructs": [
+    {
+      "construct": "DIR",
+      "c": 0.9996134409159873,
+      "meanDiff": 0.14994042456222362,
+      "varianceDiff": -0.22511346704344015,
+      "c05": 0.9991117366601729,
+      "meanCI": [
+        -0.17945690679728438,
+        0.14266262312082295
+      ],
+      "varianceCI": [
+        -0.23554277821849381,
+        0.183268146226584
+      ],
+      "composition": true,
+      "meanEqual": false,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "OA",
+      "c": 0.9990958344477452,
+      "meanDiff": 0.13614036923717387,
+      "varianceDiff": 0.11489567015398716,
+      "c05": 0.9987462791301095,
+      "meanCI": [
+        -0.1542310176144935,
+        0.16298703539751744
+      ],
+      "varianceCI": [
+        -0.24828257243490015,
+        0.2382134031772721
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "MCP",
+      "c": 0.7822540958969337,
+      "meanDiff": -0.13190079534756954,
+      "varianceDiff": -0.08819382702828793,
+      "c05": -0.013967119181599354,
+      "meanCI": [
+        -0.13565771593976977,
+        0.1590055420282801
+      ],
+      "varianceCI": [
+        -0.14453989873171666,
+        0.1742482080593043
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "TMS",
+      "c": 0.9975088680090116,
+      "meanDiff": 0.024977937512454466,
+      "varianceDiff": 0.42071994517756917,
+      "c05": 0.9969793855814651,
+      "meanCI": [
+        -0.14715235507767016,
+        0.16387694016941154
+      ],
+      "varianceCI": [
+        -0.20618799384830386,
+        0.275451716379077
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": false,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "DT",
+      "c": 0.9997031960078757,
+      "meanDiff": 0.14718259196740952,
+      "varianceDiff": 0.22693515763503935,
+      "c05": 0.49537622792365743,
+      "meanCI": [
+        -0.13550656740029582,
+        0.17497854972170654
+      ],
+      "varianceCI": [
+        -0.22185264361533308,
+        0.16246012431435694
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": false,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "HDC",
+      "c": 0.9999350637559308,
+      "meanDiff": 0.0496284819157604,
+      "varianceDiff": -0.08690013228657334,
+      "c05": 0.9994229860858646,
+      "meanCI": [
+        -0.1412583440268777,
+        0.16285613429952117
+      ],
+      "varianceCI": [
+        -0.2552326979037087,
+        0.21877453676973815
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "SC",
+      "c": 0.9999203206660101,
+      "meanDiff": 0.16098824308433973,
+      "varianceDiff": 0.25961527825952335,
+      "c05": 0.9994078882359451,
+      "meanCI": [
+        -0.11808953876667039,
+        0.1788063677891433
+      ],
+      "varianceCI": [
+        -0.2644540274654655,
+        0.2382387244914251
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": false,
+      "status": "Unconfirmed configural"
+    },
+    {
+      "construct": "CA",
+      "c": 0.9997624215381002,
+      "meanDiff": 0.14948763659223163,
+      "varianceDiff": -0.19398760154419115,
+      "c05": 0.9991980860045825,
+      "meanCI": [
+        -0.12478974119720808,
+        0.1771922694336738
+      ],
+      "varianceCI": [
+        -0.264212175229037,
+        0.2292673931997545
+      ],
+      "composition": true,
+      "meanEqual": true,
+      "varianceEqual": true,
+      "status": "Unconfirmed configural"
+    }
+  ],
+  "paths": [
+    {
+      "path": "DIR → HDC",
+      "betaA": 0.3720545365767565,
+      "betaB": 0.3626376094041194,
+      "diff": 0.009416927172637146,
+      "p": 0.8613861386138614,
+      "bootstrapCI": [
+        -0.07631694615090256,
+        0.11645534768287087
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "OA → HDC",
+      "betaA": 0.3581376355174834,
+      "betaB": 0.31137797334988865,
+      "diff": 0.04675966216759475,
+      "p": 0.42574257425742573,
+      "bootstrapCI": [
+        -0.07484636067719157,
+        0.1581782674648532
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "MCP → HDC",
+      "betaA": 0.08586078967979995,
+      "betaB": 0.09973426882166324,
+      "diff": -0.013873479141863293,
+      "p": 0.8514851485148515,
+      "bootstrapCI": [
+        -0.19298703571068263,
+        0.30236230613426507
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "TMS → HDC",
+      "betaA": 0.16341292450298656,
+      "betaB": 0.22393492489472755,
+      "diff": -0.06052200039174099,
+      "p": 0.3465346534653465,
+      "bootstrapCI": [
+        -0.17517441198436942,
+        0.05180015035217371
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "DT → HDC",
+      "betaA": -0.01213281044479886,
+      "betaB": 0.007577864431375475,
+      "diff": -0.019710674876174335,
+      "p": 0.7623762376237624,
+      "bootstrapCI": [
+        -0.1542501266705562,
+        0.11282456715743225
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "DIR → SC",
+      "betaA": 0.27102892895354147,
+      "betaB": 0.3282771089813061,
+      "diff": -0.057248180027764606,
+      "p": 0.40594059405940597,
+      "bootstrapCI": [
+        -0.15289041466385267,
+        0.0657740899554247
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "OA → SC",
+      "betaA": 0.32867940275221275,
+      "betaB": 0.24041976926338604,
+      "diff": 0.0882596334888267,
+      "p": 0.16831683168316833,
+      "bootstrapCI": [
+        -0.011498666586337223,
+        0.20000450079559032
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "TMS → SC",
+      "betaA": 0.18163016010488148,
+      "betaB": 0.09446018382831044,
+      "diff": 0.08716997627657104,
+      "p": 0.1782178217821782,
+      "bootstrapCI": [
+        -0.044298976521497675,
+        0.21037149898658702
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "HDC → SC",
+      "betaA": 0.22809399853456605,
+      "betaB": 0.3173620613013062,
+      "diff": -0.08926806276674012,
+      "p": 0.3069306930693069,
+      "bootstrapCI": [
+        -0.22838265771339805,
+        0.048966782625619786
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "DIR → CA",
+      "betaA": 0.21311484447282847,
+      "betaB": 0.09738878468668415,
+      "diff": 0.11572605978614432,
+      "p": 0.09900990099009901,
+      "bootstrapCI": [
+        -0.01929750110041046,
+        0.2264985657502158
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "OA → CA",
+      "betaA": 0.019343256411138945,
+      "betaB": 0.001475474563190346,
+      "diff": 0.0178677818479486,
+      "p": 0.801980198019802,
+      "bootstrapCI": [
+        -0.1020354113894975,
+        0.15417210096971737
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "DT → CA",
+      "betaA": 0.10032623210375544,
+      "betaB": 0.08500266463594329,
+      "diff": 0.015323567467812146,
+      "p": 0.8118811881188119,
+      "bootstrapCI": [
+        -0.1757400460509152,
+        0.16881398084826418
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "HDC → CA",
+      "betaA": 0.36089641974349596,
+      "betaB": 0.4290139497876001,
+      "diff": -0.06811753004410415,
+      "p": 0.33663366336633666,
+      "bootstrapCI": [
+        -0.20123584299154426,
+        0.07120294981529449
+      ],
+      "holmP": 1
+    },
+    {
+      "path": "SC → CA",
+      "betaA": 0.2668170271841029,
+      "betaB": 0.298027348809843,
+      "diff": -0.03121032162574011,
+      "p": 0.7722772277227723,
+      "bootstrapCI": [
+        -0.1617093231964602,
+        0.10332174176574609
+      ],
+      "holmP": 1
+    }
+  ],
+  "interpretationGate": false,
+  "limitations": [
+    "Exploratory MICOM-style common-reference scoring: group weights converted to raw scale, pooled centering and scaling; external MICOM equivalence not established.",
+    "Configural invariance requires researcher confirmation of coding, measurement and estimation settings. Non-rejection is not proof of equality.",
+    "Two-sided permutation MGA with Holm adjustment; independent within-group percentile bootstrap differences.",
+    "Any failed replicate aborts analysis; independent observations assumed."
+  ]
+}

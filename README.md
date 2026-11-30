@@ -142,3 +142,6 @@ Advanced Analytical Pipeline: explicit seed, reference-level total effects, cond
 
 ## V0.12.3.2
 Additive reflective IPMA and exploratory cIPMA-style NCA integration. Open IPMA and cIPMA after loading data; edit model and theoretical ranges. Run node test_ipma.js. N300/N600 synthetic benchmarks, 100 permutations. JSON export; no external equivalence or browser acceptance tested.
+
+## V0.12.3.3
+MICOM-style common-reference scoring and two-group permutation MGA; run node test_micom.js. Configural confirmation required. External equivalence not validated.

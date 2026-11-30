@@ -62,3 +62,6 @@ Added advanced pipeline UI and bootstrap reference totals and contrasts.
 
 ## V0.12.3.2
 - Add construct and indicator IPMA, observed-range NCA bottlenecks and JSON export.
+
+## V0.12.3.3
+Added exploratory MICOM–MGA engine, UI, N300/N600 benchmarks.
