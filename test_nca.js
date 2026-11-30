@@ -1,0 +1,2 @@
+const assert=require('assert'),{ncaFit,ncaPermutation}=require('./nca');
+(async()=>{for(let m of ['CE-FDH','CR-FDH']){let z=ncaFit([0,1,2],[0,1,2],m);assert(Math.abs(z.d-(m==='CE-FDH'?.75:.5))<1e-10);assert(z.bottleneck[10][2]===100)}assert.equal(ncaFit([0,1,2],[2,1,0]).d,0);assert.throws(()=>ncaFit([1,1,1],[1,2,3]));let a=await ncaPermutation([0,1,2],[0,1,2],'CE-FDH',30),b=await ncaPermutation([0,1,2],[0,1,2],'CE-FDH',30);assert.equal(a.p,b.p);console.log('NCA PASS')})().catch(e=>{console.error(e);process.exit(1)});
