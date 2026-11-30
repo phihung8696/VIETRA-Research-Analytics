@@ -127,3 +127,6 @@ Literature Intelligence: Crossref DOI lookup, Crossref/OpenAlex search, deduplic
 
 ## V0.11.14.5
 Context-specific D6 rules by audited finding category; shared DOI across findings, conflicting metadata rejected. User comparisons remain unverified. No live API or browser validation. Literature Intelligence UI may still reject duplicate DOI links; import edited JSON directly into D6.
+
+## V0.12.0 Research Pipeline
+Open Research Pipeline, import N300_integrated_results.json or run an active research project with explicit settings JSON. Select provenance. Export diagnostic JSON or research ZIP after PASS/REVIEW. REVIEW is not scientific approval. ZIP includes source results, publication tables, results, synthesis, discussion and audit. Do not share confidential results. Existing integrated engines are reused; no IPMA, advanced nested ANN or hypothesis validation added. Default anchors 2/4/6 are illustrative and must be justified. Hypotheses and literature supported in programmatic metadata only. Browser and live APIs not tested.

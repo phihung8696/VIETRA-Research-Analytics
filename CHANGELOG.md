@@ -47,3 +47,6 @@ Added literature.js, literature_ui.js and test_literature.js.
 
 ## 0.11.14.5
 - Context-specific D3–D6 rules and shared DOI references in D6.
+
+## 0.12.0
+Added Research Pipeline orchestration, integrity gate and research ZIP; imported and fresh N300 tests.
