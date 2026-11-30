@@ -41,3 +41,6 @@ Import original result JSON and matching VSWF evidence or synthesis JSON. Rebuil
 
 ## V0.11.14.3
 Added initial D6 discussion scaffold and literature registry.
+
+## V0.11.14.4
+Added literature.js, literature_ui.js and test_literature.js.
