@@ -10,3 +10,6 @@ Adjusted R² uses n and number of incoming predictors. f² uses reduced OLS on f
 
 ## V0.6.1 exploratory extension
 Adds weighted indicator performance (common theoretical bounds, nonnegative Euclidean weights) paired with standardized total effects. This is an IPMA-style diagnostic, NOT conventional unstandardized IPMA. Fixed-score OLS moderation includes predictor, moderator and product; no inference, controls or latent interaction re-estimation. Simple slopes at moderator -1, 0, +1 SD. Use at least three constructs for moderation. Demo data are not Likert 1–7; use appropriate theoretical bounds or own data. Predictive assessment, MICOM, MGA and PLSpredict are deferred. No external benchmark or browser E2E validation. Run node test_advanced.js.
+
+## V0.6.2
+Adds bounded synthetic Likert demo with X/M/Y, construct selectors, observed indicator ranges, inline advanced errors and disables moderation for fewer than three constructs. Exploratory estimators unchanged; no external benchmark or browser integration test.
