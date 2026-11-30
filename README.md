@@ -61,3 +61,12 @@ Sidebar navigation, live dataset/project summary, responsive layout, searchable 
 
 ## V0.11.2
 Adds three integrated figures: evidence heatmap, Spearman heatmap, rank profile. After Integrated Analysis, scroll below agreement tables. Export SVG or 3x PNG (pixel scaling, not guaranteed DPI metadata). Missing values remain NA; signed values use distinct hues. Node tests: 18 suites passed. Browser rendering and PNG export not end-to-end tested. Individual method figures and customizable fonts remain future work.
+
+## V0.11.3 — Scientific report
+Run Integrated Analysis, then declare data provenance and export HTML or Markdown. Reports use the actual result object and omit raw case-level data. N300 examples are simulated and generated from saved integrated results by `node test_report.js`. All 19 existing/new Node test scripts and JavaScript syntax checks passed. Browser export not tested. Figures remain separate SVG/PNG downloads; Word export, IPMA and full descriptive statistics are not included. Report version is separate from analysis engine version.
+
+## V0.11.4
+Academic narrative export with APA-style or IEEE-style references from three supplied JHTM papers. Template-based English writing; no external API. Browser testing pending; APA typography is plain text. Prior report tables retained.
+
+## V0.11.5 Scientific Writing Studio
+Open the new navigation tab after Integrated Analysis or import integrated JSON. Select APA/IEEE, report scope, detail and provenance. Preview and export HTML/Markdown. VSWF is a proposed writing profile; E5/C5/D6 are displayed guides, not fully implemented reasoning engines. Browser end-to-end not tested.
