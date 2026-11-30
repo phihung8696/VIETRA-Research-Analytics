@@ -1,0 +1,1 @@
+const assert=require('assert'),P=require('./project');const m={constructs:{X:['x'],Y:['y']},paths:[['X','Y']]};let p=P.create('demo','x,y\n1,2',m,{ANN:{ax:['x']}});assert.deepStrictEqual(P.validate(JSON.parse(JSON.stringify(p))),p);assert.throws(()=>P.validate({...p,schema:2}));assert.throws(()=>P.create('x','csv',{...m,paths:[['X','Z']]}));console.log('Project tests PASS');
