@@ -1,0 +1,1341 @@
+{
+  "version": "0.12.3.10",
+  "preflight": {
+    "valid": true,
+    "errors": [],
+    "warnings": []
+  },
+  "fingerprints": {
+    "data": "963033ea418504bd4dc6f392a59c3cdcc403f7a58a7fa32cd995ccf881e77711",
+    "model": "5c7165d27b6f73759a90b3c9599d3c322b9f1e1a01061730f4fe558ef5e1047f",
+    "settings": "078eff2c77f69178e8513aa886a7584fae22237f084643f24218e29ee81527c4",
+    "effectiveSettings": "65b8e97ee15f649f5369d812e5397888b3b0fb9668d6d915902cdf037b4e6dc1"
+  },
+  "publicationReady": false,
+  "n": 300,
+  "model": {
+    "constructs": {
+      "DIR": [
+        "DIR1",
+        "DIR2",
+        "DIR3",
+        "DIR4"
+      ],
+      "OA": [
+        "OA1",
+        "OA2",
+        "OA3",
+        "OA4"
+      ],
+      "MCP": [
+        "MCP1",
+        "MCP2",
+        "MCP3",
+        "MCP4"
+      ],
+      "TMS": [
+        "TMS1",
+        "TMS2",
+        "TMS3",
+        "TMS4"
+      ],
+      "HDC": [
+        "HDC1",
+        "HDC2",
+        "HDC3",
+        "HDC4"
+      ],
+      "CA": [
+        "CA1",
+        "CA2",
+        "CA3",
+        "CA4"
+      ]
+    },
+    "paths": [
+      [
+        "DIR",
+        "HDC"
+      ],
+      [
+        "OA",
+        "HDC"
+      ],
+      [
+        "MCP",
+        "HDC"
+      ],
+      [
+        "TMS",
+        "HDC"
+      ],
+      [
+        "HDC",
+        "CA"
+      ],
+      [
+        "OA",
+        "CA"
+      ],
+      [
+        "TMS",
+        "CA"
+      ]
+    ]
+  },
+  "settings": {
+    "modules": {
+      "nca": {
+        "target": "CA",
+        "conditions": [
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "HDC"
+        ],
+        "permutations": 500,
+        "seed": 123,
+        "alpha": 0.05,
+        "minD": 0.1
+      }
+    }
+  },
+  "requestedSettings": {
+    "modules": {
+      "nca": {
+        "conditions": [
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "HDC"
+        ],
+        "permutations": 500
+      }
+    }
+  },
+  "status": "REVIEW",
+  "registry": [
+    {
+      "name": "structural",
+      "status": "SKIPPED"
+    },
+    {
+      "name": "ipma",
+      "status": "SKIPPED"
+    },
+    {
+      "name": "micom",
+      "status": "SKIPPED"
+    },
+    {
+      "name": "predictive",
+      "status": "SKIPPED"
+    },
+    {
+      "name": "nca",
+      "status": "REVIEW",
+      "warnings": [
+        "Incomplete ceiling/permutation assessment"
+      ],
+      "evidence": "results.nca",
+      "engineVersion": "0.12.3.10",
+      "limitations": [
+        "Observed scope only; supplied numeric scores, not re-estimated PLS scores.",
+        "CR-FDH uses existing frontier regression implementation; external equivalence unverified.",
+        "Holm family includes both ceiling methods and all requested conditions.",
+        "Failed permutations suppress point p-values; bounds describe possible exceedance counts, not a validated CR-FDH test for undefined statistics. Necessity is not established by statistical criteria alone."
+      ]
+    },
+    {
+      "name": "qca",
+      "status": "SKIPPED"
+    },
+    {
+      "name": "ann",
+      "status": "SKIPPED"
+    }
+  ],
+  "results": {
+    "nca": {
+      "version": "0.12.3.10",
+      "n": 300,
+      "excluded": 0,
+      "settings": {
+        "target": "CA",
+        "conditions": [
+          "DIR",
+          "OA",
+          "MCP",
+          "TMS",
+          "HDC"
+        ],
+        "permutations": 500,
+        "seed": 123,
+        "alpha": 0.05,
+        "minD": 0.1
+      },
+      "results": [
+        {
+          "condition": "DIR",
+          "method": "CE-FDH",
+          "status": "ok",
+          "scope": 34.5,
+          "area": 5.5625,
+          "d": 0.161231884057971,
+          "points": [
+            [
+              1,
+              4.5
+            ],
+            [
+              2.25,
+              4.75
+            ],
+            [
+              2.75,
+              5.75
+            ],
+            [
+              3.25,
+              6.25
+            ],
+            [
+              3.75,
+              6.5
+            ],
+            [
+              4.25,
+              6.75
+            ],
+            [
+              4.5,
+              7
+            ]
+          ],
+          "line": null,
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              "NN"
+            ],
+            [
+              40,
+              3.4000000000000004,
+              "NN"
+            ],
+            [
+              50,
+              4,
+              "NN"
+            ],
+            [
+              60,
+              4.6,
+              21.73913043478261
+            ],
+            [
+              70,
+              5.199999999999999,
+              30.434782608695652
+            ],
+            [
+              80,
+              5.800000000000001,
+              39.130434782608695
+            ],
+            [
+              90,
+              6.4,
+              47.82608695652174
+            ],
+            [
+              100,
+              7,
+              60.869565217391305
+            ]
+          ],
+          "accuracy": 100,
+          "xmin": 1,
+          "xmax": 6.75,
+          "ymin": 1,
+          "ymax": 7,
+          "p": 0.001996007984031936,
+          "valid": 500,
+          "failed": 0,
+          "hits": 0,
+          "attempted": 500,
+          "pBounds": [
+            0.001996007984031936,
+            0.001996007984031936
+          ],
+          "holmBounds": [
+            0.01996007984031936,
+            0.01996007984031936
+          ],
+          "permutationAssessment": "complete",
+          "holm": 0.01996007984031936,
+          "meetsCriteria": true
+        },
+        {
+          "condition": "DIR",
+          "method": "CR-FDH",
+          "status": "ok",
+          "scope": 34.5,
+          "area": 4.714220476112397,
+          "d": 0.1366440717713738,
+          "points": [
+            [
+              1,
+              4.5
+            ],
+            [
+              2.25,
+              4.75
+            ],
+            [
+              2.75,
+              5.75
+            ],
+            [
+              3.25,
+              6.25
+            ],
+            [
+              3.75,
+              6.5
+            ],
+            [
+              4.25,
+              6.75
+            ],
+            [
+              4.5,
+              7
+            ]
+          ],
+          "line": {
+            "a": 3.531809145129225,
+            "b": 0.7713717693836978
+          },
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              "NN"
+            ],
+            [
+              40,
+              3.4000000000000004,
+              "NN"
+            ],
+            [
+              50,
+              4,
+              "NN"
+            ],
+            [
+              60,
+              4.6,
+              6.692066337965022
+            ],
+            [
+              70,
+              5.199999999999999,
+              20.219632451815304
+            ],
+            [
+              80,
+              5.800000000000001,
+              33.747198565665634
+            ],
+            [
+              90,
+              6.4,
+              47.27476467951591
+            ],
+            [
+              100,
+              7,
+              60.8023307933662
+            ]
+          ],
+          "accuracy": 98.66666666666667,
+          "xmin": 1,
+          "xmax": 6.75,
+          "ymin": 1,
+          "ymax": 7,
+          "p": null,
+          "valid": 431,
+          "failed": 69,
+          "hits": 0,
+          "attempted": 500,
+          "pBounds": [
+            0.001996007984031936,
+            0.13972055888223553
+          ],
+          "holmBounds": [
+            0.01996007984031936,
+            0.5588822355289421
+          ],
+          "permutationAssessment": "incomplete; bounds only"
+        },
+        {
+          "condition": "OA",
+          "method": "CE-FDH",
+          "status": "ok",
+          "scope": 36,
+          "area": 5.25,
+          "d": 0.14583333333333334,
+          "points": [
+            [
+              1,
+              3.5
+            ],
+            [
+              1.75,
+              5.5
+            ],
+            [
+              2.5,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "line": null,
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              "NN"
+            ],
+            [
+              40,
+              3.4000000000000004,
+              "NN"
+            ],
+            [
+              50,
+              4,
+              12.5
+            ],
+            [
+              60,
+              4.6,
+              12.5
+            ],
+            [
+              70,
+              5.199999999999999,
+              12.5
+            ],
+            [
+              80,
+              5.800000000000001,
+              25
+            ],
+            [
+              90,
+              6.4,
+              50
+            ],
+            [
+              100,
+              7,
+              50
+            ]
+          ],
+          "accuracy": 100,
+          "xmin": 1,
+          "xmax": 7,
+          "ymin": 1,
+          "ymax": 7,
+          "p": 0.001996007984031936,
+          "valid": 500,
+          "failed": 0,
+          "hits": 0,
+          "attempted": 500,
+          "pBounds": [
+            0.001996007984031936,
+            0.001996007984031936
+          ],
+          "holmBounds": [
+            0.01996007984031936,
+            0.01996007984031936
+          ],
+          "permutationAssessment": "complete",
+          "holm": 0.01996007984031936,
+          "meetsCriteria": true
+        },
+        {
+          "condition": "OA",
+          "method": "CR-FDH",
+          "status": "ok",
+          "scope": 36,
+          "area": 3.9421875000000006,
+          "d": 0.10950520833333335,
+          "points": [
+            [
+              1,
+              3.5
+            ],
+            [
+              1.75,
+              5.5
+            ],
+            [
+              2.5,
+              6
+            ],
+            [
+              4,
+              7
+            ]
+          ],
+          "line": {
+            "a": 3.033333333333333,
+            "b": 1.0666666666666667
+          },
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              "NN"
+            ],
+            [
+              40,
+              3.4000000000000004,
+              "NN"
+            ],
+            [
+              50,
+              4,
+              "NN"
+            ],
+            [
+              60,
+              4.6,
+              7.8124999999999964
+            ],
+            [
+              70,
+              5.199999999999999,
+              17.187499999999993
+            ],
+            [
+              80,
+              5.800000000000001,
+              26.562500000000014
+            ],
+            [
+              90,
+              6.4,
+              35.93750000000001
+            ],
+            [
+              100,
+              7,
+              45.3125
+            ]
+          ],
+          "accuracy": 99,
+          "xmin": 1,
+          "xmax": 7,
+          "ymin": 1,
+          "ymax": 7,
+          "p": null,
+          "valid": 476,
+          "failed": 24,
+          "hits": 1,
+          "attempted": 500,
+          "pBounds": [
+            0.003992015968063872,
+            0.05189620758483034
+          ],
+          "holmBounds": [
+            0.01996007984031936,
+            0.31137724550898205
+          ],
+          "permutationAssessment": "incomplete; bounds only"
+        },
+        {
+          "condition": "MCP",
+          "method": "CE-FDH",
+          "status": "ok",
+          "scope": 34.5,
+          "area": 3.3125,
+          "d": 0.09601449275362318,
+          "points": [
+            [
+              1,
+              4.25
+            ],
+            [
+              1.5,
+              5
+            ],
+            [
+              2,
+              5.75
+            ],
+            [
+              2.75,
+              7
+            ]
+          ],
+          "line": null,
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              "NN"
+            ],
+            [
+              40,
+              3.4000000000000004,
+              "NN"
+            ],
+            [
+              50,
+              4,
+              "NN"
+            ],
+            [
+              60,
+              4.6,
+              8.695652173913043
+            ],
+            [
+              70,
+              5.199999999999999,
+              17.391304347826086
+            ],
+            [
+              80,
+              5.800000000000001,
+              30.434782608695652
+            ],
+            [
+              90,
+              6.4,
+              30.434782608695652
+            ],
+            [
+              100,
+              7,
+              30.434782608695652
+            ]
+          ],
+          "accuracy": 100,
+          "xmin": 1,
+          "xmax": 6.75,
+          "ymin": 1,
+          "ymax": 7,
+          "p": 0.2215568862275449,
+          "valid": 500,
+          "failed": 0,
+          "hits": 110,
+          "attempted": 500,
+          "pBounds": [
+            0.2215568862275449,
+            0.2215568862275449
+          ],
+          "holmBounds": [
+            0.4431137724550898,
+            0.5588822355289421
+          ],
+          "permutationAssessment": "complete",
+          "holm": 1,
+          "meetsCriteria": false
+        },
+        {
+          "condition": "MCP",
+          "method": "CR-FDH",
+          "status": "ok",
+          "scope": 34.5,
+          "area": 2.453521361815755,
+          "d": 0.07111656121205087,
+          "points": [
+            [
+              1,
+              4.25
+            ],
+            [
+              1.5,
+              5
+            ],
+            [
+              2,
+              5.75
+            ],
+            [
+              2.75,
+              7
+            ]
+          ],
+          "line": {
+            "a": 2.654205607476636,
+            "b": 1.5700934579439252
+          },
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              "NN"
+            ],
+            [
+              40,
+              3.4000000000000004,
+              "NN"
+            ],
+            [
+              50,
+              4,
+              "NN"
+            ],
+            [
+              60,
+              4.6,
+              4.161490683229807
+            ],
+            [
+              70,
+              5.199999999999999,
+              10.807453416149057
+            ],
+            [
+              80,
+              5.800000000000001,
+              17.45341614906833
+            ],
+            [
+              90,
+              6.4,
+              24.099378881987576
+            ],
+            [
+              100,
+              7,
+              30.74534161490684
+            ]
+          ],
+          "accuracy": 99.33333333333333,
+          "xmin": 1,
+          "xmax": 6.75,
+          "ymin": 1,
+          "ymax": 7,
+          "p": null,
+          "valid": 481,
+          "failed": 19,
+          "hits": 148,
+          "attempted": 500,
+          "pBounds": [
+            0.29740518962075846,
+            0.33532934131736525
+          ],
+          "holmBounds": [
+            0.4431137724550898,
+            0.5588822355289421
+          ],
+          "permutationAssessment": "incomplete; bounds only"
+        },
+        {
+          "condition": "TMS",
+          "method": "CE-FDH",
+          "status": "ok",
+          "scope": 36,
+          "area": 5.8125,
+          "d": 0.16145833333333334,
+          "points": [
+            [
+              1,
+              2.75
+            ],
+            [
+              1.5,
+              4.75
+            ],
+            [
+              2.5,
+              5
+            ],
+            [
+              3,
+              5.5
+            ],
+            [
+              3.25,
+              6.75
+            ],
+            [
+              3.5,
+              7
+            ]
+          ],
+          "line": null,
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              8.333333333333334
+            ],
+            [
+              40,
+              3.4000000000000004,
+              8.333333333333334
+            ],
+            [
+              50,
+              4,
+              8.333333333333334
+            ],
+            [
+              60,
+              4.6,
+              8.333333333333334
+            ],
+            [
+              70,
+              5.199999999999999,
+              33.333333333333336
+            ],
+            [
+              80,
+              5.800000000000001,
+              37.5
+            ],
+            [
+              90,
+              6.4,
+              37.5
+            ],
+            [
+              100,
+              7,
+              41.666666666666664
+            ]
+          ],
+          "accuracy": 100,
+          "xmin": 1,
+          "xmax": 7,
+          "ymin": 1,
+          "ymax": 7,
+          "p": 0.001996007984031936,
+          "valid": 500,
+          "failed": 0,
+          "hits": 0,
+          "attempted": 500,
+          "pBounds": [
+            0.001996007984031936,
+            0.001996007984031936
+          ],
+          "holmBounds": [
+            0.01996007984031936,
+            0.01996007984031936
+          ],
+          "permutationAssessment": "complete",
+          "holm": 0.01996007984031936,
+          "meetsCriteria": true
+        },
+        {
+          "condition": "TMS",
+          "method": "CR-FDH",
+          "status": "ok",
+          "scope": 36,
+          "area": 5.034869617950273,
+          "d": 0.13985748938750758,
+          "points": [
+            [
+              1,
+              2.75
+            ],
+            [
+              1.5,
+              4.75
+            ],
+            [
+              2.5,
+              5
+            ],
+            [
+              3,
+              5.5
+            ],
+            [
+              3.25,
+              6.75
+            ],
+            [
+              3.5,
+              7
+            ]
+          ],
+          "line": {
+            "a": 1.7587628865979386,
+            "b": 1.4371134020618554
+          },
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              "NN"
+            ],
+            [
+              40,
+              3.4000000000000004,
+              2.3672883787661414
+            ],
+            [
+              50,
+              4,
+              9.32568149210904
+            ],
+            [
+              60,
+              4.6,
+              16.284074605451934
+            ],
+            [
+              70,
+              5.199999999999999,
+              23.242467718794828
+            ],
+            [
+              80,
+              5.800000000000001,
+              30.20086083213774
+            ],
+            [
+              90,
+              6.4,
+              37.15925394548063
+            ],
+            [
+              100,
+              7,
+              44.11764705882353
+            ]
+          ],
+          "accuracy": 98.33333333333333,
+          "xmin": 1,
+          "xmax": 7,
+          "ymin": 1,
+          "ymax": 7,
+          "p": null,
+          "valid": 458,
+          "failed": 42,
+          "hits": 0,
+          "attempted": 500,
+          "pBounds": [
+            0.001996007984031936,
+            0.08582834331337326
+          ],
+          "holmBounds": [
+            0.01996007984031936,
+            0.4291417165668663
+          ],
+          "permutationAssessment": "incomplete; bounds only"
+        },
+        {
+          "condition": "HDC",
+          "method": "CE-FDH",
+          "status": "ok",
+          "scope": 36,
+          "area": 9.0625,
+          "d": 0.2517361111111111,
+          "points": [
+            [
+              1,
+              4.5
+            ],
+            [
+              3,
+              4.75
+            ],
+            [
+              3.75,
+              5.25
+            ],
+            [
+              4.75,
+              5.75
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5.25,
+              6.75
+            ],
+            [
+              5.5,
+              7
+            ]
+          ],
+          "line": null,
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              "NN"
+            ],
+            [
+              40,
+              3.4000000000000004,
+              "NN"
+            ],
+            [
+              50,
+              4,
+              "NN"
+            ],
+            [
+              60,
+              4.6,
+              33.333333333333336
+            ],
+            [
+              70,
+              5.199999999999999,
+              45.833333333333336
+            ],
+            [
+              80,
+              5.800000000000001,
+              66.66666666666667
+            ],
+            [
+              90,
+              6.4,
+              70.83333333333333
+            ],
+            [
+              100,
+              7,
+              75
+            ]
+          ],
+          "accuracy": 100,
+          "xmin": 1,
+          "xmax": 7,
+          "ymin": 1,
+          "ymax": 7,
+          "p": 0.001996007984031936,
+          "valid": 500,
+          "failed": 0,
+          "hits": 0,
+          "attempted": 500,
+          "pBounds": [
+            0.001996007984031936,
+            0.001996007984031936
+          ],
+          "holmBounds": [
+            0.01996007984031936,
+            0.01996007984031936
+          ],
+          "permutationAssessment": "complete",
+          "holm": 0.01996007984031936,
+          "meetsCriteria": true
+        },
+        {
+          "condition": "HDC",
+          "method": "CR-FDH",
+          "status": "ok",
+          "scope": 36,
+          "area": 7.91365899102227,
+          "d": 0.21982386086172973,
+          "points": [
+            [
+              1,
+              4.5
+            ],
+            [
+              3,
+              4.75
+            ],
+            [
+              3.75,
+              5.25
+            ],
+            [
+              4.75,
+              5.75
+            ],
+            [
+              5,
+              6
+            ],
+            [
+              5.25,
+              6.75
+            ],
+            [
+              5.5,
+              7
+            ]
+          ],
+          "line": {
+            "a": 3.5539641203703707,
+            "b": 0.5353009259259259
+          },
+          "bottleneck": [
+            [
+              0,
+              1,
+              "NN"
+            ],
+            [
+              10,
+              1.6,
+              "NN"
+            ],
+            [
+              20,
+              2.2,
+              "NN"
+            ],
+            [
+              30,
+              2.8,
+              "NN"
+            ],
+            [
+              40,
+              3.4000000000000004,
+              "NN"
+            ],
+            [
+              50,
+              4,
+              "NN"
+            ],
+            [
+              60,
+              4.6,
+              15.901801801801781
+            ],
+            [
+              70,
+              5.199999999999999,
+              34.58288288288285
+            ],
+            [
+              80,
+              5.800000000000001,
+              53.26396396396397
+            ],
+            [
+              90,
+              6.4,
+              71.94504504504503
+            ],
+            [
+              100,
+              7,
+              90.62612612612611
+            ]
+          ],
+          "accuracy": 97.33333333333333,
+          "xmin": 1,
+          "xmax": 7,
+          "ymin": 1,
+          "ymax": 7,
+          "p": null,
+          "valid": 417,
+          "failed": 83,
+          "hits": 0,
+          "attempted": 500,
+          "pBounds": [
+            0.001996007984031936,
+            0.16766467065868262
+          ],
+          "holmBounds": [
+            0.01996007984031936,
+            0.5588822355289421
+          ],
+          "permutationAssessment": "incomplete; bounds only"
+        }
+      ],
+      "scopeType": "observed",
+      "robustness": [
+        {
+          "condition": "DIR",
+          "deltaD": -0.024587812286597205,
+          "bothMeet": false
+        },
+        {
+          "condition": "OA",
+          "deltaD": -0.03632812499999999,
+          "bothMeet": false
+        },
+        {
+          "condition": "MCP",
+          "deltaD": -0.024897931541572313,
+          "bothMeet": false
+        },
+        {
+          "condition": "TMS",
+          "deltaD": -0.02160084394582576,
+          "bothMeet": false
+        },
+        {
+          "condition": "HDC",
+          "deltaD": -0.03191225024938138,
+          "bothMeet": false
+        }
+      ],
+      "limitations": [
+        "Observed scope only; supplied numeric scores, not re-estimated PLS scores.",
+        "CR-FDH uses existing frontier regression implementation; external equivalence unverified.",
+        "Holm family includes both ceiling methods and all requested conditions.",
+        "Failed permutations suppress point p-values; bounds describe possible exceedance counts, not a validated CR-FDH test for undefined statistics. Necessity is not established by statistical criteria alone."
+      ]
+    }
+  },
+  "limitations": [
+    "Execution registry, not independent numerical audit.",
+    "Modules may use different samples, scores and predictor sets. No automatic cross-method rank comparison.",
+    "Input dataset not embedded; retain original CSV and settings for replication."
+  ]
+}

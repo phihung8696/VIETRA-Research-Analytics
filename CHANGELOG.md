@@ -85,3 +85,6 @@ Unified Advanced Pipeline: explicit module settings, per-module execution regist
 
 ## V0.12.3.9
 Preflight blocks selected modules on incompatible input; explicit model presets; SHA-256 input fingerprints; publication gate always false pending independent audit. CR-FDH degeneracy unresolved; no p-value imputation. Fingerprints cover supplied settings, not effective defaults.
+
+## V0.12.3.10
+- NCA diagnostic exceedance bounds and Holm bounds; resolved module settings fingerprints; model-specific CA predictor presets.

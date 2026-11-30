@@ -163,3 +163,6 @@ Unified Advanced Pipeline: explicit module settings, per-module execution regist
 
 ## V0.12.3.9
 Preflight blocks selected modules on incompatible input; explicit model presets; SHA-256 input fingerprints; publication gate always false pending independent audit. CR-FDH degeneracy unresolved; no p-value imputation. Fingerprints cover supplied settings, not effective defaults.
+
+### V0.12.3.10
+NCA reports attempted, valid, failed, hits and possible exceedance-count bounds. Undefined CR-FDH statistics remain undefined; bounds are diagnostics, not validated inferential p-values. Observed scope only. Unified pipeline resolves module-level defaults and hashes requested and resolved settings separately; internal algorithm constants are not fully enumerated. Model preset buttons also replace NCA/QCA/ANN CA predictor lists explicitly. Run `node test_nca_integrity.js` for analytical fixtures and N300/N600 NCA-only regression (500 permutations per test). External R equivalence and browser acceptance pending.
