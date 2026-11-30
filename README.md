@@ -70,3 +70,9 @@ Academic narrative export with APA-style or IEEE-style references from three sup
 
 ## V0.11.5 Scientific Writing Studio
 Open the new navigation tab after Integrated Analysis or import integrated JSON. Select APA/IEEE, report scope, detail and provenance. Preview and export HTML/Markdown. VSWF is a proposed writing profile; E5/C5/D6 are displayed guides, not fully implemented reasoning engines. Browser end-to-end not tested.
+
+## V0.11.6 — N600 advanced synthetic benchmark
+Load via Data Manager or Research Project. 600 rows, 45 columns, eight reflective constructs (32 Likert indicators), eight means, ID, group, group code, firm age and size. Seed 20261130. Main-effects model: 14 paths; controls and two interaction specifications are metadata only. Existing fixed-score moderation does not adjust for other predictors. No moderated mediation inference or automatic control adjustment is claimed. N300 retained. Use 1–8 substantive conditions for integrated analysis; controls are not automatically calibrated. Synthetic only.
+
+## V0.11.7 Advanced Structural Modeling
+Load N600 CSV in Data Manager, then open Advanced Structural Modeling. Edit model JSON and control path pairs. Two-stage PLS scores re-estimated in each case bootstrap; OLS with intercept, standardized controls and unscaled products. Conditional slopes and specific indirect effects at moderator -1/0/+1 SD. No direct contrast test, multiple-moderator paths omitted, no causal identification or SmartPLS equivalence claimed. N600 synthetic; 200 bootstrap replicates for smoke testing only. Export JSON and text narrative. Browser UI not tested. Independent panel, not yet connected to Studio.

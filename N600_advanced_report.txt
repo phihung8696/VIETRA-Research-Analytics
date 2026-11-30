@@ -1,0 +1,63 @@
+Advanced structural assessment (two-stage PLS scores; standardized main predictors, unscaled products). N = 600. Explained variance: HDC R² = 0.406; SC R² = 0.490; CA R² = 0.549. Bootstrap: 200/200 valid replicates.
+
+DIR → HDC: estimated coefficient 0.367, 95% percentile CI [0.307, 0.428]. The interval excludes zero.
+OA → HDC: estimated coefficient 0.330, 95% percentile CI [0.267, 0.382]. The interval excludes zero.
+MCP → HDC: estimated coefficient 0.079, 95% percentile CI [-0.091, 0.141]. The interval includes zero.
+TMS → HDC: estimated coefficient 0.183, 95% percentile CI [0.112, 0.255]. The interval excludes zero.
+DT → HDC: estimated coefficient -0.010, 95% percentile CI [-0.078, 0.062]. The interval includes zero.
+FirmSize → HDC: estimated coefficient 0.136, 95% percentile CI [0.080, 0.194]. The interval excludes zero.
+DIR*DT → HDC: estimated coefficient 0.118, 95% percentile CI [0.037, 0.182]. The interval excludes zero.
+Slope DIR → HDC | DT=-1: estimated coefficient 0.249, 95% percentile CI [0.158, 0.352]. The interval excludes zero.
+Slope DIR → HDC | DT=0: estimated coefficient 0.367, 95% percentile CI [0.307, 0.428]. The interval excludes zero.
+Slope DIR → HDC | DT=1: estimated coefficient 0.485, 95% percentile CI [0.391, 0.561]. The interval excludes zero.
+DIR → SC: estimated coefficient 0.299, 95% percentile CI [0.234, 0.357]. The interval excludes zero.
+OA → SC: estimated coefficient 0.294, 95% percentile CI [0.244, 0.352]. The interval excludes zero.
+TMS → SC: estimated coefficient 0.151, 95% percentile CI [0.093, 0.220]. The interval excludes zero.
+HDC → SC: estimated coefficient 0.264, 95% percentile CI [0.189, 0.328]. The interval excludes zero.
+DIR → CA: estimated coefficient 0.154, 95% percentile CI [0.084, 0.214]. The interval excludes zero.
+OA → CA: estimated coefficient 0.024, 95% percentile CI [-0.029, 0.093]. The interval includes zero.
+DT → CA: estimated coefficient 0.088, 95% percentile CI [0.005, 0.142]. The interval excludes zero.
+HDC → CA: estimated coefficient 0.354, 95% percentile CI [0.283, 0.416]. The interval excludes zero.
+SC → CA: estimated coefficient 0.261, 95% percentile CI [0.185, 0.349]. The interval excludes zero.
+FirmAge → CA: estimated coefficient 0.091, 95% percentile CI [0.047, 0.139]. The interval excludes zero.
+FirmSize → CA: estimated coefficient 0.103, 95% percentile CI [0.050, 0.150]. The interval excludes zero.
+GroupCode → CA: estimated coefficient 0.025, 95% percentile CI [-0.025, 0.070]. The interval includes zero.
+HDC*DT → CA: estimated coefficient 0.154, 95% percentile CI [0.044, 0.219]. The interval excludes zero.
+Slope HDC → CA | DT=-1: estimated coefficient 0.200, 95% percentile CI [0.090, 0.329]. The interval excludes zero.
+Slope HDC → CA | DT=0: estimated coefficient 0.354, 95% percentile CI [0.283, 0.416]. The interval excludes zero.
+Slope HDC → CA | DT=1: estimated coefficient 0.508, 95% percentile CI [0.394, 0.594]. The interval excludes zero.
+Indirect DIR → HDC → SC | DT=-1: estimated coefficient 0.066, 95% percentile CI [0.038, 0.106]. The interval excludes zero.
+Indirect DIR → HDC → SC | DT=0: estimated coefficient 0.097, 95% percentile CI [0.066, 0.129]. The interval excludes zero.
+Indirect DIR → HDC → SC | DT=1: estimated coefficient 0.128, 95% percentile CI [0.085, 0.168]. The interval excludes zero.
+Indirect DIR → HDC → SC → CA | DT=-1: estimated coefficient 0.017, 95% percentile CI [0.008, 0.031]. The interval excludes zero.
+Indirect DIR → HDC → SC → CA | DT=0: estimated coefficient 0.025, 95% percentile CI [0.016, 0.038]. The interval excludes zero.
+Indirect DIR → HDC → SC → CA | DT=1: estimated coefficient 0.033, 95% percentile CI [0.021, 0.049]. The interval excludes zero.
+Indirect DIR → HDC → CA | DT=-1: estimated coefficient 0.050, 95% percentile CI [0.022, 0.114]. The interval excludes zero.
+Indirect DIR → HDC → CA | DT=0: estimated coefficient 0.130, 95% percentile CI [0.100, 0.164]. The interval excludes zero.
+Indirect DIR → HDC → CA | DT=1: estimated coefficient 0.246, 95% percentile CI [0.178, 0.298]. The interval excludes zero.
+Indirect DIR → SC → CA: estimated coefficient 0.078, 95% percentile CI [0.050, 0.106]. The interval excludes zero.
+Indirect OA → HDC → SC: estimated coefficient 0.087, 95% percentile CI [0.059, 0.114]. The interval excludes zero.
+Indirect OA → HDC → SC → CA: estimated coefficient 0.023, 95% percentile CI [0.014, 0.034]. The interval excludes zero.
+Indirect OA → HDC → CA | DT=-1: estimated coefficient 0.066, 95% percentile CI [0.031, 0.113]. The interval excludes zero.
+Indirect OA → HDC → CA | DT=0: estimated coefficient 0.117, 95% percentile CI [0.088, 0.145]. The interval excludes zero.
+Indirect OA → HDC → CA | DT=1: estimated coefficient 0.168, 95% percentile CI [0.122, 0.207]. The interval excludes zero.
+Indirect OA → SC → CA: estimated coefficient 0.077, 95% percentile CI [0.050, 0.106]. The interval excludes zero.
+Indirect MCP → HDC → SC: estimated coefficient 0.021, 95% percentile CI [-0.024, 0.037]. The interval includes zero.
+Indirect MCP → HDC → SC → CA: estimated coefficient 0.005, 95% percentile CI [-0.006, 0.010]. The interval includes zero.
+Indirect MCP → HDC → CA | DT=-1: estimated coefficient 0.016, 95% percentile CI [-0.020, 0.034]. The interval includes zero.
+Indirect MCP → HDC → CA | DT=0: estimated coefficient 0.028, 95% percentile CI [-0.031, 0.050]. The interval includes zero.
+Indirect MCP → HDC → CA | DT=1: estimated coefficient 0.040, 95% percentile CI [-0.044, 0.071]. The interval includes zero.
+Indirect TMS → HDC → SC: estimated coefficient 0.048, 95% percentile CI [0.027, 0.070]. The interval excludes zero.
+Indirect TMS → HDC → SC → CA: estimated coefficient 0.013, 95% percentile CI [0.007, 0.020]. The interval excludes zero.
+Indirect TMS → HDC → CA | DT=-1: estimated coefficient 0.037, 95% percentile CI [0.015, 0.068]. The interval excludes zero.
+Indirect TMS → HDC → CA | DT=0: estimated coefficient 0.065, 95% percentile CI [0.039, 0.096]. The interval excludes zero.
+Indirect TMS → HDC → CA | DT=1: estimated coefficient 0.093, 95% percentile CI [0.055, 0.132]. The interval excludes zero.
+Indirect TMS → SC → CA: estimated coefficient 0.039, 95% percentile CI [0.023, 0.063]. The interval excludes zero.
+Indirect DT → HDC → SC: estimated coefficient -0.003, 95% percentile CI [-0.021, 0.017]. The interval includes zero.
+Indirect DT → HDC → SC → CA: estimated coefficient -0.001, 95% percentile CI [-0.006, 0.004]. The interval includes zero.
+Indirect DT → HDC → CA | DT=-1: estimated coefficient -0.002, 95% percentile CI [-0.016, 0.013]. The interval includes zero.
+Indirect DT → HDC → CA | DT=0: estimated coefficient -0.004, 95% percentile CI [-0.027, 0.022]. The interval includes zero.
+Indirect DT → HDC → CA | DT=1: estimated coefficient -0.005, 95% percentile CI [-0.041, 0.031]. The interval includes zero.
+Indirect HDC → SC → CA: estimated coefficient 0.069, 95% percentile CI [0.045, 0.101]. The interval excludes zero.
+
+Conditional indirect effects are model-based associations, not proof of causal mediation. Differences across moderator levels require a direct contrast test.
