@@ -1,0 +1,70 @@
+{
+  "constructs": {
+    "DIR": [
+      "DIR1",
+      "DIR2",
+      "DIR3",
+      "DIR4"
+    ],
+    "OA": [
+      "OA1",
+      "OA2",
+      "OA3",
+      "OA4"
+    ],
+    "MCP": [
+      "MCP1",
+      "MCP2",
+      "MCP3",
+      "MCP4"
+    ],
+    "TMS": [
+      "TMS1",
+      "TMS2",
+      "TMS3",
+      "TMS4"
+    ],
+    "HDC": [
+      "HDC1",
+      "HDC2",
+      "HDC3",
+      "HDC4"
+    ],
+    "CA": [
+      "CA1",
+      "CA2",
+      "CA3",
+      "CA4"
+    ]
+  },
+  "paths": [
+    [
+      "DIR",
+      "HDC"
+    ],
+    [
+      "OA",
+      "HDC"
+    ],
+    [
+      "MCP",
+      "HDC"
+    ],
+    [
+      "TMS",
+      "HDC"
+    ],
+    [
+      "HDC",
+      "CA"
+    ],
+    [
+      "OA",
+      "CA"
+    ],
+    [
+      "TMS",
+      "CA"
+    ]
+  ]
+}

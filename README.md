@@ -31,3 +31,6 @@ Directional expectations are relative to the selected outcome, in selected condi
 
 ## V0.8.3 experimental validation
 Use fsQCA validation controls with at least 10 complete cases. Fixed per-variable anchor triples are optional; blank means already calibrated. Separate directional expectations for high and low outcomes. Seeded 70/30 random split, intermediate solutions estimated only on training data and evaluated unchanged on holdout. Five threshold scenarios and two crossover perturbations (when anchors supplied). Full sample and split audit CSV. No contrarian analysis, XY plots or heatmap yet. No external benchmark. Fixed anchors must be theory-based or independently established, not estimated from holdout. Random split assumes independent cases. Existing conservative intermediate minimization limitations remain.
+
+## N300 demo
+Synthetic benchmark only. All demo buttons load the same 300 rows; QCA/NCA use observed item means, not PLS scores. ANN remains planned. Calibration anchors 2/4/6 are illustrative.
