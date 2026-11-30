@@ -50,3 +50,6 @@ Added literature.js, literature_ui.js and test_literature.js.
 
 ## 0.12.0
 Added Research Pipeline orchestration, integrity gate and research ZIP; imported and fresh N300 tests.
+
+## 0.12.1
+Added Reproducibility Manager, archive verification, rerun fingerprints and mutation tests.

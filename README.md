@@ -130,3 +130,6 @@ Context-specific D6 rules by audited finding category; shared DOI across finding
 
 ## V0.12.0 Research Pipeline
 Open Research Pipeline, import N300_integrated_results.json or run an active research project with explicit settings JSON. Select provenance. Export diagnostic JSON or research ZIP after PASS/REVIEW. REVIEW is not scientific approval. ZIP includes source results, publication tables, results, synthesis, discussion and audit. Do not share confidential results. Existing integrated engines are reused; no IPMA, advanced nested ANN or hypothesis validation added. Default anchors 2/4/6 are illustrative and must be justified. Hypotheses and literature supported in programmatic metadata only. Browser and live APIs not tested.
+
+## V0.12.1 Reproducibility Manager
+JSON archive with canonical SHA-256 fingerprints, explicit seed, hypothesis metadata, run history and verification. Use HTTPS or localhost. Archive includes raw data; do not publish private archives. Hashes are not signatures. Comparison available in JS API. No automatic persistence or cross-platform validation.
