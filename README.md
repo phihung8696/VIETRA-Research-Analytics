@@ -181,3 +181,6 @@ Baseline V0.13.3; no intervening V0.13.4–V0.13.8 implementations are claimed. 
 
 ## V0.14.1 UI
 Professional navigation, searchable modules, Standard/Expert visibility and responsive dashboard. Existing analytical engines unchanged. Browser smoke test uses inline local assets because navigation is blocked in test environment. No hosted deployment or external validation.
+
+## V0.14.2 UI
+Visual Model Builder: reflective blocks, paths, moderation, drag layout, JSON/SVG export and model handoff. Browser acceptance pending.

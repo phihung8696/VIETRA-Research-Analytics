@@ -105,3 +105,6 @@ Evidence-linked SVG figures, two palettes, explicit unavailable figures.
 ## V0.14.1 UI
 - Professional workspace shell and navigation.
 - Chromium inline-asset smoke test passed.
+
+## V0.14.2 UI
+Added visual model specification and validation.
