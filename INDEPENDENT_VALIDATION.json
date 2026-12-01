@@ -1,0 +1,4164 @@
+{
+  "status": "PASS",
+  "publicationReady": false,
+  "scope": "Saved synthetic snapshots; no independent PLS estimation, ANN training, MICOM permutation or QCA minimization.",
+  "summary": {
+    "PLSpredict metrics": {
+      "checks": 120,
+      "failed": 0,
+      "max_error": 7.993605777301127e-15
+    },
+    "PLSpredict OOF uniqueness": {
+      "checks": 20,
+      "failed": 0,
+      "max_error": 0
+    },
+    "ANN OOF uniqueness": {
+      "checks": 2,
+      "failed": 0,
+      "max_error": 0
+    },
+    "ANN metrics": {
+      "checks": 30,
+      "failed": 0,
+      "max_error": 1.3322676295501878e-15
+    },
+    "IPMA reconciliation": {
+      "checks": 24,
+      "failed": 0,
+      "max_error": 6.394884621840902e-14
+    },
+    "MGA difference": {
+      "checks": 21,
+      "failed": 0,
+      "max_error": 0
+    },
+    "MICOM composition rule": {
+      "checks": 14,
+      "failed": 0,
+      "max_error": 0
+    },
+    "Structural table reconciliation": {
+      "checks": 115,
+      "failed": 0,
+      "max_error": 0
+    },
+    "NCA independent area": {
+      "checks": 24,
+      "failed": 0,
+      "max_error": 3.0531133177191805e-16
+    },
+    "QCA split disjoint": {
+      "checks": 2,
+      "failed": 0,
+      "max_error": 0
+    },
+    "QCA split coverage": {
+      "checks": 2,
+      "failed": 0,
+      "max_error": 0
+    },
+    "QCA frozen holdout metrics": {
+      "checks": 186,
+      "failed": 0,
+      "max_error": 4.107825191113079e-15
+    },
+    "NCA permutation accounting": {
+      "checks": 24,
+      "failed": 0,
+      "max_error": 0
+    },
+    "NCA bounds": {
+      "checks": 48,
+      "failed": 0,
+      "max_error": 0
+    },
+    "NCA Holm bounds": {
+      "checks": 48,
+      "failed": 0,
+      "max_error": 0
+    }
+  },
+  "checks": [
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.5543122344752192e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.3322676295501878e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 9.992007221626409e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.5543122344752192e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 9.992007221626409e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 1.3322676295501878e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 1.4210854715202004e-14,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 1.4210854715202004e-14,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 2.1316282072803006e-14,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "IPMA reconciliation",
+      "error": 1.4210854715202004e-14,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 2.498001805406602e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 8.326672684688674e-17,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 2.7755575615628914e-17,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA independent area",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA split disjoint",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA split coverage",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 6.106226635438361e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 9.992007221626409e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-15,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "QCA frozen holdout metrics",
+      "error": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 300,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.4432899320127035e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.6645352591003757e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.885780586188048e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.4424906541753444e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.4416913763379853e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 9.992007221626409e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 9.992007221626409e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.774758283725532e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 5.218048215738236e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.3314683517128287e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 6.661338147750939e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 7.993605777301127e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.774758283725532e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.885780586188048e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 2.4424906541753444e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict metrics",
+      "error": 3.9968028886505635e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "PLSpredict OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN OOF uniqueness",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "ANN metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 7.105427357601002e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 3.552713678800501e-14,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 6.938893903907228e-18,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 4.263256414560601e-14,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 4.973799150320701e-14,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 1.3877787807814457e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 6.394884621840902e-14,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 7.105427357601002e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "IPMA reconciliation",
+      "error": 4.263256414560601e-14,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MGA difference",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "MICOM composition rule",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "Structural table reconciliation",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 1.3877787807814457e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 2.7755575615628914e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 8.326672684688674e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 3.0531133177191805e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 8.326672684688674e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA independent area",
+      "error": 8.326672684688674e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA split disjoint",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA split coverage",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.887379141862766e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.609823385706477e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.4424906541753444e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 9.992007221626409e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 4.107825191113079e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.0539125955565396e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.7208456881689926e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 9.992007221626409e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.885780586188048e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 4.440892098500626e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.275957200481571e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.887379141862766e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.3322676295501878e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.1094237467877974e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.887379141862766e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.885780586188048e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.7763568394002505e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.275957200481571e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.0539125955565396e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 7.771561172376096e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.3322676295501878e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.1094237467877974e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.887379141862766e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 6.661338147750939e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.2212453270876722e-15,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-17,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 8.881784197001252e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.1102230246251565e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 5.551115123125783e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.885780586188048e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 2.220446049250313e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 1.6653345369377348e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "QCA frozen holdout metrics",
+      "error": 3.3306690738754696e-16,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA permutation accounting",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    },
+    {
+      "n": 600,
+      "category": "NCA Holm bounds",
+      "error": 0.0,
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "status": "PASS",
+  "publicationReady": false,
+  "scope": "Saved synthetic snapshots; no independent PLS estimation, ANN training, MICOM permutation or QCA minimization.",
+  "summary": {
+    "PLSpredict metrics": {
+      "checks": 120,
+      "failed": 0,
+      "max_error": 7.993605777301127e-15
+    },
+    "PLSpredict OOF uniqueness": {
+      "checks": 20,
+      "failed": 0,
+      "max_error": 0
+    },
+    "ANN OOF uniqueness": {
+      "checks": 2,
+      "failed": 0,
+      "max_error": 0
+    },
+    "ANN metrics": {
+      "checks": 30,
+      "failed": 0,
+      "max_error": 1.3322676295501878e-15
+    },
+    "IPMA reconciliation": {
+      "checks": 24,
+      "failed": 0,
+      "max_error": 6.394884621840902e-14
+    },
+    "MGA difference": {
+      "checks": 21,
+      "failed": 0,
+      "max_error": 0
+    },
+    "MICOM composition rule": {
+      "checks": 14,
+      "failed": 0,
+      "max_error": 0
+    },
+    "Structural table reconciliation": {
+      "checks": 115,
+      "failed": 0,
+      "max_error": 0
+    },
+    "NCA independent area": {
+      "checks": 24,
+      "failed": 0,
+      "max_error": 3.0531133177191805e-16
+    },
+    "QCA split disjoint": {
+      "checks": 2,
+      "failed": 0,
+      "max_error": 0
+    },
+    "QCA split coverage": {
+      "checks": 2,
+      "failed": 0,
+      "max_error": 0
+    },
+    "QCA frozen holdout metrics": {
+      "checks": 186,
+      "failed": 0,
+      "max_error": 4.107825191113079e-15
+    },
+    "NCA permutation accounting": {
+      "checks": 24,
+      "failed": 0,
+      "max_error": 0
+    },
+    "NCA bounds": {
+      "checks": 48,
+      "failed": 0,
+      "max_error": 0
+    },
+    "NCA Holm bounds": {
+      "checks": 48,
+      "failed": 0,
+      "max_error": 0
+    }
+  }
+}
+300 138 {"structural":25,"ipma":25,"micom":14,"predictive":12,"nca":15,"qca":38,"ann":9} PASS
+600 247 {"structural":92,"ipma":35,"micom":23,"predictive":18,"nca":21,"qca":47,"ann":11} PASS
+300 25 264 PASS
+600 25 428 PASS
+300 color 12 7 PASS
+300 mono 12 7 PASS
+600 color 13 6 PASS
+600 mono 13 6 PASS

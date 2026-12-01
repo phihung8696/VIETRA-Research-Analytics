@@ -175,3 +175,6 @@ V0.13.1: Unified Evidence Registry imports unified advanced JSON, extracts trace
 Journal-ready Tables: import V0.13.1 registry, export 25 table groups in Word/Excel/CSV/HTML ZIP. Full precision; missing values NA; no independent authentication. Run node test_journal_tables.js.
 
 V0.13.3: SVG figure studio; partial coverage, no PNG or browser validation.
+
+## V0.14.0 — Independent numerical validation (partial)
+Baseline V0.13.3; no intervening V0.13.4–V0.13.8 implementations are claimed. Run `python -m pip install -r validation-requirements.txt` and `python independent_validation.py`. The bundled JSON records 680 checks on saved synthetic snapshots. The browser Independent Validation panel displays this report, not a live audit. External package equivalence, independent full model estimation, browser acceptance and scientific certification remain pending. Publication readiness is false.

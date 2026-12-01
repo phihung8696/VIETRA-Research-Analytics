@@ -98,3 +98,6 @@ Added journal table generator and browser panel.
 
 ## V0.13.3
 Evidence-linked SVG figures, two palettes, explicit unavailable figures.
+
+## V0.14.0
+- Independent Python benchmark audit and read-only browser report viewer. 680 checks passed; external validation pending.
