@@ -186,3 +186,6 @@ Professional navigation, searchable modules, Standard/Expert visibility and resp
 Visual Model Builder: reflective blocks, paths, moderation, drag layout, JSON/SVG export and model handoff. Browser acceptance pending.
 
 V0.14.2.1: Canvas direct path drawing, moderation, numeric controls, indirect path enumeration, undo and structural-only transfer. Browser acceptance pending.
+
+## V0.14.2.2
+Mediation effect plan, construct rename and indicator removal. Existing estimation engine unchanged. Multiple distinct moderators on a route are flagged unsupported. Browser acceptance pending.
