@@ -803,7 +803,7 @@
     {
       "n": 300,
       "category": "NCA independent area",
-      "error": 5.551115123125783e-17,
+      "error": 8.326672684688674e-17,
       "passed": true
     },
     {
@@ -815,7 +815,7 @@
     {
       "n": 300,
       "category": "NCA independent area",
-      "error": 2.498001805406602e-16,
+      "error": 3.0531133177191805e-16,
       "passed": true
     },
     {
@@ -2921,7 +2921,7 @@
     {
       "n": 600,
       "category": "NCA independent area",
-      "error": 8.326672684688674e-17,
+      "error": 5.551115123125783e-17,
       "passed": true
     },
     {
@@ -2933,7 +2933,7 @@
     {
       "n": 600,
       "category": "NCA independent area",
-      "error": 8.326672684688674e-17,
+      "error": 5.551115123125783e-17,
       "passed": true
     },
     {

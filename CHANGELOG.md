@@ -101,3 +101,7 @@ Evidence-linked SVG figures, two palettes, explicit unavailable figures.
 
 ## V0.14.0
 - Independent Python benchmark audit and read-only browser report viewer. 680 checks passed; external validation pending.
+
+## V0.14.1 UI
+- Professional workspace shell and navigation.
+- Chromium inline-asset smoke test passed.
