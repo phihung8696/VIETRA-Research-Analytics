@@ -184,3 +184,5 @@ Professional navigation, searchable modules, Standard/Expert visibility and resp
 
 ## V0.14.2 UI
 Visual Model Builder: reflective blocks, paths, moderation, drag layout, JSON/SVG export and model handoff. Browser acceptance pending.
+
+V0.14.2.1: Canvas direct path drawing, moderation, numeric controls, indirect path enumeration, undo and structural-only transfer. Browser acceptance pending.

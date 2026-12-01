@@ -108,3 +108,6 @@ Evidence-linked SVG figures, two palettes, explicit unavailable figures.
 
 ## V0.14.2 UI
 Added visual model specification and validation.
+
+## V0.14.2.1 UI
+Direct canvas modeling; numeric controls passed to structural settings.
