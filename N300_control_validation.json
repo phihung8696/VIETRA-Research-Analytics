@@ -1,0 +1,258 @@
+{
+  "mapping": [
+    {
+      "column": "Group",
+      "type": "binary",
+      "name": "CTRL_Group_0",
+      "level": "B2B",
+      "reference": "B2C",
+      "targets": [
+        "CA"
+      ]
+    }
+  ],
+  "baseline": {
+    "HDC": 0.6835821831540798,
+    "CA": 0.6516314909612217
+  },
+  "fit": {
+    "n": 300,
+    "r2": {
+      "HDC": 0.6835821831540798,
+      "CA": 0.6516320895994842
+    },
+    "effects": {
+      "DIR → HDC": 0.669737422762762,
+      "OA → HDC": 0.41990143826880355,
+      "MCP → HDC": 0.14516821654760104,
+      "TMS → HDC": 0.22493239169838788,
+      "HDC → CA": 0.6348123977027961,
+      "OA → CA": 0.2386067148136053,
+      "TMS → CA": 0.21377963594029922,
+      "CTRL_Group_0 → CA": -0.0007746308588960895,
+      "Indirect DIR → HDC → CA": 0.4251576191753202,
+      "Indirect OA → HDC → CA": 0.2665586388262718,
+      "Indirect MCP → HDC → CA": 0.09215458361682133,
+      "Indirect TMS → HDC → CA": 0.1427898708950781,
+      "Total at reference DIR → HDC": 0.669737422762762,
+      "Total at reference DIR → CA": 0.4251576191753202,
+      "Total indirect at reference DIR → CA": 0.4251576191753202,
+      "Total at reference OA → HDC": 0.41990143826880355,
+      "Total at reference OA → CA": 0.505165353639877,
+      "Total indirect at reference OA → CA": 0.2665586388262718,
+      "Total at reference MCP → HDC": 0.14516821654760104,
+      "Total at reference MCP → CA": 0.09215458361682133,
+      "Total indirect at reference MCP → CA": 0.09215458361682133,
+      "Total at reference TMS → HDC": 0.22493239169838788,
+      "Total at reference TMS → CA": 0.35656950683537736,
+      "Total indirect at reference TMS → CA": 0.1427898708950781,
+      "Total at reference HDC → CA": 0.6348123977027961
+    },
+    "seed": 123,
+    "B": 30,
+    "failed": 0,
+    "valid": 30,
+    "table": [
+      {
+        "effect": "DIR → HDC",
+        "beta": 0.669737422762762,
+        "se": 0.031463796987472745,
+        "lo": 0.6129135236492501,
+        "hi": 0.7194495156026832,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "OA → HDC",
+        "beta": 0.41990143826880355,
+        "se": 0.03644183700186953,
+        "lo": 0.36021564946327245,
+        "hi": 0.48160136286028465,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "MCP → HDC",
+        "beta": 0.14516821654760104,
+        "se": 0.024364013045773143,
+        "lo": 0.10162053467414388,
+        "hi": 0.19279880928171858,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "TMS → HDC",
+        "beta": 0.22493239169838788,
+        "se": 0.042760531472203496,
+        "lo": 0.14062808563685375,
+        "hi": 0.29931567918416946,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "HDC → CA",
+        "beta": 0.6348123977027961,
+        "se": 0.03214353707974883,
+        "lo": 0.5709188504523248,
+        "hi": 0.6728329704738977,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "OA → CA",
+        "beta": 0.2386067148136053,
+        "se": 0.03462394772655181,
+        "lo": 0.17963413804795378,
+        "hi": 0.29761712141355284,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "TMS → CA",
+        "beta": 0.21377963594029922,
+        "se": 0.03594324451674636,
+        "lo": 0.16006809427803848,
+        "hi": 0.28382130692154356,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "CTRL_Group_0 → CA",
+        "beta": -0.0007746308588960895,
+        "se": 0.04253180116656283,
+        "lo": -0.06808653122985728,
+        "hi": 0.07995082679750283,
+        "decision": "Includes zero"
+      },
+      {
+        "effect": "Indirect DIR → HDC → CA",
+        "beta": 0.4251576191753202,
+        "se": 0.027444946882696053,
+        "lo": 0.37304554286786545,
+        "hi": 0.4695815330654542,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Indirect OA → HDC → CA",
+        "beta": 0.2665586388262718,
+        "se": 0.02752731503852226,
+        "lo": 0.21629337676083854,
+        "hi": 0.3082948490673358,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Indirect MCP → HDC → CA",
+        "beta": 0.09215458361682133,
+        "se": 0.0163834189538261,
+        "lo": 0.0631308164357061,
+        "hi": 0.12239321705292387,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Indirect TMS → HDC → CA",
+        "beta": 0.1427898708950781,
+        "se": 0.025293498171510505,
+        "lo": 0.08403265930189602,
+        "hi": 0.18078222764444996,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total at reference DIR → HDC",
+        "beta": 0.669737422762762,
+        "se": 0.031463796987472745,
+        "lo": 0.6129135236492501,
+        "hi": 0.7194495156026832,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total at reference DIR → CA",
+        "beta": 0.4251576191753202,
+        "se": 0.027444946882696053,
+        "lo": 0.37304554286786545,
+        "hi": 0.4695815330654542,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total indirect at reference DIR → CA",
+        "beta": 0.4251576191753202,
+        "se": 0.027444946882696053,
+        "lo": 0.37304554286786545,
+        "hi": 0.4695815330654542,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total at reference OA → HDC",
+        "beta": 0.41990143826880355,
+        "se": 0.03644183700186953,
+        "lo": 0.36021564946327245,
+        "hi": 0.48160136286028465,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total at reference OA → CA",
+        "beta": 0.505165353639877,
+        "se": 0.03580430272172674,
+        "lo": 0.441852513811616,
+        "hi": 0.5684532597828749,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total indirect at reference OA → CA",
+        "beta": 0.2665586388262718,
+        "se": 0.02752731503852226,
+        "lo": 0.21629337676083854,
+        "hi": 0.3082948490673358,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total at reference MCP → HDC",
+        "beta": 0.14516821654760104,
+        "se": 0.024364013045773143,
+        "lo": 0.10162053467414388,
+        "hi": 0.19279880928171858,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total at reference MCP → CA",
+        "beta": 0.09215458361682133,
+        "se": 0.0163834189538261,
+        "lo": 0.0631308164357061,
+        "hi": 0.12239321705292387,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total indirect at reference MCP → CA",
+        "beta": 0.09215458361682133,
+        "se": 0.0163834189538261,
+        "lo": 0.0631308164357061,
+        "hi": 0.12239321705292387,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total at reference TMS → HDC",
+        "beta": 0.22493239169838788,
+        "se": 0.042760531472203496,
+        "lo": 0.14062808563685375,
+        "hi": 0.29931567918416946,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total at reference TMS → CA",
+        "beta": 0.35656950683537736,
+        "se": 0.04099386438681989,
+        "lo": 0.274044370617985,
+        "hi": 0.4194979249218936,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total indirect at reference TMS → CA",
+        "beta": 0.1427898708950781,
+        "se": 0.025293498171510505,
+        "lo": 0.08403265930189602,
+        "hi": 0.18078222764444996,
+        "decision": "Excludes zero"
+      },
+      {
+        "effect": "Total at reference HDC → CA",
+        "beta": 0.6348123977027961,
+        "se": 0.03214353707974883,
+        "lo": 0.5709188504523248,
+        "hi": 0.6728329704738977,
+        "decision": "Excludes zero"
+      }
+    ]
+  }
+}

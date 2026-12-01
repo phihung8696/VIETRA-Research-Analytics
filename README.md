@@ -189,3 +189,6 @@ V0.14.2.1: Canvas direct path drawing, moderation, numeric controls, indirect pa
 
 ## V0.14.2.2
 Mediation effect plan, construct rename and indicator removal. Existing estimation engine unchanged. Multiple distinct moderators on a route are flagged unsupported. Browser acceptance pending.
+
+## V0.14.2.3
+Control coding panel: explicit targets and reference levels, separate structural sensitivity analysis, JSON export. Numeric ordinal coding assumes equal spacing. No automatic VIF or pipeline transfer. Bootstrap coefficients standardized including dummy columns.

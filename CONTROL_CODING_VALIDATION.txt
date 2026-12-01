@@ -1,0 +1,8 @@
+300 {"baseline":0.6516314909612217,"adjusted":0.6516320895994842,"valid":30,"controls":[["CTRL_Group_0","CA"]]}
+600 {"baseline":0.5315941676933176,"adjusted":0.5389564643000688,"valid":30,"controls":[["CTRL_Group_1","CA"],["FirmAge","CA"]]}
+Nominal k-1 reference PASS
+300 4 paths 4 matched effects
+600 19 paths 40 matched effects
+demo_model.json PASS 4 indirect paths
+demo_model_n600.json PASS 19 indirect paths
+Moderation hierarchy PASS
