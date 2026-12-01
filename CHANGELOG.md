@@ -95,3 +95,6 @@ V0.12.3.11: cache-busted NCA scripts, reject legacy permutation payloads, displa
 
 ## V0.13.2
 Added journal table generator and browser panel.
+
+## V0.13.3
+Evidence-linked SVG figures, two palettes, explicit unavailable figures.

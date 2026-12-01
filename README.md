@@ -173,3 +173,5 @@ V0.13.1: Unified Evidence Registry imports unified advanced JSON, extracts trace
 
 ## V0.13.2
 Journal-ready Tables: import V0.13.1 registry, export 25 table groups in Word/Excel/CSV/HTML ZIP. Full precision; missing values NA; no independent authentication. Run node test_journal_tables.js.
+
+V0.13.3: SVG figure studio; partial coverage, no PNG or browser validation.

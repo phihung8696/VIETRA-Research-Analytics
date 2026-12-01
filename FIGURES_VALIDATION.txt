@@ -1,0 +1,4 @@
+300 color 12 7 PASS
+300 mono 12 7 PASS
+600 color 13 6 PASS
+600 mono 13 6 PASS
